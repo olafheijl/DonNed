@@ -1,3 +1,4 @@
+import { homepageNl } from './content/homepageNl';
 import type { ComponentType } from 'react';
 import AboutDonNedPage from './pages/AboutDonNedPage';
 import CollaborationsPage from './pages/CollaborationsPage';
@@ -42,7 +43,7 @@ export const routes: Route[] = [
   {
     path: '/',
     title: 'Home',
-    description: '[Introductietekst DonNed]',
+    description: homepageNl.hero.intro,
     Page: HomePage,
   },
   ...(Object.keys(pageComponents) as Array<keyof typeof pages>).map((slug) => ({

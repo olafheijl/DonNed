@@ -3,7 +3,7 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react';
 
 interface Partner {
   name: string;
-  logo: string;
+  logo?: string;
 }
 
 export default function PartnerCarousel({ partners }: { partners: readonly Partner[] }) {
@@ -37,11 +37,11 @@ export default function PartnerCarousel({ partners }: { partners: readonly Partn
           const duplicate = index >= partners.length;
           return (
             <li
-              key={`${duplicate ? 'kopie' : 'origineel'}-${logo}`}
+              key={`${duplicate ? 'kopie' : 'origineel'}-${name}`}
               className={duplicate ? 'partner-logo partner-logo-copy' : 'partner-logo'}
               aria-hidden={duplicate || undefined}
             >
-              <img src={siteUrl(`/merken/${encodeURIComponent(logo)}`)} alt={duplicate ? '' : name} />
+              {logo ? <img src={siteUrl(`/merken/${encodeURIComponent(logo)}`)} alt={duplicate ? '' : name} /> : name}
             </li>
           );
         })}

@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import SiteHeader from '../components/SiteHeader';
 import SiteFooter from '../components/SiteFooter';
 import { ui } from '../content';
+import { homepageNl } from '../content/homepageNl';
 
 export default function SiteLayout({
   pathname,
@@ -17,7 +18,7 @@ export default function SiteLayout({
       </a>
       <SiteHeader pathname={pathname} />
       <main id="inhoud">{children}</main>
-      <SiteFooter />
+      <SiteFooter description={pathname === '/' ? homepageNl.footer : undefined} />
     </>
   );
 }

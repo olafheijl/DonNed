@@ -5,12 +5,11 @@ import PartnerCarousel from '../components/PartnerCarousel';
 import HomePageHero from '../components/HomePageHero';
 import PageSection from '../components/PageSection';
 import VisualPlaceholder from '../components/VisualPlaceholder';
-import ResearchMetrics from '../components/ResearchMetrics';
 import ModelPipeline from '../components/ModelPipeline';
-import ArticlePreviewGrid from '../components/ArticlePreviewGrid';
 import ContactCallout from '../components/ContactCallout';
 import BrandLogo from '../components/BrandLogo';
-import { ui, sections, pipeline, audiences, homepagePartners } from '../content';
+import { ui, sections } from '../content';
+import { homepageNl } from '../content/homepageNl';
 
 export default function HomePage() {
   const home = useRef<HTMLDivElement>(null);
@@ -66,70 +65,63 @@ export default function HomePage() {
               Bekijk samenwerkingen <span aria-hidden="true">→</span>
             </a>
           </header>
-          <PartnerCarousel partners={homepagePartners} />
+          <p>{homepageNl.partners.intro}</p>
+          <PartnerCarousel partners={homepageNl.partners.items} />
         </div>
       </section>
-      <PageSection title={sections.challenge} tone="mist">
-        <h3>Oogzorg toegankelijk houden</h3>
+      <PageSection title={homepageNl.challenge.title} tone="mist">
+        {homepageNl.challenge.paragraphs.map((paragraph) => (
+          <p className="lead" key={paragraph}>{paragraph}</p>
+        ))}
         <p className="lead">
-          De vraag naar oogheelkundige zorg neemt toe door vergrijzing, een groeiende zorgvraag en betere behandelmogelijkheden. Tegelijkertijd staat de beschikbare capaciteit van oogartsen en optometristen onder druk.
-        </p>
-        <p className="lead">
-          Veel oogziekten kunnen zich ontwikkelen zonder dat patiënten in een vroeg stadium klachten ervaren. Vroegtijdige opsporing is daarom essentieel om tijdige behandeling mogelijk te maken.
-        </p>
-        <p className="lead">
-          DonNed ontwikkelt medische AI die kan bijdragen aan efficiëntere screening en een betere inzet van beschikbare zorgcapaciteit. Zo ontstaat ruimte voor patiënten die specialistische oogzorg nodig hebben.
-        </p>
-        <p className="lead">
-          Deze ambitie sluit aan bij de visie <i>Juiste oogzorg op de juiste plek</i> van het Nederlands Oogheelkundig Gezelschap, de Optometristen Vereniging Nederland en de Oogvereniging. 
+          Onze ambitie sluit aan bij <cite>Juiste oogzorg op de juiste plek</cite>, de visie van het Nederlands Oogheelkundig Gezelschap, de Optometristen Vereniging Nederland en de Oogvereniging (maart 2020).
         </p>
         <dl className="compact-stats">
-          {[
-            'Zorgvraag',
-            'Toegang tot oogzorg',
-            'Maatschappelijke impact',
-          ].map((label) => (
-            <div key={label}>
-              <dt>{label}</dt>
-              <dd>
-                <strong>[Statistiek]</strong>
-                <span>[Wetenschappelijke bron]</span>
-              </dd>
+          {homepageNl.challenge.items.map(({ title, description }) => (
+            <div key={title}>
+              <dt>{title}</dt>
+              <dd>{description}</dd>
             </div>
           ))}
         </dl>
       </PageSection>
-      <PageSection
-        title={sections.science}
-        intro="De ontwikkeling van betrouwbare medische AI begint bij een klinische onderzoeksvraag. Bij DonNed combineren we oogheelkundige expertise, wetenschappelijk onderzoek en kunstmatige intelligentie.
-               Het initiële RetScan-model is onafhankelijk klinisch gevalideerd. De inzichten uit deze validatie vormen een belangrijk fundament voor de verdere ontwikkeling en optimalisatie van onze AI-modellen."
-        tone="dark"
-      >
-        <ResearchMetrics />
+      <PageSection title={homepageNl.science.title} intro={homepageNl.science.intro} tone="dark">
+        <p>{homepageNl.science.validation}</p>
+        <dl className="metric-grid">
+          {homepageNl.science.outcomes.map(({ group, measure }) => (
+            <div key={`${group}-${measure}`}>
+              <dt>{group}</dt>
+              <dd><strong>{measure}</strong></dd>
+            </div>
+          ))}
+        </dl>
         <Button variant="secondary" href={siteUrl('/onderzoek-validatie/')}>
           {ui.research}
         </Button>
       </PageSection>
-      <PageSection title={sections.ai}>
+      <PageSection title={homepageNl.technology.title}>
         <div className="split">
           <VisualPlaceholder
             label="[Visualisatie modelarchitectuur]"
             kind="architecture"
           />
           <div>
-            <p className="lead">We ontwikkelen AI-modellen die patronen in netvliesbeelden leren herkennen. Bij de ontwikkeling besteden we aandacht aan de kwaliteit van de beelden, de annotaties waarmee het model leert en de evaluatie op beelden die het tijdens de training nog niet heeft gezien.</p>
+            <p className="lead">{homepageNl.technology.intro}</p>
             <a className="text-link" href={siteUrl('/ai-technologie/')}>
               {ui.technology} <span aria-hidden="true">→</span>
             </a>
           </div>
         </div>
-        <ModelPipeline steps={pipeline} />
+        <ModelPipeline steps={homepageNl.technology.steps} />
       </PageSection>
       <PageSection title="RetScan" tone="mist" hideTitle>
-        <div className='split'>
+        <div className="split">
           <div className="retscan-intro">
             <BrandLogo product />
-            <p className="lead">RetScan is de medische AI-technologie van DonNed voor oogscreening. De technologie analyseert netvliesfoto’s met als doel zorgverleners te ondersteunen bij het herkennen van beelden die verdere beoordeling vragen.</p>
+            <p className="meta">{homepageNl.retscan.label}</p>
+            <h3>{homepageNl.retscan.title}</h3>
+            <p className="lead">{homepageNl.retscan.intro}</p>
+            <p className="lead">{homepageNl.retscan.triage}</p>
             <Button href={siteUrl('/retscan/')}>
               {ui.discover}
             </Button>
@@ -142,36 +134,20 @@ export default function HomePage() {
           />
         </div>
       </PageSection>
-      <PageSection
-        title={sections.practice}
-        intro="[Beschrijving klinische implementatie]"
-      >
-        <div className="editorial-grid">
-          {audiences.map((label) => (
-            <article key={label}>
-              <VisualPlaceholder label="[Afbeelding doelgroep]" />
-              <h3>{label}</h3>
-              <p>[Beschrijving doelgroep]</p>
-              <a className="text-link" href={siteUrl('/samenwerkingen/#implementatie')}>
-                {ui.more} →
-              </a>
-            </article>
-          ))}
-        </div>
-      </PageSection>
-      <PageSection
-        title={sections.projects}
-        intro="[Introductie onderzoeksprojecten]"
-        tone="mist"
-      >
+      <PageSection title={homepageNl.research.title} intro={homepageNl.research.intro} tone="mist">
         <div className="split">
           <VisualPlaceholder
             label="[Visualisatie onderzoeksproject]"
             kind="graph"
           />
           <div>
-            <h3>[Titel onderzoeksproject]</h3>
-            <p>[Beschrijving onderzoeksproject]</p>
+            {homepageNl.research.areas.map(({ status, title, description }) => (
+              <div key={title}>
+                <p className="meta">{status}</p>
+                <h3>{title}</h3>
+                <p>{description}</p>
+              </div>
+            ))}
             <a className="text-link" href={siteUrl('/onderzoek-validatie/#projecten')}>
               {ui.research} →
             </a>
@@ -179,7 +155,16 @@ export default function HomePage() {
         </div>
       </PageSection>
       <PageSection title={sections.news}>
-        <ArticlePreviewGrid />
+        <div className="article-grid">
+          {homepageNl.news.map(({ meta, title, description, source }) => (
+            <article key={title}>
+              <p className="meta">{meta}</p>
+              <h3>{title}</h3>
+              <p>{description}</p>
+              <p>Bron: <cite>{source}</cite></p>
+            </article>
+          ))}
+        </div>
         <div className="actions">
           <a className="text-link" href={siteUrl('/nieuws-inzichten/')}>
             Bekijk nieuws & inzichten →
@@ -189,7 +174,7 @@ export default function HomePage() {
           </a>
         </div>
       </PageSection>
-      <ContactCallout />
+      <ContactCallout {...homepageNl.contact} />
     </div>
   );
 }

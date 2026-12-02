@@ -2,20 +2,21 @@ import { siteUrl } from '../sitePaths';
 import Button from './Button';
 import VisualPlaceholder from './VisualPlaceholder';
 import { homeFundusImage, ui } from '../content';
+import { homepageNl } from '../content/homepageNl';
 
 export default function HomePageHero() {
   return (
     <section className="home-hero">
       <div className="shell home-hero-layout">
         <div className="home-hero-copy">
-          <h1>Medische AI voor toegankelijke oogzorg</h1>
-          <p>DonNed ontwikkelt en valideert AI-modellen voor de analyse van netvliesbeelden. Door wetenschappelijk onderzoek, klinische expertise en kunstmatige intelligentie te combineren, dragen wij bij aan vroegtijdige opsporing van oogziekten en toegankelijke, kwalitatief hoogwaardige oogzorg.</p>
+          <h1>{homepageNl.hero.title}</h1>
+          <p>{homepageNl.hero.intro}</p>
           <div className="actions">
             <Button href={siteUrl('/contact/')}>{ui.meet}</Button>
             <a className="text-link" href={siteUrl('/retscan/')}>{ui.discover}</a>
           </div>
           <p className="home-hero-topic">
-            Onderzoek · Medische AI · Klinische validatie
+            {homepageNl.hero.topic}
           </p>
         </div>
         {homeFundusImage ? (
