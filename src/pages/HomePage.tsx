@@ -152,12 +152,12 @@ export default function HomePage() {
           ))}
         </div>
         <div className="actions">
-          <a className="text-link" href={siteUrl('/nieuws-inzichten/')}>
-            Bekijk nieuws & inzichten →
-          </a>
-          <a className="text-link" href={siteUrl('/onderzoek-validatie/#publicaties')}>
-            {ui.publications} →
-          </a>
+          <Button href={siteUrl('/nieuws-inzichten/')}>
+            Bekijk nieuws & inzichten
+          </Button>
+          <Button variant="petrol" href={siteUrl('/onderzoek-validatie/#publicaties')}>
+            {ui.publications}
+          </Button>
         </div>
       </PageSection>
       <ContactCallout {...homepageNl.contact} />

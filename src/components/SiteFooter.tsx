@@ -10,7 +10,7 @@ export default function SiteFooter({ description = '[Korte bedrijfsomschrijving]
           <a className="brand" href={siteUrl('/')} aria-label="DonNed — Home">
             <BrandLogo />
           </a>
-          <p>{description}</p>
+          <p className="footer-description">{description}</p>
         </div>
         <nav aria-label={ui.footerNav}>
           {navigation.map(([path, label]) => (

@@ -42,6 +42,7 @@ export default function SiteHeader({ pathname }: { pathname: string }) {
         </a>
         <Button
           className="menu-toggle"
+          showArrow={false}
           ref={menuButton}
           type="button"
           aria-expanded={menuOpen}
