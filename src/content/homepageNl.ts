@@ -1,13 +1,13 @@
 export const homepageNl = {
   hero: {
-    title: 'Van wetenschappelijk onderzoek naar betere oogzorg.',
+    title: 'Medische AI voor toegankelijke oogzorg',
     intro: 'DonNed ontwikkelt en valideert AI-modellen voor de analyse van netvliesbeelden. Door wetenschappelijk onderzoek, klinische expertise en kunstmatige intelligentie te combineren, dragen wij bij aan vroegtijdige opsporing van oogziekten en toegankelijke, kwalitatief hoogwaardige oogzorg.',
     topic: 'Wetenschap · Medische AI · Klinische validatie',
   },
   partners: {
     intro: 'Samen met wetenschappelijke en klinische partners werken wij aan de ontwikkeling en validatie van medische AI.',
     items: [
-      { name: 'Rotterdam Ophthalmic Institute' },
+      { name: 'Het oog ziekenhuis Rotterdam', logo: 'oog ziekenhuis rotterdam.png' },
       { name: 'Erasmus MC', logo: 'erasmus mc.png' },
     ],
   },
@@ -45,8 +45,7 @@ export const homepageNl = {
     ],
   },
   retscan: {
-    label: 'Onze AI-technologie',
-    title: 'RetScan – Intelligente triage van netvliesbeelden',
+    title: 'Intelligente triage van netvliesbeelden',
     intro: 'RetScan is ontwikkeld voor de geautomatiseerde analyse van fundusfoto’s bij screening op diabetische retinopathie.',
     triage: 'Het algoritme is ontwikkeld om onderscheid te maken tussen negatieve screeningsonderzoeken en onderzoeken die verdere beoordeling vereisen.',
   },
