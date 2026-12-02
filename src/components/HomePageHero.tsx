@@ -8,8 +8,8 @@ export default function HomePageHero() {
     <section className="home-hero">
       <div className="shell home-hero-layout">
         <div className="home-hero-copy">
-          <h1>Medische AI voor netvliesanalyse</h1>
-          <p>Bij DonNed onderzoeken, ontwikkelen en valideren we AI-modellen die netvliesbeelden analyseren. Met RetScan brengen we dat onderzoek samen in technologie voor oogscreening.</p>
+          <h1>Medische AI voor toegankelijke oogzorg</h1>
+          <p>DonNed ontwikkelt en valideert AI-modellen voor de analyse van netvliesbeelden. Door wetenschappelijk onderzoek, klinische expertise en kunstmatige intelligentie te combineren, dragen wij bij aan vroegtijdige opsporing van oogziekten en toegankelijke, kwalitatief hoogwaardige oogzorg.</p>
           <div className="actions">
             <Button href={siteUrl('/contact/')}>{ui.meet}</Button>
             <a className="text-link" href={siteUrl('/retscan/')}>{ui.discover}</a>

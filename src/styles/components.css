@@ -299,7 +299,7 @@
 }
 .lead {
   font-size: clamp(1.05rem, 2vw, 1.45rem);
-  margin: 0.8rem 0 1.35rem;
+  margin: 0.8rem 0 0.8rem;
 }
 .metric-grid,
 .compact-stats {

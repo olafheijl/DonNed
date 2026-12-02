@@ -70,33 +70,39 @@ export default function HomePage() {
         </div>
       </section>
       <PageSection title={sections.challenge} tone="mist">
-        <div className="split">
-          <div>
-            <p className="lead">
-              Goed kunnen zien maakt verschil bij lezen, werken en zelfstandig reizen. Tegelijk kunnen sommige oogafwijkingen zich ontwikkelen voordat iemand merkt dat het zicht achteruitgaat. De maatschappelijke uitdaging is om oogzorg op tijd beschikbaar te maken voor mensen die haar nodig hebben, van screening tot een eerste afspraak en zo nodig verdere behandeling.
-            </p>
-            <dl className="compact-stats">
-              {[
-                'Zorgvraag',
-                'Toegang tot oogzorg',
-                'Maatschappelijke impact',
-              ].map((label) => (
-                <div key={label}>
-                  <dt>{label}</dt>
-                  <dd>
-                    <strong>[Statistiek]</strong>
-                    <span>[Wetenschappelijke bron]</span>
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-          <VisualPlaceholder label="[Afbeelding maatschappelijke zorguitdaging]" />
-        </div>
+        <h3>Oogzorg toegankelijk houden</h3>
+        <p className="lead">
+          De vraag naar oogheelkundige zorg neemt toe door vergrijzing, een groeiende zorgvraag en betere behandelmogelijkheden. Tegelijkertijd staat de beschikbare capaciteit van oogartsen en optometristen onder druk.
+        </p>
+        <p className="lead">
+          Veel oogziekten kunnen zich ontwikkelen zonder dat patiënten in een vroeg stadium klachten ervaren. Vroegtijdige opsporing is daarom essentieel om tijdige behandeling mogelijk te maken.
+        </p>
+        <p className="lead">
+          DonNed ontwikkelt medische AI die kan bijdragen aan efficiëntere screening en een betere inzet van beschikbare zorgcapaciteit. Zo ontstaat ruimte voor patiënten die specialistische oogzorg nodig hebben.
+        </p>
+        <p className="lead">
+          Deze ambitie sluit aan bij de visie <i>Juiste oogzorg op de juiste plek</i> van het Nederlands Oogheelkundig Gezelschap, de Optometristen Vereniging Nederland en de Oogvereniging. 
+        </p>
+        <dl className="compact-stats">
+          {[
+            'Zorgvraag',
+            'Toegang tot oogzorg',
+            'Maatschappelijke impact',
+          ].map((label) => (
+            <div key={label}>
+              <dt>{label}</dt>
+              <dd>
+                <strong>[Statistiek]</strong>
+                <span>[Wetenschappelijke bron]</span>
+              </dd>
+            </div>
+          ))}
+        </dl>
       </PageSection>
       <PageSection
         title={sections.science}
-        intro="[Beschrijving klinische validatie]"
+        intro="De ontwikkeling van betrouwbare medische AI begint bij een klinische onderzoeksvraag. Bij DonNed combineren we oogheelkundige expertise, wetenschappelijk onderzoek en kunstmatige intelligentie.
+               Het initiële RetScan-model is onafhankelijk klinisch gevalideerd. De inzichten uit deze validatie vormen een belangrijk fundament voor de verdere ontwikkeling en optimalisatie van onze AI-modellen."
         tone="dark"
       >
         <ResearchMetrics />
