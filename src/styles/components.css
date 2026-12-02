@@ -426,10 +426,13 @@
   line-height: 1.55;
 }
 .footer nav {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.25rem;
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(4, auto);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  justify-items: start;
+  gap: 0.25rem 1rem;
   font-size: 0.875rem;
 }
 .footer h2 {
@@ -437,9 +440,9 @@
 }
 .footer-base {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.25rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem clamp(0.75rem, 3vw, 1.25rem);
   padding-block: 1rem;
   margin-top: 2rem;
   border-top: 1px solid #325560;
