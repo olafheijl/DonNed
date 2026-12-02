@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import SectionParagraphs from './SectionParagraphs';
 import { siteUrl } from '../sitePaths';
 import Button from './Button';
@@ -5,20 +6,25 @@ import VisualPlaceholder from './VisualPlaceholder';
 import { homeFundusImage, ui } from '../content';
 import { homepageNl } from '../content/homepageNl';
 
-export default function HomePageHero() {
+export default function HomePageHero({
+  title = homepageNl.hero.title,
+  paragraphs = homepageNl.hero.paragraphs,
+  topic = homepageNl.hero.topic,
+  actions,
+}: { title?: string; paragraphs?: readonly string[]; topic?: string; actions?: ReactNode }) {
   return (
     <section className="home-hero">
       <div className="shell home-hero-layout">
         <div className="home-hero-copy">
-          <h1>{homepageNl.hero.title}</h1>
-          <SectionParagraphs paragraphs={homepageNl.hero.paragraphs} />
+          <h1>{title}</h1>
+          <SectionParagraphs paragraphs={paragraphs} />
           <div className="actions">
-            <Button href={siteUrl('/contact/')}>{ui.meet}</Button>
-            <a className="text-link" href={siteUrl('/retscan/')}>{ui.discover}</a>
+            {actions ?? <>
+              <Button href={siteUrl('/contact/')}>{ui.meet}</Button>
+              <a className="text-link" href={siteUrl('/retscan/')}>{ui.discover}</a>
+            </>}
           </div>
-          <p className="home-hero-topic">
-            {homepageNl.hero.topic}
-          </p>
+          {topic && <p className="home-hero-topic">{topic}</p>}
         </div>
         {homeFundusImage ? (
           <img

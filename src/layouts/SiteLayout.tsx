@@ -18,7 +18,7 @@ export default function SiteLayout({
       </a>
       <SiteHeader pathname={pathname} />
       <main id="inhoud">{children}</main>
-      <SiteFooter description={pathname === '/' ? homepageNl.footer : undefined} />
+      <SiteFooter description={(pathname === '/' || pathname === '/retscan/') ? homepageNl.footer : undefined} />
     </>
   );
 }
