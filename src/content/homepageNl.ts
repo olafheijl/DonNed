@@ -21,10 +21,10 @@ export const homepageNl = {
       'Onze ambitie sluit aan bij Juiste oogzorg op de juiste plek, de visie van het Nederlands Oogheelkundig Gezelschap, de Optometristen Vereniging Nederland en de Oogvereniging (maart 2020).',
     ],
     items: [
-      { title: 'Groeiende zorgvraag', description: 'Een toenemende behoefte aan oogheelkundige zorg.' },
-      { title: 'Beperkte zorgcapaciteit', description: 'Een groeiende druk op oogartsen en optometristen.' },
-      { title: 'Vroegtijdige opsporing', description: 'Afwijkingen herkennen voordat klachten ontstaan.' },
-    ],
+      { icon: 'growth', title: 'Groeiende zorgvraag', description: 'Een toenemende behoefte aan oogheelkundige zorg.' },
+      { icon: 'capacity', title: 'Beperkte zorgcapaciteit', description: 'Een groeiende druk op oogartsen en optometristen.' },
+      { icon: 'detection', title: 'Vroegtijdige opsporing', description: 'Afwijkingen herkennen voordat klachten ontstaan.' },
+    ] as const,
   },
   science: {
     title: 'Wetenschap als fundament voor medische AI',
@@ -43,16 +43,17 @@ export const homepageNl = {
     title: 'Van klinische onderzoeksvraag naar medische AI',
     paragraphs: ['DonNed brengt medische kennis, wetenschappelijk onderzoek en technologische expertise samen in de ontwikkeling van AI-modellen voor netvliesanalyse.'],
     steps: [
-      { title: 'Wetenschappelijk onderzoek', description: 'Klinische vraagstukken, medische expertise en onderzoeksdata vormen de basis voor nieuwe AI-toepassingen.' },
-      { title: 'AI-modelontwikkeling', description: 'Ontwikkeling, training en optimalisatie van modellen voor de herkenning van oogheelkundige afwijkingen.' },
-      { title: 'Klinische validatie', description: 'Wetenschappelijke evaluatie van modelprestaties, betrouwbaarheid en klinische toepasbaarheid.' },
-    ],
+      { icon: 'research', title: 'Wetenschappelijk onderzoek', description: 'Klinische vraagstukken, medische expertise en onderzoeksdata vormen de basis voor nieuwe AI-toepassingen.' },
+      { icon: 'model', title: 'AI-modelontwikkeling', description: 'Ontwikkeling, training en optimalisatie van modellen voor de herkenning van oogheelkundige afwijkingen.' },
+      { icon: 'validation', title: 'Klinische validatie', description: 'Wetenschappelijke evaluatie van modelprestaties, betrouwbaarheid en klinische toepasbaarheid.' },
+    ] as const,
   },
   retscan: {
     title: 'Intelligente triage van netvliesbeelden',
     paragraphs: [
       'RetScan is ontwikkeld voor de geautomatiseerde analyse van fundusfoto’s bij screening op diabetische retinopathie.',
       'Het algoritme is ontwikkeld om onderscheid te maken tussen negatieve screeningsonderzoeken en onderzoeken die verdere beoordeling vereisen.',
+      'Door negatieve screeningsonderzoeken geautomatiseerd af te handelen, kan de beschikbare zorgcapaciteit gerichter worden ingezet.',
     ],
   },
   research: {

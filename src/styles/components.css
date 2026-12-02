@@ -301,8 +301,7 @@
   font-size: clamp(1.05rem, 2vw, 1.45rem);
   margin: 0.8rem 0 0.8rem;
 }
-.metric-grid,
-.compact-stats {
+.metric-grid {
   display: grid;
   gap: 1rem;
   margin: 0 0 1.8rem;
@@ -310,28 +309,21 @@
 .metric-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
-.compact-stats {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-.metric-grid div,
-.compact-stats div {
+.metric-grid div {
   border-top: 1px solid var(--petrol);
   padding-block: 1rem;
   overflow-wrap: anywhere;
 }
-.metric-grid dt,
-.compact-stats dt {
+.metric-grid dt {
   font-size: 0.84rem;
   font-weight: 700;
 }
-.metric-grid strong,
-.compact-stats strong {
+.metric-grid strong {
   display: block;
   padding-block: 0.65rem;
   font-size: clamp(0.96rem, 1.6vw, 1.24rem);
 }
-.metric-grid dd span,
-.compact-stats dd span {
+.metric-grid dd span {
   display: block;
   font-size: 0.78rem;
 }
@@ -362,6 +354,18 @@
   font-size: 0.8rem;
   font-weight: 750;
 }
+
+.step-index-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.step-index-with-icon svg {
+  inline-size: 1.65rem;
+  flex: none;
+}
+
 .editorial-grid {
   margin-bottom: 1rem;
 }
@@ -597,10 +601,6 @@
   .footer-grid {
     grid-template-columns: minmax(0, 1fr);
   }
-  .compact-stats {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -617,8 +617,52 @@
 .retscan-intro {
   align-self: start;
 }
+.retscan-intro > h3 {
+  margin-block-start: 1.25rem;
+}
 .retscan-figure {
   display: block;
   width: 100%;
   height: auto;
+}
+.care-challenge {
+  align-items: start;
+}
+
+.care-challenge .section-paragraphs {
+  margin-block: 0;
+}
+
+.care-challenge-points {
+  --care-icon-size: 1.65rem;
+  --care-icon-gap: 0.8rem;
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.care-challenge-points > div {
+  padding: clamp(0.9rem, 2vw, 1.25rem);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.care-challenge-points dt {
+  display: flex;
+  align-items: center;
+  gap: var(--care-icon-gap);
+  font-weight: 750;
+}
+
+.care-challenge-points svg {
+  flex: none;
+  inline-size: var(--care-icon-size);
+  color: var(--teal);
+}
+
+.care-challenge-points dd {
+  margin-block-start: 0.3rem;
+  margin-inline-start: calc(var(--care-icon-size) + var(--care-icon-gap));
+  color: var(--muted);
 }
