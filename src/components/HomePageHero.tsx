@@ -11,7 +11,8 @@ export default function HomePageHero({
   paragraphs = homepageNl.hero.paragraphs,
   topic = homepageNl.hero.topic,
   actions,
-}: { title?: string; paragraphs?: readonly string[]; topic?: string; actions?: ReactNode }) {
+  visual,
+}: { title?: string; paragraphs?: readonly string[]; topic?: string; actions?: ReactNode; visual?: ReactNode }) {
   return (
     <section className="home-hero">
       <div className="shell home-hero-layout">
@@ -26,7 +27,7 @@ export default function HomePageHero({
           </div>
           {topic && <p className="home-hero-topic">{topic}</p>}
         </div>
-        {homeFundusImage ? (
+        {visual ?? (homeFundusImage ? (
           <img
             className="home-hero-photo"
             src={siteUrl(homeFundusImage)}
@@ -37,7 +38,7 @@ export default function HomePageHero({
           />
         ) : (
           <VisualPlaceholder label="[Afbeelding netvliesanalyse]" kind="retina" />
-        )}
+        ))}
       </div>
     </section>
   );

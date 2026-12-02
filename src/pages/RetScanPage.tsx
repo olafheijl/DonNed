@@ -1,3 +1,4 @@
+import BrandLogo from '../components/BrandLogo';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
 import ContactCallout from '../components/ContactCallout';
@@ -17,6 +18,7 @@ export default function RetScanPage() {
       <HomePageHero
         {...copy.hero}
         topic=""
+        visual={<div className="retscan-hero-logo"><BrandLogo product /></div>}
         actions={<>
           <Button href={siteUrl('/contact/')}>Neem contact op</Button>
           <Button variant="petrol" href="#werking-retscan">Ontdek hoe RetScan werkt</Button>
@@ -38,7 +40,7 @@ export default function RetScanPage() {
       <PageSection {...copy.workflow} id="werking-retscan" tone="mist">
         <SectionParagraphs paragraphs={copy.workflow.paragraphs} />
         <ModelPipeline steps={copy.workflow.steps} />
-        <p className="retscan-note">Conceptuele weergave van het beoogde screeningsproces. De stappen beschrijven geen reeds gecertificeerde toepassing.</p>
+        <h3>Twee mogelijke vervolgstappen na de analyse</h3>
         <dl className="retscan-outcomes">
           {copy.workflow.outcomes.map(({ title, description }, index) => (
             <div className={index === 0 ? 'retscan-outcome-negative' : 'retscan-outcome-review'} key={title}>
@@ -47,6 +49,9 @@ export default function RetScanPage() {
             </div>
           ))}
         </dl>
+        <p className="retscan-note">
+          De vier analysestappen en de twee vervolgroutes hierboven laten zien hoe het beoogde screeningsproces is ingericht. Dit schema beschrijft geen reeds gecertificeerde toepassing.
+        </p>
       </PageSection>
       <PageSection {...copy.explainability} tone="dark">
         <div className="split">
@@ -69,7 +74,16 @@ export default function RetScanPage() {
             <p>Bron: <a className="text-link" href={siteUrl(verifiedRetScanEvidence.sourceUrl)}>{verifiedRetScanEvidence.source}</a></p>
           </>
         )}
-        <p className="retscan-note">De validatie heeft betrekking op het initiële RetScan-model. De bevindingen gelden niet automatisch voor latere modelversies.</p>
+        <aside className="retscan-validation-note" aria-labelledby="retscan-validation-note-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 11v5m0-8h.01" />
+          </svg>
+          <div>
+            <strong id="retscan-validation-note-title">Voor welk model geldt de validatie?</strong>
+            <p>De validatie heeft betrekking op het initiële RetScan-model. De bevindingen gelden niet automatisch voor latere modelversies.</p>
+          </div>
+        </aside>
         <div className="actions">
           <Button href={siteUrl('/onderzoek-validatie/')}>Meer over onderzoek & validatie</Button>
         </div>
