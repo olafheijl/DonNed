@@ -56,7 +56,10 @@ export default function RetScanPage() {
       <PageSection {...copy.explainability} tone="dark">
         <div className="split">
           <SectionParagraphs paragraphs={copy.explainability.paragraphs} />
-          <ImageComparison exampleImage={siteUrl('/beelden/OD.png')} />
+          <ImageComparison images={{
+            original: { src: siteUrl('/beelden/origineel fundus.png'), width: 916, height: 874 },
+            heatmap: { src: siteUrl('/beelden/fundus heatmap.png'), width: 920, height: 862 },
+          }} />
         </div>
       </PageSection>
       <PageSection {...copy.validation} tone="mist">

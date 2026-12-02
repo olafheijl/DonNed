@@ -55,12 +55,12 @@
   border-color: color-mix(in srgb, var(--orange) 45%, white);
 }
 
-.comparison-example {
+.comparison-paired {
   width: 100%;
   margin: 0;
 }
 
-.comparison-example .comparison-stage {
+.comparison-paired .comparison-stage {
   aspect-ratio: 1.45;
   background: var(--night-deep);
   border: 1px solid #648693;
@@ -68,7 +68,7 @@
   overflow: hidden;
 }
 
-.comparison-example .comparison-stage:focus-within {
+.comparison-paired .comparison-stage:focus-within {
   outline: 2px solid var(--white);
   outline-offset: 3px;
 }
@@ -88,20 +88,9 @@
   object-fit: contain;
 }
 
-.comparison-example-overlay {
-  background: var(--night);
-  clip-path: inset(0 0 0 var(--reveal));
-}
-
-.comparison-example-overlay img { opacity: 0.3; }
-
-.comparison-example-overlay span {
-  position: absolute;
-  inset-block-end: 0.6rem;
-  inset-inline-end: 0.6rem;
-  padding: 0.25rem 0.45rem;
+.comparison-heatmap {
   background: var(--night-deep);
-  font-size: 0.75rem;
+  clip-path: inset(0 0 0 var(--reveal));
 }
 
 .comparison-divider {
@@ -125,7 +114,7 @@
   transform: translateY(-50%);
 }
 
-.comparison-example input {
+.comparison-paired input {
   position: absolute;
   inset: 0;
   inline-size: 100%;
@@ -135,7 +124,7 @@
   opacity: 0;
 }
 
-.comparison-example figcaption {
+.comparison-paired figcaption {
   display: block;
   margin-block-start: 0.65rem;
   color: #c9dee3;
