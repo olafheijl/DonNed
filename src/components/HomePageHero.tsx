@@ -1,24 +1,33 @@
+import type { ReactNode } from 'react';
+import SectionParagraphs from './SectionParagraphs';
 import { siteUrl } from '../sitePaths';
 import Button from './Button';
 import VisualPlaceholder from './VisualPlaceholder';
 import { homeFundusImage, ui } from '../content';
+import { homepageNl } from '../content/homepageNl';
 
-export default function HomePageHero() {
+export default function HomePageHero({
+  title = homepageNl.hero.title,
+  paragraphs = homepageNl.hero.paragraphs,
+  topic = homepageNl.hero.topic,
+  actions,
+  visual,
+}: { title?: string; paragraphs?: readonly string[]; topic?: string; actions?: ReactNode; visual?: ReactNode }) {
   return (
     <section className="home-hero">
       <div className="shell home-hero-layout">
         <div className="home-hero-copy">
-          <h1>Medische AI voor netvliesanalyse</h1>
-          <p>Bij DonNed onderzoeken, ontwikkelen en valideren we AI-modellen die netvliesbeelden analyseren. Met RetScan brengen we dat onderzoek samen in technologie voor oogscreening.</p>
+          <h1>{title}</h1>
+          <SectionParagraphs paragraphs={paragraphs} />
           <div className="actions">
-            <Button href={siteUrl('/contact/')}>{ui.meet}</Button>
-            <a className="text-link" href={siteUrl('/retscan/')}>{ui.discover}</a>
+            {actions ?? <>
+              <Button href={siteUrl('/contact/')}>{ui.meet}</Button>
+              <a className="text-link" href={siteUrl('/retscan/')}>{ui.discover}</a>
+            </>}
           </div>
-          <p className="home-hero-topic">
-            Onderzoek · Medische AI · Klinische validatie
-          </p>
+          {topic && <p className="home-hero-topic">{topic}</p>}
         </div>
-        {homeFundusImage ? (
+        {visual ?? (homeFundusImage ? (
           <img
             className="home-hero-photo"
             src={siteUrl(homeFundusImage)}
@@ -29,7 +38,7 @@ export default function HomePageHero() {
           />
         ) : (
           <VisualPlaceholder label="[Afbeelding netvliesanalyse]" kind="retina" />
-        )}
+        ))}
       </div>
     </section>
   );

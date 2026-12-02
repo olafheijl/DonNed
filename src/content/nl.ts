@@ -8,8 +8,8 @@ export const navigation = [
 
 export const ui = {
   skip: 'Naar inhoud', menu: 'Menu', mainNav: 'Hoofdnavigatie', footerNav: 'Footernavigatie',
-  meet: 'Plan een kennismaking', discover: 'Ontdek RetScan', research: 'Bekijk ons onderzoek',
-  technology: 'Ontdek onze technologie', publications: 'Bekijk onze publicaties',
+  meet: 'Plan een kennismaking', discover: 'Ontdek RetScan', research: 'Meer over ons onderzoek & validatie',
+  technology: 'Meer over onze technologie', publications: 'Bekijk onze publicaties',
   collaborate: 'Samenwerken met DonNed', contact: 'Neem contact op', more: 'Lees meer',
   all: 'Alles', filter: 'Filter op categorie', send: 'Versturen',
   required: 'Vul dit veld in.', emailError: 'Vul een geldig e-mailadres in.',
@@ -66,17 +66,6 @@ export const publications = [{
 
 // Set this to '/beelden/fundus.jpg' after adding the photo to public/beelden.
 export const homeFundusImage: string = '/beelden/Rechts Centraal.png';
-
-export const homepagePartners = [
-  { name: 'LUMC', logo: 'LUMC.webp' },
-  { name: 'Alrijne', logo: 'alrijne.png' },
-  { name: 'Amsterdam UMC', logo: 'amsterdam umc.png' },
-  { name: 'Erasmus MC', logo: 'erasmus mc.png' },
-  { name: 'Hogeschool Rotterdam', logo: 'hogeschool rotterdam.png' },
-  { name: 'Hogeschool Utrecht', logo: 'hogeschool utrecht.png' },
-  { name: 'Het Oogziekenhuis Rotterdam', logo: 'oog ziekenhuis rotterdam.png' },
-  { name: 'Star-shl', logo: 'star shl.jpg' },
-];
 
 export const pipeline = [
   {

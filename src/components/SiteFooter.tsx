@@ -2,7 +2,7 @@ import { siteUrl } from '../sitePaths';
 import BrandLogo from './BrandLogo';
 import { navigation, ui } from '../content';
 
-export default function SiteFooter() {
+export default function SiteFooter({ description = '[Korte bedrijfsomschrijving]' }: { description?: string }) {
   return (
     <footer className="footer">
       <div className="shell footer-grid">
@@ -10,7 +10,7 @@ export default function SiteFooter() {
           <a className="brand" href={siteUrl('/')} aria-label="DonNed — Home">
             <BrandLogo />
           </a>
-          <p>[Korte bedrijfsomschrijving]</p>
+          <p className="footer-description">{description}</p>
         </div>
         <nav aria-label={ui.footerNav}>
           {navigation.map(([path, label]) => (
