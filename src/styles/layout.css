@@ -85,3 +85,16 @@
     box-shadow: 0 -0.25rem 0.9rem rgb(16 43 63 / 9%);
   }
 }
+
+.section-paragraphs {
+  max-inline-size: 70ch;
+  margin-block: 0.75rem 1rem;
+}
+
+.section-paragraphs > p {
+  margin: 0;
+}
+
+.section-paragraphs > p + p {
+  margin-block-start: 0.75rem;
+}

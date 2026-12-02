@@ -43,7 +43,7 @@ export const routes: Route[] = [
   {
     path: '/',
     title: 'Home',
-    description: homepageNl.hero.intro,
+    description: homepageNl.hero.paragraphs.join(' '),
     Page: HomePage,
   },
   ...(Object.keys(pageComponents) as Array<keyof typeof pages>).map((slug) => ({

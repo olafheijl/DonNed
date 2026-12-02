@@ -21,12 +21,9 @@
   text-wrap: balance;
 }
 
-.home-hero-copy > p {
+.home-hero-copy > .section-paragraphs {
   max-width: 42ch;
   color: var(--muted);
-}
-
-.home-hero-copy > p:first-of-type {
   font-size: clamp(1rem, 1.7vw, 1.25rem);
 }
 
@@ -73,7 +70,7 @@
     min-block-size: auto;
   }
 
-  .home-hero-copy > p,
+  .home-hero-copy > .section-paragraphs,
   .home-hero .home-hero-topic,
   .home-hero .text-link {
     color: var(--ink);

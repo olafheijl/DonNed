@@ -1,3 +1,4 @@
+import SectionParagraphs from '../components/SectionParagraphs';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
 import { useEffect, useRef } from 'react';
@@ -60,22 +61,17 @@ export default function HomePage() {
       <section className="partner-strip">
         <div className="shell">
           <header className="strip-heading">
-            <h2>{sections.partners}</h2>
+            <h2>{homepageNl.partners.title}</h2>
             <a className="text-link" href={siteUrl('/samenwerkingen/')}>
               Bekijk samenwerkingen <span aria-hidden="true">→</span>
             </a>
           </header>
-          <p>{homepageNl.partners.intro}</p>
+          <SectionParagraphs paragraphs={homepageNl.partners.paragraphs} />
           <PartnerCarousel partners={homepageNl.partners.items} />
         </div>
       </section>
       <PageSection title={homepageNl.challenge.title} tone="mist">
-        {homepageNl.challenge.paragraphs.map((paragraph) => (
-          <p className="lead" key={paragraph}>{paragraph}</p>
-        ))}
-        <p className="lead">
-          Onze ambitie sluit aan bij <cite>Juiste oogzorg op de juiste plek</cite>, de visie van het Nederlands Oogheelkundig Gezelschap, de Optometristen Vereniging Nederland en de Oogvereniging (maart 2020).
-        </p>
+        <SectionParagraphs paragraphs={homepageNl.challenge.paragraphs} />
         <dl className="compact-stats">
           {homepageNl.challenge.items.map(({ title, description }) => (
             <div key={title}>
@@ -85,8 +81,8 @@ export default function HomePage() {
           ))}
         </dl>
       </PageSection>
-      <PageSection title={homepageNl.science.title} intro={homepageNl.science.intro} tone="dark">
-        <p>{homepageNl.science.validation}</p>
+      <PageSection title={homepageNl.science.title} tone="dark">
+        <SectionParagraphs paragraphs={homepageNl.science.paragraphs} />
         <dl className="metric-grid">
           {homepageNl.science.outcomes.map(({ group, measure }) => (
             <div key={`${group}-${measure}`}>
@@ -106,7 +102,7 @@ export default function HomePage() {
             kind="architecture"
           />
           <div>
-            <p className="lead">{homepageNl.technology.intro}</p>
+            <SectionParagraphs paragraphs={homepageNl.technology.paragraphs} />
             <a className="text-link" href={siteUrl('/ai-technologie/')}>
               {ui.technology} <span aria-hidden="true">→</span>
             </a>
@@ -118,10 +114,8 @@ export default function HomePage() {
         <div className="split">
           <div className="retscan-intro">
             <BrandLogo product />
-            <p className="meta">{homepageNl.retscan.label}</p>
             <h3>{homepageNl.retscan.title}</h3>
-            <p className="lead">{homepageNl.retscan.intro}</p>
-            <p className="lead">{homepageNl.retscan.triage}</p>
+            <SectionParagraphs paragraphs={homepageNl.retscan.paragraphs} />
             <Button href={siteUrl('/retscan/')}>
               {ui.discover}
             </Button>
@@ -134,20 +128,14 @@ export default function HomePage() {
           />
         </div>
       </PageSection>
-      <PageSection title={homepageNl.research.title} intro={homepageNl.research.intro} tone="mist">
+      <PageSection title={homepageNl.research.title} tone="mist">
         <div className="split">
           <VisualPlaceholder
             label="[Visualisatie onderzoeksproject]"
             kind="graph"
           />
           <div>
-            {homepageNl.research.areas.map(({ status, title, description }) => (
-              <div key={title}>
-                <p className="meta">{status}</p>
-                <h3>{title}</h3>
-                <p>{description}</p>
-              </div>
-            ))}
+            <SectionParagraphs paragraphs={homepageNl.research.paragraphs} />
             <a className="text-link" href={siteUrl('/onderzoek-validatie/#projecten')}>
               {ui.research} →
             </a>
@@ -156,12 +144,11 @@ export default function HomePage() {
       </PageSection>
       <PageSection title={sections.news}>
         <div className="article-grid">
-          {homepageNl.news.map(({ meta, title, description, source }) => (
+          {homepageNl.news.map(({ meta, title, paragraphs }) => (
             <article key={title}>
               <p className="meta">{meta}</p>
               <h3>{title}</h3>
-              <p>{description}</p>
-              <p>Bron: <cite>{source}</cite></p>
+              <SectionParagraphs paragraphs={paragraphs} />
             </article>
           ))}
         </div>

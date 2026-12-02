@@ -1,3 +1,4 @@
+import SectionParagraphs from './SectionParagraphs';
 import { siteUrl } from '../sitePaths';
 import Button from './Button';
 import VisualPlaceholder from './VisualPlaceholder';
@@ -10,7 +11,7 @@ export default function HomePageHero() {
       <div className="shell home-hero-layout">
         <div className="home-hero-copy">
           <h1>{homepageNl.hero.title}</h1>
-          <p>{homepageNl.hero.intro}</p>
+          <SectionParagraphs paragraphs={homepageNl.hero.paragraphs} />
           <div className="actions">
             <Button href={siteUrl('/contact/')}>{ui.meet}</Button>
             <a className="text-link" href={siteUrl('/retscan/')}>{ui.discover}</a>
