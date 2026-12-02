@@ -108,7 +108,7 @@ export default function HomePage() {
           {ui.research}
         </Button>
       </PageSection>
-      <PageSection title={homepageNl.technology.title}>
+      <PageSection title={homepageNl.technology.title} tone="mist">
         <div className="split">
           <VisualPlaceholder
             label="[Visualisatie modelarchitectuur]"
@@ -123,7 +123,7 @@ export default function HomePage() {
         </div>
         <ModelPipeline steps={homepageNl.technology.steps} />
       </PageSection>
-      <PageSection title="RetScan" tone="mist" hideTitle>
+      <PageSection title="RetScan" hideTitle>
         <div className="split">
           <div className="retscan-intro">
             <BrandLogo product />
@@ -141,21 +141,7 @@ export default function HomePage() {
           />
         </div>
       </PageSection>
-      <PageSection title={homepageNl.research.title} tone="mist">
-        <div className="split">
-          <VisualPlaceholder
-            label="[Visualisatie onderzoeksproject]"
-            kind="graph"
-          />
-          <div>
-            <SectionParagraphs paragraphs={homepageNl.research.paragraphs} />
-            <a className="text-link" href={siteUrl('/onderzoek-validatie/#projecten')}>
-              {ui.research} →
-            </a>
-          </div>
-        </div>
-      </PageSection>
-      <PageSection title={sections.news}>
+      <PageSection title={sections.news} tone="mist">
         <div className="article-grid">
           {homepageNl.news.map(({ meta, title, paragraphs }) => (
             <article key={title}>
