@@ -92,3 +92,17 @@
     --visible-logos: 2;
   }
 }
+
+/* Give a short, static row more room than the scrolling carousel. */
+.partner-carousel[data-scroll-mobile='false'] {
+  --logo-gap: clamp(0.75rem, 4vw, 3rem);
+}
+
+.partner-carousel[data-scroll-mobile='false'] .partner-track {
+  grid-auto-columns: min(calc((100% - var(--logo-gap)) / 2), 17rem);
+  justify-content: center;
+}
+
+.partner-carousel[data-scroll-mobile='false'] .partner-logo img {
+  height: clamp(6.75rem, 15vw, 12rem);
+}
