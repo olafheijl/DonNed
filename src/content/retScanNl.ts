@@ -1,6 +1,6 @@
 export const retScanNl = {
   "hero": {
-    "title": "Intelligente triage voor betere oogzorg.",
+    "title": "Intelligente triage voor betere oogzorg",
     "paragraphs": [
       "RetScan is door DonNed ontwikkelde medische AI voor de geautomatiseerde analyse van netvliesbeelden. De technologie richt zich op het herkennen van diabetische retinopathie en het efficiënter organiseren van oogscreening.",
       "Door negatieve screeningsonderzoeken te onderscheiden van onderzoeken die verdere beoordeling vereisen, is RetScan ontwikkeld om bij te dragen aan een gerichtere inzet van beschikbare zorgcapaciteit."

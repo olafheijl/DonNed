@@ -22,7 +22,7 @@ export default function RetScanPage() {
           <Button variant="petrol" href="#werking-retscan">Ontdek hoe RetScan werkt</Button>
         </>}
       />
-      <PageSection {...copy.clinical} tone="mist">
+      <PageSection {...copy.clinical}>
         <div className="split">
           <div>
             <SectionParagraphs paragraphs={copy.clinical.paragraphs} />
@@ -35,7 +35,7 @@ export default function RetScanPage() {
           <img className="retscan-clinical-image" src={siteUrl('/beelden/OD.png')} alt="Fundusfoto met het netvlies, de bloedvaten en de oogzenuw" width={500} height={500} loading="lazy" />
         </div>
       </PageSection>
-      <PageSection {...copy.workflow} id="werking-retscan">
+      <PageSection {...copy.workflow} id="werking-retscan" tone="mist">
         <SectionParagraphs paragraphs={copy.workflow.paragraphs} />
         <ModelPipeline steps={copy.workflow.steps} />
         <p className="retscan-note">Conceptuele weergave van het beoogde screeningsproces. De stappen beschrijven geen reeds gecertificeerde toepassing.</p>

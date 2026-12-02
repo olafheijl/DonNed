@@ -8,8 +8,8 @@ export const navigation = [
 
 export const ui = {
   skip: 'Naar inhoud', menu: 'Menu', mainNav: 'Hoofdnavigatie', footerNav: 'Footernavigatie',
-  meet: 'Plan een kennismaking', discover: 'Ontdek RetScan', research: 'Bekijk ons onderzoek',
-  technology: 'Ontdek onze technologie', publications: 'Bekijk onze publicaties',
+  meet: 'Plan een kennismaking', discover: 'Ontdek RetScan', research: 'Meer over ons onderzoek & validatie',
+  technology: 'Meer over onze technologie', publications: 'Bekijk onze publicaties',
   collaborate: 'Samenwerken met DonNed', contact: 'Neem contact op', more: 'Lees meer',
   all: 'Alles', filter: 'Filter op categorie', send: 'Versturen',
   required: 'Vul dit veld in.', emailError: 'Vul een geldig e-mailadres in.',
