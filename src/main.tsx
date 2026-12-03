@@ -8,6 +8,7 @@ import './styles/homepage-hero.css';
 import './styles/partner-carousel.css';
 import './styles/retscan-page.css';
 import './styles/technology-page.css';
+import './styles/research-page.css';
 import App from './App';
 import { getRoute } from './routes';
 import { sitePath } from './sitePaths';
