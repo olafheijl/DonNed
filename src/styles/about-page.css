@@ -35,6 +35,10 @@
   background: #d7edee;
 }
 
+.about-points--mist > article {
+  background: var(--mist);
+}
+
 .about-purpose svg,
 .about-points svg {
   display: block;

@@ -47,7 +47,7 @@ export const pages = {
   'nieuws-inzichten': { title: 'Nieuws & inzichten', intro: 'Introductie nieuws en inzichten', visual: 'Afbeelding uitgelicht artikel', modules: [] },
   'over-donned': { title: 'Over DonNed', intro: 'Beschrijving DonNed', visual: 'Afbeelding DonNed',
     modules: ['Missie', 'Visie', 'Ontstaansgeschiedenis', 'Team', 'Expertise', 'Samenwerkingspartners'] },
-  'contact': { title: 'Contact', intro: 'Introductietekst contact', visual: '', modules: [] },
+  'contact': { title: 'Contact', intro: 'Heeft u een vraag over RetScan, ons onderzoek of de mogelijkheden voor samenwerking? We horen graag waar u meer over wilt weten.', visual: '', modules: [] },
   'privacyverklaring': { title: 'Privacyverklaring', intro: 'Tekst privacyverklaring', visual: '', modules: [] },
   'cookiebeleid': { title: 'Cookiebeleid', intro: 'Tekst cookiebeleid', visual: '', modules: [] },
 };

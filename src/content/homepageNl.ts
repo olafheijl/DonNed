@@ -8,7 +8,7 @@ export const homepageNl = {
     title: 'Academische en klinische samenwerkingen',
     paragraphs: ['Samen met wetenschappelijke en klinische partners werken wij aan de ontwikkeling en validatie van medische AI.'],
     items: [
-      { name: 'Het oog ziekenhuis Rotterdam', logo: 'oog ziekenhuis rotterdam.png' },
+      { name: 'Het Oogziekenhuis Rotterdam', logo: 'oog ziekenhuis rotterdam.png' },
       { name: 'Erasmus MC', logo: 'erasmus mc.png' },
     ],
   },

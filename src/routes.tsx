@@ -18,7 +18,7 @@ import NotFoundPage from './pages/NotFoundPage';
 import ResearchPage from './pages/ResearchPage';
 import RetScanPage from './pages/RetScanPage';
 import TechnologyPage from './pages/TechnologyPage';
-import { pages, placeholders } from './content';
+import { pages } from './content';
 
 type Route = {
   path: string;
@@ -40,6 +40,18 @@ const pageComponents = {
   cookiebeleid: CookiesPage,
 } satisfies Record<keyof typeof pages, ComponentType>;
 
+const pageDescriptions = {
+  retscan: retScanNl.hero.paragraphs.join(' '),
+  'ai-technologie': technologyNl.hero.paragraphs.join(' '),
+  'onderzoek-validatie': researchNl.hero.paragraphs.join(' '),
+  samenwerkingen: collaborationsNl.hero.paragraphs.join(' '),
+  'nieuws-inzichten': newsNl.hero.paragraphs.join(' '),
+  'over-donned': aboutNl.hero.paragraphs.join(' '),
+  contact: pages.contact.intro,
+  privacyverklaring: legalNl.privacyverklaring.intro,
+  cookiebeleid: legalNl.cookiebeleid.intro,
+} satisfies Record<keyof typeof pages, string>;
+
 export const notFound: Route = {
   path: '/404.html',
   title: 'Pagina niet gevonden',
@@ -57,7 +69,7 @@ export const routes: Route[] = [
   ...(Object.keys(pageComponents) as Array<keyof typeof pages>).map((slug) => ({
     path: `/${slug}/`,
     title: pages[slug].title,
-    description: slug === 'retscan' ? retScanNl.hero.paragraphs.join(' ') : slug === 'ai-technologie' ? technologyNl.hero.paragraphs.join(' ') : slug === 'onderzoek-validatie' ? researchNl.hero.paragraphs.join(' ') : slug === 'samenwerkingen' ? collaborationsNl.hero.paragraphs.join(' ') : slug === 'nieuws-inzichten' ? newsNl.hero.paragraphs.join(' ') : slug === 'over-donned' ? aboutNl.hero.paragraphs.join(' ') : slug === 'privacyverklaring' || slug === 'cookiebeleid' ? legalNl[slug].intro : placeholders(pages[slug].intro),
+    description: pageDescriptions[slug],
     Page: pageComponents[slug],
   })),
   ...publishedArticles.map((article) => ({

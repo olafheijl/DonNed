@@ -23,9 +23,9 @@ const team = teamMembers.filter(({ approved, name, role, expertise, intro, portr
 );
 const sightLine = publishedArticles.find(({ id }) => id === 'sightline-2025-03');
 
-function AboutPoints({ items }: { items: readonly AboutPoint[] }) {
+function AboutPoints({ items, tone }: { items: readonly AboutPoint[]; tone?: 'mist' }) {
   return (
-    <div className="about-points">
+    <div className={tone ? `about-points about-points--${tone}` : 'about-points'}>
       {items.map(({ title, paragraphs, icon }) => (
         <article key={title} data-section-reveal>
           <PipelineIcon name={icon} />
@@ -110,7 +110,7 @@ export default function AboutDonNedPage() {
 
       <PageSection title={copy.values.title} label={copy.values.label}>
         <SectionParagraphs paragraphs={copy.values.paragraphs} />
-        <AboutPoints items={copy.values.items} />
+        <AboutPoints items={copy.values.items} tone="mist" />
       </PageSection>
 
       {team.length > 0 && <PageSection title={copy.team.title} label={copy.team.label} id="ons-team">
