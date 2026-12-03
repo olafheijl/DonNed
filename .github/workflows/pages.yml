@@ -29,6 +29,7 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
+          DONNED_SITE_URL: ${{ steps.pages.outputs.origin }}
           DONNED_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
       - uses: actions/upload-pages-artifact@v3
         with:

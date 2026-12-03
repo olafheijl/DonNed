@@ -18,7 +18,7 @@ export default function SiteLayout({
       </a>
       <SiteHeader pathname={pathname} />
       <main id="inhoud">{children}</main>
-      <SiteFooter description={(pathname === '/' || pathname === '/retscan/' || pathname === '/ai-technologie/' || pathname === '/onderzoek-validatie/' || pathname === '/samenwerkingen/') ? homepageNl.footer : undefined} />
+      <SiteFooter description={(pathname === '/' || pathname === '/retscan/' || pathname === '/ai-technologie/' || pathname === '/onderzoek-validatie/' || pathname === '/samenwerkingen/' || pathname === '/over-donned/' || pathname === '/nieuws-inzichten/' || pathname.startsWith('/nieuws-inzichten/')) ? homepageNl.footer : undefined} />
     </>
   );
 }

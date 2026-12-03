@@ -40,3 +40,9 @@ Het contactformulier valideert lokaal en doet geen netwerkverzoek.
 3. Open na een geslaagde uitvoering de website via **Settings → Pages**. Zonder eigen domein is het adres `https://olafheijl.github.io/DonNed/`.
 
 De workflow bouwt de statische HTML, afbeeldingen en scripts in `dist/`. Lokale ontwikkeling blijft werken met `npm run dev`.
+
+## Nieuws beheren
+
+De nieuwsinhoud staat in `src/content/newsNl.ts`. Voeg goedgekeurde artikelen toe aan `entries` met status `published`. Verplaats een goedgekeurd concept vanuit `newsDrafts` naar `entries`. Alleen gepubliceerde artikelen krijgen een route, kaart, metadata en vermelding in de sitemap. Zet `featured: true` bij het uitgelichte artikel. De publicatievolgorde gebruikt alleen bekende datumgegevens.
+
+Met `newsDisplay` stel je het aantal artikelen op de homepage en het overzicht in. Filters verschijnen vanaf vier gepubliceerde artikelen met minstens twee gebruikte categorieën. GitHub Actions gebruikt de Pages-instellingen voor canonieke URL’s en de sitemap. Geef voor een eigen productiebuild zo nodig `DONNED_SITE_URL` en `DONNED_BASE_PATH` mee.

@@ -52,12 +52,6 @@ export const pages = {
   'cookiebeleid': { title: 'Cookiebeleid', intro: 'Tekst cookiebeleid', visual: '', modules: [] },
 };
 
-export const newsCategories = ['Onderzoek', 'Technologie', 'Samenwerkingen'];
-export const articles = newsCategories.map((category, index) => ({
-  slug: `artikel-${index + 1}`, category, title: '[Titel artikel]', date: '[Publicatiedatum]',
-  summary: '[Introductie artikel]', body: '[Artikeltekst]', image: '[Afbeelding artikel]',
-}));
-
 export const publications = [{
   title: '[Titel wetenschappelijke publicatie]', authors: '[Auteurs]', date: '[Publicatiedatum]',
   journal: '[Tijdschrift]', doi: '[DOI]', sourceLabel: '[Externe publicatielink]',

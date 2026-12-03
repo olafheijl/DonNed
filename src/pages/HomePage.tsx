@@ -1,3 +1,5 @@
+import ArticlePreviewGrid from '../components/ArticlePreviewGrid';
+import { newsDisplay, publishedArticles } from '../content/newsNl';
 import SectionParagraphs from '../components/SectionParagraphs';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
@@ -99,15 +101,7 @@ export default function HomePage() {
         </div>
       </PageSection>
       <PageSection title={sections.news} tone="mist">
-        <div className="article-grid">
-          {homepageNl.news.map(({ meta, title, paragraphs }) => (
-            <article key={title}>
-              <p className="meta">{meta}</p>
-              <h3>{title}</h3>
-              <SectionParagraphs paragraphs={paragraphs} />
-            </article>
-          ))}
-        </div>
+        <ArticlePreviewGrid items={publishedArticles.slice(0, newsDisplay.homepageLimit)} />
         <div className="actions">
           <Button href={siteUrl('/nieuws-inzichten/')}>
             Bekijk nieuws & inzichten
