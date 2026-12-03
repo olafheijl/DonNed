@@ -1,3 +1,4 @@
+import { technologyNl } from './content/technologyNl';
 import { retScanNl } from './content/retScanNl';
 import { homepageNl } from './content/homepageNl';
 import type { ComponentType } from 'react';
@@ -50,7 +51,7 @@ export const routes: Route[] = [
   ...(Object.keys(pageComponents) as Array<keyof typeof pages>).map((slug) => ({
     path: `/${slug}/`,
     title: pages[slug].title,
-    description: slug === 'retscan' ? retScanNl.hero.paragraphs.join(' ') : placeholders(pages[slug].intro),
+    description: slug === 'retscan' ? retScanNl.hero.paragraphs.join(' ') : slug === 'ai-technologie' ? technologyNl.hero.paragraphs.join(' ') : placeholders(pages[slug].intro),
     Page: pageComponents[slug],
   })),
   ...articles.map((article) => ({

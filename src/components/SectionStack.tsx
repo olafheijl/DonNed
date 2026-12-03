@@ -14,7 +14,7 @@ export default function SectionStack({ children }: { children: ReactNode }) {
       }
     }, { threshold: 0.08 });
 
-    for (const content of home.current.querySelectorAll(':scope > section:not(.home-hero) > .shell')) {
+    for (const content of home.current.querySelectorAll(':scope > section:not(.home-hero) > .shell, [data-section-reveal]')) {
       if (content.getBoundingClientRect().top >= window.innerHeight) observer.observe(content);
     }
 
