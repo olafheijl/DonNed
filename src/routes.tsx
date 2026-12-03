@@ -1,3 +1,9 @@
+import { legalNl } from './content/legalNl';
+import { aboutNl } from './content/aboutNl';
+import { articlePath, newsNl, publishedArticles, type NewsArticle } from './content/newsNl';
+import { collaborationsNl } from './content/collaborationsNl';
+import { researchNl } from './content/researchNl';
+import { technologyNl } from './content/technologyNl';
 import { retScanNl } from './content/retScanNl';
 import { homepageNl } from './content/homepageNl';
 import type { ComponentType } from 'react';
@@ -12,13 +18,14 @@ import NotFoundPage from './pages/NotFoundPage';
 import ResearchPage from './pages/ResearchPage';
 import RetScanPage from './pages/RetScanPage';
 import TechnologyPage from './pages/TechnologyPage';
-import { articles, pages, placeholders } from './content';
+import { pages } from './content';
 
 type Route = {
   path: string;
   title: string;
   description: string;
   Page: ComponentType;
+  article?: NewsArticle;
 };
 
 const pageComponents = {
@@ -32,6 +39,18 @@ const pageComponents = {
   privacyverklaring: PrivacyPage,
   cookiebeleid: CookiesPage,
 } satisfies Record<keyof typeof pages, ComponentType>;
+
+const pageDescriptions = {
+  retscan: retScanNl.hero.paragraphs.join(' '),
+  'ai-technologie': technologyNl.hero.paragraphs.join(' '),
+  'onderzoek-validatie': researchNl.hero.paragraphs.join(' '),
+  samenwerkingen: collaborationsNl.hero.paragraphs.join(' '),
+  'nieuws-inzichten': newsNl.hero.paragraphs.join(' '),
+  'over-donned': aboutNl.hero.paragraphs.join(' '),
+  contact: pages.contact.intro,
+  privacyverklaring: legalNl.privacyverklaring.intro,
+  cookiebeleid: legalNl.cookiebeleid.intro,
+} satisfies Record<keyof typeof pages, string>;
 
 export const notFound: Route = {
   path: '/404.html',
@@ -50,13 +69,14 @@ export const routes: Route[] = [
   ...(Object.keys(pageComponents) as Array<keyof typeof pages>).map((slug) => ({
     path: `/${slug}/`,
     title: pages[slug].title,
-    description: slug === 'retscan' ? retScanNl.hero.paragraphs.join(' ') : placeholders(pages[slug].intro),
+    description: pageDescriptions[slug],
     Page: pageComponents[slug],
   })),
-  ...articles.map((article) => ({
-    path: `/nieuws-inzichten/${article.slug}/`,
-    title: article.title,
-    description: article.summary,
+  ...publishedArticles.map((article) => ({
+    path: articlePath(article),
+    title: article.seo.title,
+    description: article.seo.description,
+    article,
     Page: () => <NewsArticlePage article={article} />,
   })),
 ];

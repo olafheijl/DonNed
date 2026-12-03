@@ -1,3 +1,5 @@
+import ArticlePreviewGrid from '../components/ArticlePreviewGrid';
+import { newsDisplay, publishedArticles } from '../content/newsNl';
 import SectionParagraphs from '../components/SectionParagraphs';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
@@ -11,6 +13,7 @@ import ContactCallout from '../components/ContactCallout';
 import BrandLogo from '../components/BrandLogo';
 import { ui, sections } from '../content';
 import { homepageNl } from '../content/homepageNl';
+import ImageComparison from '../components/ImageComparison';
 
 const challengeIcons = {
   growth: 'M3 19h18M5 15l5-5 4 3 6-7m-5 0h5v5',
@@ -91,24 +94,14 @@ export default function HomePage() {
               {ui.discover}
             </Button>
           </div>
-          <img
-            className="retscan-figure"
-            src={siteUrl('/beelden/Fundus analyse.png')}
-            alt="Visualisatie van RetScan"
-            loading="lazy"
-          />
+          <ImageComparison images={{
+                      original: { src: siteUrl('/beelden/origineel fundus.png'), width: 916, height: 874 },
+                      heatmap: { src: siteUrl('/beelden/fundus heatmap.png'), width: 920, height: 862 },
+                    }} />
         </div>
       </PageSection>
       <PageSection title={sections.news} tone="mist">
-        <div className="article-grid">
-          {homepageNl.news.map(({ meta, title, paragraphs }) => (
-            <article key={title}>
-              <p className="meta">{meta}</p>
-              <h3>{title}</h3>
-              <SectionParagraphs paragraphs={paragraphs} />
-            </article>
-          ))}
-        </div>
+        <ArticlePreviewGrid items={publishedArticles.slice(0, newsDisplay.homepageLimit)} />
         <div className="actions">
           <Button href={siteUrl('/nieuws-inzichten/')}>
             Bekijk nieuws & inzichten

@@ -47,16 +47,10 @@ export const pages = {
   'nieuws-inzichten': { title: 'Nieuws & inzichten', intro: 'Introductie nieuws en inzichten', visual: 'Afbeelding uitgelicht artikel', modules: [] },
   'over-donned': { title: 'Over DonNed', intro: 'Beschrijving DonNed', visual: 'Afbeelding DonNed',
     modules: ['Missie', 'Visie', 'Ontstaansgeschiedenis', 'Team', 'Expertise', 'Samenwerkingspartners'] },
-  'contact': { title: 'Contact', intro: 'Introductietekst contact', visual: '', modules: [] },
+  'contact': { title: 'Contact', intro: 'Heeft u een vraag over RetScan, ons onderzoek of de mogelijkheden voor samenwerking? We horen graag waar u meer over wilt weten.', visual: '', modules: [] },
   'privacyverklaring': { title: 'Privacyverklaring', intro: 'Tekst privacyverklaring', visual: '', modules: [] },
   'cookiebeleid': { title: 'Cookiebeleid', intro: 'Tekst cookiebeleid', visual: '', modules: [] },
 };
-
-export const newsCategories = ['Onderzoek', 'Technologie', 'Samenwerkingen'];
-export const articles = newsCategories.map((category, index) => ({
-  slug: `artikel-${index + 1}`, category, title: '[Titel artikel]', date: '[Publicatiedatum]',
-  summary: '[Introductie artikel]', body: '[Artikeltekst]', image: '[Afbeelding artikel]',
-}));
 
 export const publications = [{
   title: '[Titel wetenschappelijke publicatie]', authors: '[Auteurs]', date: '[Publicatiedatum]',

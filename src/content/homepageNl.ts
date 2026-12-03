@@ -8,7 +8,7 @@ export const homepageNl = {
     title: 'Academische en klinische samenwerkingen',
     paragraphs: ['Samen met wetenschappelijke en klinische partners werken wij aan de ontwikkeling en validatie van medische AI.'],
     items: [
-      { name: 'Het oog ziekenhuis Rotterdam', logo: 'oog ziekenhuis rotterdam.png' },
+      { name: 'Het Oogziekenhuis Rotterdam', logo: 'oog ziekenhuis rotterdam.png' },
       { name: 'Erasmus MC', logo: 'erasmus mc.png' },
     ],
   },
@@ -64,18 +64,6 @@ export const homepageNl = {
       'Glaucoom — conceptmodel gereed. Ontwikkeling van AI voor het identificeren van patiënten met een verhoogd risico op glaucoom.',
     ],
   },
-  news: [
-    {
-      meta: 'In de media · 2025',
-      title: 'Met AI screenen op retinopathie',
-      paragraphs: ['In het vakblad SightLine vertelt oogarts Janna Minderhoud over de ontwikkeling van RetScan en haar missie om de oogheelkunde weer toegankelijk te maken.', 'Bron: SightLine, editie 3, 2025'],
-    },
-    {
-      meta: 'Visie · maart 2020',
-      title: 'Juiste oogzorg op de juiste plek',
-      paragraphs: ['De gezamenlijke visie van het NOG, de OVN en de Oogvereniging op de toegankelijkheid en toekomstige organisatie van de oogzorg.', 'Bron: NOG, OVN en Oogvereniging'],
-    },
-  ],
   contact: {
     title: 'Samen werken aan de toekomst van de oogzorg.',
     paragraphs: ['Bent u geïnteresseerd in onze AI-technologie, wetenschappelijk onderzoek of een samenwerking met DonNed? Wij gaan graag met u in gesprek.'],

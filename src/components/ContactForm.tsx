@@ -1,13 +1,20 @@
 import { siteUrl } from '../sitePaths';
 import Button from './Button';
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { ui } from '../content';
 
 export default function ContactForm() {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState('');
   const [ready, setReady] = useState(false);
-  useEffect(() => setReady(true), []);
+  const subject = useRef<HTMLSelectElement>(null);
+
+  useEffect(() => {
+    if (subject.current && new URLSearchParams(window.location.search).get('onderwerp') === 'samenwerking') {
+      subject.current.value = 'Wetenschappelijke samenwerking';
+    }
+    setReady(true);
+  }, []);
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -67,6 +74,7 @@ export default function ContactForm() {
         {ui.fields[4]}
         <select
           name="subject"
+          ref={subject}
           required
           aria-invalid={!!errors.subject || undefined}
           aria-describedby="subject-melding"

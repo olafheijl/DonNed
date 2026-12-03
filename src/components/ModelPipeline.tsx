@@ -25,12 +25,13 @@ type PipelineStep = string | {
 
 interface Props {
   steps: readonly PipelineStep[];
+  timeline?: boolean;
 }
 
-export default function ModelPipeline({ steps }: Props) {
+export default function ModelPipeline({ steps, timeline = false }: Props) {
   return (
     <ol
-      className="pipeline"
+      className={timeline ? "pipeline pipeline-timeline" : "pipeline"}
       style={{ '--steps': steps.length } as CSSProperties}
     >
       {steps.map((step, index) => {
@@ -39,7 +40,7 @@ export default function ModelPipeline({ steps }: Props) {
         const icon = typeof step === 'string' ? undefined : step.icon;
 
         return (
-          <li key={title}>
+          <li key={title} data-section-reveal={timeline ? true : undefined}>
             <span className={icon ? 'step-index step-index-with-icon' : 'step-index'}>
               {icon && <PipelineIcon name={icon} />}
               {String(index + 1).padStart(2, '0')}

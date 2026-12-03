@@ -21,12 +21,7 @@ export default function SiteFooter({ description = '[Korte bedrijfsomschrijving]
         </nav>
         <div className="footer-address">
           <h2>Contact</h2>
-          <p>
-            [Zakelijk e-mailadres]
-            <br />
-            [Telefoonnummer]
-          </p>
-          <span>[LinkedIn-link]</span>
+          <p><a href={siteUrl('/contact/')}>Naar de contactpagina</a></p>
         </div>
       </div>
       <div className="shell footer-base">
