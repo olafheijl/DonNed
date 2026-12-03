@@ -1,6 +1,6 @@
 export const researchNl = {
   "hero": {
-    "title": "Wetenschappelijke onderbouwing als fundament voor medische AI.",
+    "title": "Wetenschappelijke onderbouwing als fundament voor medische AI",
     "paragraphs": [
       "Bij DonNed vormt wetenschappelijk onderzoek de basis voor de ontwikkeling van medische AI. Door klinische expertise, wetenschappelijke inzichten en technologische innovatie te combineren, ontwikkelen wij AI-modellen voor de analyse van netvliesbeelden.",
       "Onze aandacht gaat uit naar klinische relevantie, betrouwbare modelprestaties en wetenschappelijke validatie, met als doel bij te dragen aan vroegtijdige herkenning van oogziekten en toegankelijke oogzorg."
@@ -162,9 +162,9 @@ export const researchNl = {
     "label": "WETENSCHAPPELIJKE SAMENWERKING",
     "items": [
       {
-        "title": "Rotterdam Ophthalmic Institute (ROI)",
+        "title": "Het Oogziekenhuis Rotterdam",
         "description": "Samenwerking op het gebied van oogheelkundig onderzoek en de ontwikkeling van nieuwe AI-toepassingen binnen de oogzorg.",
-        "logo": null
+        "logo": "oog ziekenhuis rotterdam.png"
       },
       {
         "title": "Erasmus MC",

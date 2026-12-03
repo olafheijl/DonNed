@@ -1,6 +1,6 @@
 export const collaborationsNl = {
   "hero": {
-    "title": "Samen wetenschap en technologie verder brengen.",
+    "title": "Samen wetenschap en technologie verder brengen",
     "paragraphs": [
       "De ontwikkeling van betrouwbare medische AI vraagt om samenwerking tussen wetenschap, klinische expertise en technologie.",
       "DonNed brengt deze disciplines samen bij het onderzoeken, ontwikkelen en valideren van AI-modellen voor de oogheelkunde. Samen met onze partners werken wij aan nieuwe mogelijkheden voor vroegtijdige herkenning van oogziekten en toegankelijke oogzorg."
@@ -40,13 +40,13 @@ export const collaborationsNl = {
     "label": "ONZE PARTNERS",
     "items": [
       {
-        "title": "Rotterdam Ophthalmic Institute (ROI)",
+        "title": "Het Oogziekenhuis Rotterdam",
         "category": "Oogheelkundig onderzoek",
         "paragraphs": [
-          "Het Rotterdam Ophthalmic Institute richt zich op wetenschappelijk onderzoek binnen de oogheelkunde.",
+          "Het Oogziekenhuis Rotterdam richt zich op wetenschappelijk onderzoek binnen de oogheelkunde.",
           "De samenwerking met DonNed richt zich op de mogelijkheden van kunstmatige intelligentie bij de analyse van netvliesbeelden en de verdere ontwikkeling van medische AI binnen de oogzorg."
         ],
-        "logo": null
+        "logo": "oog ziekenhuis rotterdam.png"
       },
       {
         "title": "Erasmus MC",

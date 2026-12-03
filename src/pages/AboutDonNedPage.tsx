@@ -94,7 +94,7 @@ export default function AboutDonNedPage() {
         </div>
       </PageSection>
 
-      <PageSection title={copy.history.title} label={copy.history.label}>
+      <PageSection title={copy.history.title} label={copy.history.label} tone="mist">
         <SectionParagraphs paragraphs={copy.history.paragraphs} />
         <ol className="about-timeline">
           {copy.history.items.map(({ title, year, yearVerified, paragraphs }, index) => (
@@ -108,7 +108,7 @@ export default function AboutDonNedPage() {
         </ol>
       </PageSection>
 
-      <PageSection title={copy.values.title} label={copy.values.label} tone="mist">
+      <PageSection title={copy.values.title} label={copy.values.label}>
         <SectionParagraphs paragraphs={copy.values.paragraphs} />
         <AboutPoints items={copy.values.items} />
       </PageSection>

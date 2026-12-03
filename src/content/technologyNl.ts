@@ -1,6 +1,6 @@
 export const technologyNl = {
   "hero": {
-    "title": "Waar medische expertise en kunstmatige intelligentie samenkomen.",
+    "title": "Waar medische expertise en kunstmatige intelligentie samenkomen",
     "paragraphs": [
       "DonNed ontwikkelt AI-modellen voor de analyse van netvliesbeelden. Door oogheelkundige expertise, machine learning en medische beeldanalyse te combineren, werken wij aan technologie die klinisch relevante kenmerken en afwijkingen in netvliesbeelden kan herkennen.",
       "Wetenschappelijk onderzoek, inzichtelijke analyseresultaten en klinische betrouwbaarheid vormen de basis van onze ontwikkeling."

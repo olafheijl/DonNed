@@ -102,7 +102,7 @@ export const newsDisplay = { homepageLimit: 2, overviewLimit: Number.POSITIVE_IN
 
 export const newsNl = {
   hero: {
-    title: 'Inzichten die de oogzorg verder brengen.',
+    title: 'Inzichten die de oogzorg verder brengen',
     paragraphs: [
       'Ontdek ontwikkelingen binnen DonNed, wetenschappelijke inzichten en verhalen over de rol van kunstmatige intelligentie in de oogheelkunde.',
       'Van klinisch onderzoek en technologische innovatie tot de maatschappelijke uitdagingen binnen de oogzorg: wij delen kennis en inzichten die bijdragen aan de verdere ontwikkeling van medische AI.',
