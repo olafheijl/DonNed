@@ -64,7 +64,8 @@ export const collaborationsNl = {
           "Samen met VIPLive werkt DonNed aan de integratie van medische AI binnen bestaande digitale zorgprocessen. Door de AI-expertise van DonNed te combineren met het gezondheidsplatform van VIPLive, dragen we bij aan efficiëntere oogscreening, landelijke opschaling en toegankelijke oogzorg."
         ],
         "wordmark": "VIPLive",
-        "website": "https://viplive.nl/"
+        "website": "https://viplive.nl/",
+        "logo": "viplive.png"
       }
     ]
   },

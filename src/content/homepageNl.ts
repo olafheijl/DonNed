@@ -10,7 +10,7 @@ export const homepageNl = {
     items: [
       { name: 'Het Oogziekenhuis Rotterdam', logo: 'oog ziekenhuis rotterdam.png' },
       { name: 'Erasmus MC', logo: 'erasmus mc.png' },
-      { name: 'VIPLive van Topicus' },
+      { name: 'VIPLive van Topicus', logo: 'viplive.png'},
     ],
   },
   challenge: {

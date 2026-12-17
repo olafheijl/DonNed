@@ -57,8 +57,8 @@ export default function RetScanPage() {
         <div className="split">
           <SectionParagraphs paragraphs={copy.explainability.paragraphs} />
           <ImageComparison images={{
-            original: { src: siteUrl('/beelden/origineel fundus.png'), width: 916, height: 874 },
-            heatmap: { src: siteUrl('/beelden/fundus heatmap.png'), width: 920, height: 862 },
+            original: { src: siteUrl('/beelden/foto fundus.png'), width: 916, height: 874 },
+            heatmap: { src: siteUrl('/beelden/foto heatmap.png'), width: 920, height: 862 },
           }} />
         </div>
       </PageSection>
