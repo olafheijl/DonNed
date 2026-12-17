@@ -5,11 +5,12 @@ export const homepageNl = {
     topic: 'Wetenschap · Medische AI · Klinische validatie',
   },
   partners: {
-    title: 'Academische en klinische samenwerkingen',
-    paragraphs: ['Samen met wetenschappelijke en klinische partners werken wij aan de ontwikkeling en validatie van medische AI.'],
+    title: 'Onze samenwerkingspartners',
+    paragraphs: ['Samen met wetenschappelijke, klinische en technologische partners werken wij aan de ontwikkeling, validatie en integratie van medische AI.'],
     items: [
       { name: 'Het Oogziekenhuis Rotterdam', logo: 'oog ziekenhuis rotterdam.png' },
       { name: 'Erasmus MC', logo: 'erasmus mc.png' },
+      { name: 'VIPLive van Topicus' },
     ],
   },
   challenge: {

@@ -15,17 +15,72 @@ export type NewsArticle = {
   source?: string;
   sourceUrl?: string;
   summary: string;
-  sections: readonly { title: string; paragraphs: readonly string[] }[];
+  sections: readonly { title: string; paragraphs: readonly string[]; link?: { href: string; label: string } }[];
   image: { src: string; alt: string; caption?: string };
   seo: { title: string; description: string };
 };
 
 const entries: readonly NewsArticle[] = [
   {
+    id: 'zorginnovatieprijs',
+    slug: 'donned-doet-mee-aan-de-zorginnovatieprijs',
+    status: 'published',
+    featured: true,
+    category: 'Nieuws',
+    title: 'DonNed doet mee aan de Zorginnovatieprijs',
+    publishedDate: '2026-12-17',
+    summary: 'DonNed neemt deel aan de Zorginnovatieprijs met haar innovatie op het gebied van medische AI voor oogscreening. Met deze deelname brengen wij onze ambitie om hoogwaardige oogzorg toegankelijk en toekomstbestendig te houden onder de aandacht.',
+    sections: [
+      {
+        title: 'Meer ruimte voor noodzakelijke oogzorg',
+        paragraphs: [
+          'De toenemende vraag naar oogheelkundige zorg en de beperkte beschikbaarheid van zorgprofessionals vragen om nieuwe oplossingen.',
+          'DonNed ontwikkelt AI-modellen voor de analyse van netvliesbeelden. Door intelligente triage kunnen negatieve screeningsonderzoeken worden onderscheiden van onderzoeken die verdere beoordeling vereisen.',
+          'Hiermee willen wij bijdragen aan een efficiëntere organisatie van screening en een gerichtere inzet van specialistische zorgcapaciteit.',
+        ],
+      },
+      {
+        title: 'Verder kijken dan diabetische retinopathie',
+        paragraphs: [
+          'Met RetScan richt DonNed zich op de geautomatiseerde analyse van fundusbeelden bij screening op diabetische retinopathie.',
+          'Daarnaast is een eerste conceptmodel voor glaucoom ontwikkeld. Op langere termijn zien wij mogelijkheden voor onderzoek naar leeftijdsgebonden maculadegeneratie en andere aandoeningen waarvan relevante kenmerken zichtbaar kunnen zijn op het netvlies.',
+        ],
+      },
+      {
+        title: 'Medische AI voor verschillende patiëntpopulaties',
+        paragraphs: [
+          'Een belangrijk wetenschappelijk aandachtspunt bij de ontwikkeling van medische AI is de toepasbaarheid bij uiteenlopende patiëntpopulaties.',
+          'Internationale samenwerking en onderzoek bieden mogelijkheden om AI-modellen verder te evalueren en te optimaliseren voor verschillende kenmerken van netvliesbeelden en patiëntpopulaties.',
+          'Onze ambitie is om bij te dragen aan medische AI die breed en gelijkwaardig toepasbaar is.',
+        ],
+      },
+      {
+        title: 'Samenwerken aan toekomstbestendige oogzorg',
+        paragraphs: [
+          'Technologische innovatie alleen is niet voldoende om de oogzorg duurzaam toegankelijk te houden.',
+          'Ook samenwerking tussen zorgaanbieders, onderzoeksinstellingen, zorgverzekeraars en technologiepartners is van belang. Passende zorgprocessen, duidelijke verantwoordelijkheden en duurzame bekostiging vormen belangrijke randvoorwaarden voor succesvolle implementatie.',
+          'Met onze deelname aan de Zorginnovatieprijs willen wij deze maatschappelijke en wetenschappelijke ambities verder onder de aandacht brengen.',
+        ],
+      },
+      {
+        title: 'Ontdek onze innovatie',
+        paragraphs: ['Meer weten over DonNed en onze bijdrage aan de toekomst van de oogheelkundige zorg?'],
+        link: {
+          href: 'https://zorginnovatie.nl/innovaties/digitaal-oognetwerk-nederland-donned',
+          label: 'Bekijk ons innovatieprofiel op Zorginnovatie.nl.',
+        },
+      },
+    ],
+    image: { src: '/beelden/fundus heatmap.png', alt: 'Fundusfoto met heatmap' },
+    seo: {
+      title: 'DonNed doet mee aan de Zorginnovatieprijs',
+      description: 'DonNed neemt deel aan de Zorginnovatieprijs met medische AI voor oogscreening. Lees hoe intelligente triage meer ruimte kan maken voor noodzakelijke oogzorg.',
+    },
+  },
+  {
     id: 'sightline-2025-03',
     slug: 'ai-screenen-op-retinopathie',
     status: 'published',
-    featured: true,
     category: 'In de media',
     title: 'Met AI screenen op retinopathie: de oogheelkunde weer toegankelijk maken',
     year: 2025,

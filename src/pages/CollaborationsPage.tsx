@@ -61,15 +61,18 @@ export default function CollaborationsPage() {
       <PageSection title={copy.partners.title} label={copy.partners.label} id="samenwerkingspartners" tone="mist">
         <span id="wetenschap" />
         <SectionParagraphs paragraphs={copy.partners.paragraphs} />
-        {copy.partners.items.map(({ title, category, paragraphs, logo }) => (
-          <article className="split collaboration-partner" key={title}>
+        {copy.partners.items.map(partner => (
+          <article className="split collaboration-partner" key={partner.title}>
             <div className="collaboration-partner-mark" aria-hidden="true">
-              {logo && <img src={siteUrl(`/merken/${encodeURIComponent(logo)}`)} alt="" />}
+              {'logo' in partner
+                ? <img src={siteUrl(`/merken/${encodeURIComponent(partner.logo)}`)} alt="" />
+                : <span>{partner.wordmark}</span>}
             </div>
             <div>
-              <p className="meta">{category}</p>
-              <h3>{title}</h3>
-              <SectionParagraphs paragraphs={paragraphs} />
+              <p className="meta">{partner.category}</p>
+              <h3>{partner.title}</h3>
+              <SectionParagraphs paragraphs={partner.paragraphs} />
+              {'website' in partner && <a className="text-link" href={partner.website}>Bezoek {partner.wordmark}</a>}
             </div>
           </article>
         ))}

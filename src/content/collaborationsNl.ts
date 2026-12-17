@@ -33,9 +33,9 @@ export const collaborationsNl = {
     ]
   },
   "partners": {
-    "title": "Wetenschappelijke en klinische samenwerkingen",
+    "title": "Samenwerking in onderzoek en technologie",
     "paragraphs": [
-      "DonNed werkt samen met gespecialiseerde onderzoeksinstellingen binnen de oogheelkunde. Door wetenschappelijke kennis, medische expertise en AI-technologie te combineren, onderzoeken wij nieuwe mogelijkheden voor de herkenning van oogheelkundige aandoeningen."
+      "DonNed werkt samen met onderzoeksinstellingen en technologiepartners in de oogzorg. Door wetenschappelijke kennis, medische expertise en AI-technologie te combineren, onderzoeken wij nieuwe mogelijkheden voor de herkenning van oogheelkundige aandoeningen."
     ],
     "label": "ONZE PARTNERS",
     "items": [
@@ -56,6 +56,15 @@ export const collaborationsNl = {
           "DonNed onderzoekt samen met wetenschappelijke partners hoe kunstmatige intelligentie kan bijdragen aan nieuwe mogelijkheden voor de vroegtijdige herkenning van oogheelkundige aandoeningen."
         ],
         "logo": "erasmus mc.png"
+      },
+      {
+        "title": "VIPLive van Topicus",
+        "category": "Technologie- en integratiepartner",
+        "paragraphs": [
+          "Samen met VIPLive werkt DonNed aan de integratie van medische AI binnen bestaande digitale zorgprocessen. Door de AI-expertise van DonNed te combineren met het gezondheidsplatform van VIPLive, dragen we bij aan efficiëntere oogscreening, landelijke opschaling en toegankelijke oogzorg."
+        ],
+        "wordmark": "VIPLive",
+        "website": "https://viplive.nl/"
       }
     ]
   },
