@@ -1,7 +1,7 @@
 export const locale = 'nl';
 
 export const navigation = [
-  ['/', 'Home'], ['/retscan/', 'RetScan'], ['/ai-technologie/', 'AI & technologie'],
+  ['/', 'Home'], ['/ai-in-uw-praktijk/', 'AI in uw praktijk'], ['/retscan/', 'RetScan'], ['/ai-technologie/', 'AI & technologie'],
   ['/onderzoek-validatie/', 'Onderzoek & validatie'], ['/samenwerkingen/', 'Samenwerkingen'],
   ['/nieuws-inzichten/', 'Nieuws & inzichten'], ['/over-donned/', 'Over DonNed'], ['/contact/', 'Contact'],
 ] as const;
@@ -37,6 +37,7 @@ export const metrics = ['Sensitiviteit', 'Specificiteit', 'Klinische prestatiema
 export const placeholders = (label: string) => `[${label}]`;
 
 export const pages = {
+  'ai-in-uw-praktijk': { title: 'AI in uw praktijk', intro: 'Ontdek hoe u samen met DonNed medische AI voor oogscreening invoert, van de eerste inventarisatie tot de evaluatie met uw team.', modules: [] },
   'retscan': { title: 'RetScan', intro: 'Beschrijving RetScan', visual: 'Afbeelding netvliesanalyse',
     modules: ['Onderliggende AI-modellen', 'Technologische mogelijkheden', 'Klinische workflow', 'Productvoordelen', 'Klinische prestaties', 'Wetenschappelijke validatie', 'Integratiemogelijkheden'] },
   'ai-technologie': { title: 'AI & technologie', intro: 'Beschrijving AI-model', visual: 'Visualisatie modelarchitectuur',

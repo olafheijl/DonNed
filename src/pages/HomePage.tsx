@@ -56,7 +56,10 @@ export default function HomePage() {
       </PageSection>
       <PageSection title={homepageNl.implementation.title}>
         <SectionParagraphs paragraphs={homepageNl.implementation.paragraphs} />
-        <Button href={siteUrl('/contact/')}>Bespreek uw werkwijze</Button>
+        <div className="actions">
+          <Button href={siteUrl('/ai-in-uw-praktijk/')}>Bekijk het stappenplan</Button>
+          <a className="text-link" href={siteUrl('/contact/')}>Bespreek uw werkwijze</a>
+        </div>
         <ModelPipeline steps={homepageNl.implementation.steps} />
       </PageSection>
       <PageSection title="RetScan" tone="mist" hideTitle>
