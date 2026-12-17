@@ -89,6 +89,12 @@ export default function HomePage() {
           </Button>
         </div>
       </PageSection>
+      <PageSection title={homepageNl.impact.title} tone="mist" label="Maatschappelijke impact">
+        <SectionParagraphs paragraphs={homepageNl.impact.paragraphs} />
+        <a className="text-link" href={siteUrl('/over-donned/#maatschappelijke-impact')}>
+          Hoe meet u het effect op wachttijden, werkdruk en kosten?
+        </a>
+      </PageSection>
       <PageSection title={sections.news}>
         <ArticlePreviewGrid items={publishedArticles.slice(0, newsDisplay.homepageLimit)} />
         <div className="actions">

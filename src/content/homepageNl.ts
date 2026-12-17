@@ -47,6 +47,13 @@ export const homepageNl = {
       'Nederlandse oogartsen hebben het eerste RetScan-model onafhankelijk klinisch gevalideerd op verschillende datasets. Bij zo’n beoordeling zijn twee vragen belangrijk. Hoe vaak herkent het model een afwijking? En hoe vaak beoordeelt het een beeld zonder afwijkingen correct?',
     ],
   },
+  impact: {
+    title: 'Meer tijd voor patiënten die een oogarts nodig hebben',
+    paragraphs: [
+      'Stel dat een optometrist bij een screening een mogelijke afwijking ziet. Wie beoordeelt de foto opnieuw en wie belt de patiënt? Met duidelijke afspraken in de regio kan het team de vervolgzorg direct organiseren.',
+      'Met AI voor de eerste beoordeling willen we tijd vrijmaken voor dit soort vragen. Ons doel is kortere wachttijden met het huidige team, zonder stijging van de kosten voor medisch-specialistische zorg.',
+    ],
+  },
   contact: {
     title: 'Wat kan AI voor uw praktijk betekenen?',
     paragraphs: ['Vertel ons hoe u de oogscreening organiseert en waar u tegenaan loopt. Samen bespreken we een eerste stap die bij uw praktijk past.'],

@@ -67,7 +67,7 @@ export const aboutNl = {
       {
         "title": "De oorsprong van de visie",
         "paragraphs": [
-          "Vanuit de oogheelkundige praktijk ontstaat een visie op een digitaal oogzorgnetwerk waarin samenwerking, digitalisering en kunstmatige intelligentie kunnen bijdragen aan toegankelijke oogzorg."
+          "Het idee voor een digitaal oognetwerk ontstaat uit een vraag van oogartsen. Hoe kunnen we samen met regionale zorgverleners meer patiënten helpen zonder dat de kosten van medisch-specialistische zorg verder stijgen?"
         ],
         "year": 2020,
         "yearVerified": false
@@ -149,35 +149,33 @@ export const aboutNl = {
     "label": "ONS TEAM"
   },
   "ambition": {
-    "title": "Verder kijken dan vandaag",
+    "title": "Wat verandert er voor patiënten en zorgverleners?",
+    "label": "MAATSCHAPPELIJKE IMPACT",
     "paragraphs": [
-      "De ontwikkeling van RetScan vormt een belangrijke basis voor verdere innovatie binnen DonNed.",
-      "Wij onderzoeken hoe kunstmatige intelligentie en netvliesanalyse ook kunnen bijdragen aan de herkenning van andere oogheelkundige aandoeningen.",
-      "Onze ambitie is om vanuit wetenschappelijk onderzoek nieuwe AI-modellen te ontwikkelen en deze zorgvuldig te evalueren en te valideren.",
-      "Daarbij blijft het maatschappelijke doel onveranderd: bijdragen aan toegankelijke, kwalitatief hoogwaardige oogzorg."
+      "DonNed wil met de beschikbare zorgprofessionals meer patiënten helpen en de medisch-specialistische zorg betaalbaar houden. Dat sluit aan bij de doelen van het Integraal Zorgakkoord (IZA) voor toegankelijke, kwalitatief goede en betaalbare zorg.",
+      "Om te beoordelen of een andere manier van screenen werkt, kunnen regionale zorgpartners de situatie vóór en na invoering vergelijken. Drie vragen helpen daarbij."
     ],
-    "label": "VERDER KIJKEN",
     "items": [
       {
-        "title": "Vroegtijdige herkenning",
+        "title": "Krijgt de patiënt eerder zorg?",
         "paragraphs": [
-          "Onderzoek naar mogelijkheden om oogheelkundige afwijkingen in een vroeg stadium te herkennen."
+          "Spreek af wie de uitslag doorgeeft en wie zo nodig een afspraak bij de oogarts regelt. Meet zowel de tijd tot de uitslag als de wachttijd tot het eerste vervolgconsult."
         ],
         "icon": "eye"
       },
       {
-        "title": "Nieuwe AI-modellen",
+        "title": "Waar komt tijd vrij?",
         "paragraphs": [
-          "Verdere ontwikkeling van gespecialiseerde AI-technologie voor nieuwe klinische vraagstukken binnen de oogheelkunde."
-        ],
-        "icon": "model"
-      },
-      {
-        "title": "Maatschappelijke impact",
-        "paragraphs": [
-          "Bijdragen aan efficiëntere screening en een betere inzet van beschikbare zorgcapaciteit."
+          "Vergelijk per honderd screenings hoeveel tijd de opticien, optometrist en oogarts besteden aan foto’s, beoordeling en overleg. Zo wordt ook zichtbaar of het werk verschuift naar een andere zorgverlener."
         ],
         "icon": "triage"
+      },
+      {
+        "title": "Wat kost het hele zorgtraject?",
+        "paragraphs": [
+          "Tel de kosten van apparatuur, software, scholing en extra beoordelingen mee. Vergelijk de kosten per patiënt én de totale uitgaven aan medisch-specialistische zorg in de regio."
+        ],
+        "icon": "report"
       }
     ]
   },

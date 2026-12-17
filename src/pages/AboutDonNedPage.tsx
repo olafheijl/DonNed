@@ -123,9 +123,10 @@ export default function AboutDonNedPage() {
         <p><strong>Redactie:</strong> Bevestig de opdracht van de raad en vul de namen, functies en expertise van de leden in.</p>
       </PageSection>
 
-      <PageSection title={copy.ambition.title} label={copy.ambition.label} tone="mist">
+      <PageSection id="maatschappelijke-impact" title={copy.ambition.title} label={copy.ambition.label} tone="mist">
         <SectionParagraphs paragraphs={copy.ambition.paragraphs} />
         <AboutPoints items={copy.ambition.items} />
+        <p>Beoordeel deze uitkomsten samen met de kwaliteit van de screening. Ga bijvoorbeeld na hoe vaak een afwijking pas bij een latere controle aan het licht komt.</p>
         <div className="actions">
           <Button href={siteUrl('/onderzoek-validatie/#onderzoeksgebieden')}>Bekijk onze onderzoeksgebieden</Button>
         </div>

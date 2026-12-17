@@ -12,6 +12,11 @@ Werk op `homepage`. Een push naar `main` start de publicatie op GitHub Pages. Co
 - [ ] **Dienstverlening** – bevestig de vijf stappen, begeleiding, beschikbare koppelingen, apparatuur, kosten en taakverdeling met de mensen die de implementatie verzorgen.
 - [ ] **Partners, beelden en nieuws** – controleer toestemming voor namen en logo’s, gebruiksrechten en anonimisering van alle fundusbeelden en heatmaps. Controleer de datum en actuele status van de Zorginnovatieprijs, de externe links en de originele SightLine-publicatie.
 
+## Maatschappelijke impact
+
+- [ ] **Integraal Zorgakkoord** – toets de verwijzing aan de officiële tekst van het IZA. Maak duidelijk dat het om gedeelde doelen gaat. Vermeld formele betrokkenheid of financiering alleen met bewijs.
+- [ ] **Wachttijden, capaciteit en betaalbaarheid** – laat regionale partners de voorgestelde vergelijking en kwaliteitscontrole beoordelen. Houd de effecten als ambitie geformuleerd zolang cijfers ontbreken. Leg bij publicatie van resultaten de nulmeting, periode, patiëntgroepen, inzet per beroepsgroep, totale kosten en bron vast.
+
 ## Contact en privacy
 
 - [ ] Kies een openbaar contactkanaal en een verantwoordelijke voor opvolging. Het huidige formulier kopieert alleen tekst. Publiceer geen uitnodiging om een afspraak te plannen zonder werkende contactroute.
