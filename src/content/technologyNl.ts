@@ -46,7 +46,7 @@ export const technologyNl = {
     "title": "Van klinische onderzoeksvraag naar medisch AI-model",
     "paragraphs": [
       "De ontwikkeling van medische AI begint niet bij technologie, maar bij een klinische onderzoeksvraag.",
-      "DonNed combineert medische expertise met een gestructureerde aanpak van data-analyse, modelontwikkeling, evaluatie en klinische validatie."
+      "Bij DonNed combineren oogartsen en ontwikkelaars gegevens uit de praktijk met wetenschappelijk onderzoek. De klinische vraag bepaalt welke netvliesbeelden en beoordelingen nodig zijn om een model te trainen en te toetsen."
     ],
     "label": "ONZE ONTWIKKELMETHODIEK",
     "steps": [

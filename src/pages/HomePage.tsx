@@ -1,3 +1,4 @@
+import { fundusImages } from '../content/fundusImages';
 import ArticlePreviewGrid from '../components/ArticlePreviewGrid';
 import { newsDisplay, publishedArticles } from '../content/newsNl';
 import SectionParagraphs from '../components/SectionParagraphs';
@@ -72,10 +73,7 @@ export default function HomePage() {
               {ui.discover}
             </Button>
           </div>
-          <ImageComparison images={{
-                      original: { src: siteUrl('/beelden/foto fundus.png'), width: 916, height: 874 },
-                      heatmap: { src: siteUrl('/beelden/foto heatmap.png'), width: 920, height: 862 },
-                    }} />
+          <ImageComparison images={fundusImages} />
         </div>
       </PageSection>
       <PageSection title={homepageNl.science.title} tone="dark">

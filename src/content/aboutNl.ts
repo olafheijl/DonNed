@@ -76,7 +76,7 @@ export const aboutNl = {
       {
         "title": "Verbreding van de onderzoeksambitie",
         "paragraphs": [
-          "Naast diabetische retinopathie worden nieuwe mogelijkheden voor AI binnen de oogheelkunde onderzocht en verkend, waaronder glaucoom."
+          "DonNed verkent of netvliesbeelden ook kunnen helpen om een verhoogd risico op glaucoom te herkennen. Op langere termijn willen we de mogelijkheden voor onderzoek naar leeftijdsgebonden maculadegeneratie verkennen."
         ],
         "year": 2025,
         "yearVerified": false
@@ -85,7 +85,7 @@ export const aboutNl = {
         "title": "Verdere focus op medische AI",
         "paragraphs": [
           "DonNed richt zich op onderzoek, ontwikkeling en validatie van AI-modellen voor netvliesanalyse.",
-          "Naast de verdere ontwikkeling van RetScan is een eerste conceptmodel voor glaucoom ontwikkeld."
+          "Voor glaucoom is er inmiddels een eerste conceptmodel. De volgende stap is onderzoeken hoe betrouwbaar dit model werkt bij verschillende patiëntgroepen."
         ],
         "year": 2026,
         "yearVerified": false

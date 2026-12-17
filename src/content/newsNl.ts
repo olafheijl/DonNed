@@ -1,3 +1,4 @@
+import { fundusImages } from './fundusImages';
 export const newsCategories = ['Nieuws', 'In de media', 'Wetenschap & onderzoek', 'Visie & technologie'] as const;
 
 export type NewsArticle = {
@@ -71,7 +72,7 @@ const entries: readonly NewsArticle[] = [
         },
       },
     ],
-    image: { src: '/beelden/fundus heatmap.png', alt: 'Fundusfoto met heatmap' },
+    image: { src: fundusImages.heatmap.src, alt: 'Fundusfoto met heatmap' },
     seo: {
       title: 'DonNed doet mee aan de Zorginnovatieprijs',
       description: 'DonNed neemt deel aan de Zorginnovatieprijs met medische AI voor oogscreening. Lees hoe intelligente triage meer ruimte kan maken voor noodzakelijke oogzorg.',
@@ -92,7 +93,7 @@ const entries: readonly NewsArticle[] = [
       { title: 'RetScan en oogscreening', paragraphs: ['Het interview gaat in op het ontstaan van RetScan en de mogelijkheden van kunstmatige intelligentie bij screening op diabetische retinopathie.'] },
       { title: 'Inzicht in de analyse', paragraphs: ['Ook bespreekt Minderhoud het belang van inzichtelijke AI-analyseresultaten en mogelijkheden voor toekomstig onderzoek naar andere oogheelkundige aandoeningen.'] },
     ],
-    image: { src: '/beelden/origineel fundus.png', alt: 'Fundusfoto met netvlies en bloedvaten', caption: 'Fundusfoto ter illustratie van het onderwerp.' },
+    image: { src: fundusImages.original.src, alt: 'Fundusfoto met netvlies en bloedvaten', caption: 'Fundusfoto ter illustratie van het onderwerp.' },
     seo: { title: 'Met AI screenen op retinopathie – SightLine', description: 'Lees de DonNed-samenvatting van het SightLine-interview met oogarts Janna Minderhoud over RetScan en toegankelijke oogzorg.' },
   },
   {
@@ -123,7 +124,7 @@ export const newsDrafts: readonly NewsArticle[] = [
     title: 'Waarom verklaarbare AI belangrijk is in de oogzorg',
     summary: 'Vertrouwen in medische AI vraagt om meer dan alleen een analyseresultaat. Segmentaties en heatmaps kunnen aanvullende inzichten bieden in beeldgebieden die relevant zijn voor de analyse.',
     sections: [],
-    image: { src: '/beelden/fundus heatmap.png', alt: 'Fundusfoto met heatmap' },
+    image: { src: fundusImages.heatmap.src, alt: 'Fundusfoto met heatmap' },
     seo: { title: 'Verklaarbare AI in de oogzorg', description: 'Over het gebruik van segmentaties en heatmaps bij medische AI.' },
   },
   {

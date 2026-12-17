@@ -1,3 +1,4 @@
+import { fundusImages } from '../content/fundusImages';
 import { useState } from 'react';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
@@ -27,7 +28,7 @@ export default function NewsOverviewPage() {
         actions={<Button href="#artikelen">Ontdek onze artikelen</Button>}
         visual={
           <div className="technology-hero-visual news-hero-visual">
-            <img src={siteUrl('/beelden/origineel fundus.png')} alt="Fundusfoto van het netvlies" width={916} height={874} />
+            <img src={siteUrl(fundusImages.original.src)} alt="Fundusfoto van het netvlies" width={fundusImages.original.width} height={fundusImages.original.height} />
             <svg viewBox="0 0 300 230" aria-hidden="true">
               <g transform="translate(193 126)">
                 <rect width="79" height="82" rx="5" />

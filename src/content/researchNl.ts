@@ -1,3 +1,4 @@
+import { fundusImages } from './fundusImages';
 export const researchNl = {
   "hero": {
     "title": "Onderzoek en klinische validatie van RetScan",
@@ -101,7 +102,7 @@ export const researchNl = {
           "Diabetische retinopathie is een complicatie van diabetes waarbij afwijkingen ontstaan in het netvlies. Deze afwijkingen kunnen zich ontwikkelen voordat patiënten klachten ervaren.",
           "DonNed richt zich met RetScan op de geautomatiseerde analyse van fundusbeelden, met bijzondere aandacht voor het herkennen van milde vormen van diabetische retinopathie en het onderscheid tussen negatieve screeningsonderzoeken en onderzoeken die verdere beoordeling vereisen."
         ],
-        "image": "/beelden/origineel fundus.png",
+        "image": fundusImages.original.src,
         "imageAlt": "Fundusfoto ter illustratie van netvliesonderzoek",
         "link": "/retscan/"
       },
@@ -119,6 +120,13 @@ export const researchNl = {
         "imageAlt": "Fundusfoto waarop de oogzenuw zichtbaar is",
         "link": null
       }
+    ]
+  },
+  "future": {
+    "title": "Leeftijdsgebonden maculadegeneratie",
+    "paragraphs": [
+      "Bij leeftijdsgebonden maculadegeneratie (LMD) raakt de macula beschadigd. Dit is het deel van het netvlies waarmee u scherp ziet, bijvoorbeeld tijdens het lezen.",
+      "Op langere termijn wil DonNed verkennen welke veranderingen in de macula op netvliesfoto’s zichtbaar zijn en of AI kan helpen die te herkennen. Dit is een mogelijke onderzoeksvraag voor de toekomst."
     ]
   },
   "road": {
@@ -155,7 +163,7 @@ export const researchNl = {
     "title": "Samen werken aan nieuwe inzichten",
     "paragraphs": [
       "De ontwikkeling en validatie van medische AI vragen om samenwerking tussen onderzoekers, oogheelkundige experts en technologieontwikkelaars.",
-      "DonNed werkt samen met gespecialiseerde onderzoeksinstellingen om nieuwe mogelijkheden van AI binnen de oogheelkunde te onderzoeken en verder te ontwikkelen."
+      "Voor vervolgonderzoek naar glaucoom en maculadegeneratie wil DonNed de samenwerking zoeken met Erasmus MC, Het Oogziekenhuis Rotterdam en het Nederlands Oogheelkundig Gezelschap (NOG)."
     ],
     "label": "WETENSCHAPPELIJKE SAMENWERKING",
     "items": [

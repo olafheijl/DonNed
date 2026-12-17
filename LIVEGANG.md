@@ -12,6 +12,11 @@ Werk op `homepage`. Een push naar `main` start de publicatie op GitHub Pages. Co
 - [ ] **Dienstverlening** – bevestig de vijf stappen, begeleiding, beschikbare koppelingen, apparatuur, kosten en taakverdeling met de mensen die de implementatie verzorgen.
 - [ ] **Partners, beelden en nieuws** – controleer toestemming voor namen en logo’s, gebruiksrechten en anonimisering van alle fundusbeelden en heatmaps. Controleer de datum en actuele status van de Zorginnovatieprijs, de externe links en de originele SightLine-publicatie.
 
+- [ ] **Beeldselectie** – laat de beheerder in RetScan controleren of `foto fundus.png` de bedoelde onderste OS-opname is en of `foto heatmap.png` exact bij die opname hoort. Controleer ook de illustratieve markering op AI & technologie. Houd patiëntidentificatie buiten de repository.
+- [ ] **SightLine** – vraag de officiële artikel-URL op voor editie 3 van 2025, pagina 44–46. Controleer de bestemming, vul `sourceUrl` bij `sightline-2025-03` in `src/content/newsNl.ts` in en test de bronlink.
+- [ ] **Richtlijnen** – laat de klinisch verantwoordelijke de geldende richtlijn, versie en relevante aanbevelingen koppelen aan de onderzochte RetScan-versie voordat inzetbaarheid als feit wordt vermeld.
+- [ ] **Onderzoeksplannen** – bevestig de status van het glaucoommodel, de verkenning van maculadegeneratie en de beoogde rol van Erasmus MC, Het Oogziekenhuis Rotterdam en het NOG.
+
 ## Maatschappelijke impact
 
 - [ ] **Integraal Zorgakkoord** – toets de verwijzing aan de officiële tekst van het IZA. Maak duidelijk dat het om gedeelde doelen gaat. Vermeld formele betrokkenheid of financiering alleen met bewijs.

@@ -91,6 +91,10 @@ export default function ResearchPage() {
         ))}
       </PageSection>
 
+      <PageSection title={copy.future.title} label="Mogelijk toekomstig onderzoek" id="maculadegeneratie">
+        <SectionParagraphs paragraphs={copy.future.paragraphs} />
+      </PageSection>
+
       <PageSection title={copy.road.title} label={copy.road.label}>
         <SectionParagraphs paragraphs={copy.road.paragraphs} />
         <div className="research-timeline"><ModelPipeline steps={copy.road.items} timeline /></div>

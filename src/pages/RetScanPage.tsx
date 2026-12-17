@@ -1,3 +1,4 @@
+import { fundusImages } from '../content/fundusImages';
 import BrandLogo from '../components/BrandLogo';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
@@ -56,10 +57,7 @@ export default function RetScanPage() {
       <PageSection {...copy.explainability} tone="dark">
         <div className="split">
           <SectionParagraphs paragraphs={copy.explainability.paragraphs} />
-          <ImageComparison images={{
-            original: { src: siteUrl('/beelden/foto fundus.png'), width: 916, height: 874 },
-            heatmap: { src: siteUrl('/beelden/foto heatmap.png'), width: 920, height: 862 },
-          }} />
+          <ImageComparison images={fundusImages} />
         </div>
       </PageSection>
       <PageSection {...copy.validation} tone="mist">
