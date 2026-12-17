@@ -127,7 +127,7 @@ export default function AboutDonNedPage() {
       </PageSection>
 
       <ContactCallout {...copy.contact} actions={<div className="actions">
-        <Button href={siteUrl('/contact/')}>Maak kennis met DonNed</Button>
+        <Button href={siteUrl('/contact/?onderwerp=kennismaking')}>Maak kennis met DonNed</Button>
         <Button variant="petrol" href={siteUrl('/samenwerkingen/')}>Bekijk onze samenwerkingen</Button>
       </div>} />
     </SectionStack>

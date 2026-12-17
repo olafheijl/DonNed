@@ -8,14 +8,12 @@ export const navigation = [
 
 export const ui = {
   skip: 'Naar inhoud', menu: 'Menu', mainNav: 'Hoofdnavigatie', footerNav: 'Footernavigatie',
-  meet: 'Plan een kennismaking', discover: 'Ontdek RetScan', research: 'Meer over ons onderzoek & validatie',
+  meet: 'Kennismaken met DonNed', discover: 'Ontdek RetScan', research: 'Meer over ons onderzoek & validatie',
   technology: 'Meer over onze technologie', publications: 'Bekijk onze publicaties',
   collaborate: 'Samenwerken met DonNed', contact: 'Neem contact op', more: 'Lees meer',
-  all: 'Alles', filter: 'Filter op categorie', send: 'Versturen',
+  all: 'Alles', filter: 'Filter op categorie',
   required: 'Vul dit veld in.', emailError: 'Vul een geldig e-mailadres in.',
-  demo: 'Dit is een voorbeeldformulier. Er is geen bericht verzonden.',
-  fields: ['Naam', 'Organisatie', 'Zakelijk e-mailadres', 'Telefoonnummer (optioneel)', 'Onderwerp', 'Bericht'],
-  subjects: ['Wetenschappelijke samenwerking', 'Klinisch onderzoek', 'AI-technologie', 'RetScan-integratie', 'Commerciële mogelijkheden', 'Algemene vraag'],
+  subjects: ['Kennismaking', 'AI in mijn praktijk', 'RetScan', 'Samenwerking', 'Onderzoek', 'Andere vraag'],
 };
 
 export const sections = {
@@ -48,7 +46,7 @@ export const pages = {
   'nieuws-inzichten': { title: 'Nieuws & inzichten', intro: 'Introductie nieuws en inzichten', visual: 'Afbeelding uitgelicht artikel', modules: [] },
   'over-donned': { title: 'Over DonNed', intro: 'Beschrijving DonNed', visual: 'Afbeelding DonNed',
     modules: ['Missie', 'Visie', 'Ontstaansgeschiedenis', 'Team', 'Expertise', 'Samenwerkingspartners'] },
-  'contact': { title: 'Contact', intro: 'Heeft u een vraag over RetScan, ons onderzoek of de mogelijkheden voor samenwerking? We horen graag waar u meer over wilt weten.', visual: '', modules: [] },
+  'contact': { title: 'Contact', intro: 'Wilt u kennismaken of heeft u een vraag over AI in uw praktijk, RetScan of samenwerking? Bereid hier uw bericht voor. Verzenden via de website is nog niet mogelijk.', visual: '', modules: [] },
   'privacyverklaring': { title: 'Privacyverklaring', intro: 'Tekst privacyverklaring', visual: '', modules: [] },
   'cookiebeleid': { title: 'Cookiebeleid', intro: 'Tekst cookiebeleid', visual: '', modules: [] },
 };

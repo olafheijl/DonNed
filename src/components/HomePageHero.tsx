@@ -21,7 +21,7 @@ export default function HomePageHero({
           <SectionParagraphs paragraphs={paragraphs} />
           <div className="actions">
             {actions ?? <>
-              <Button href={siteUrl('/contact/')}>{ui.meet}</Button>
+              <Button href={siteUrl('/contact/?onderwerp=kennismaking')}>{ui.meet}</Button>
               <a className="text-link" href="#aanpak">Ontdek onze aanpak</a>
             </>}
           </div>

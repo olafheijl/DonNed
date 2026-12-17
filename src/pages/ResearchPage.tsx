@@ -118,7 +118,7 @@ export default function ResearchPage() {
       )}
 
       <ContactCallout {...copy.contact} actions={<div className="actions">
-        <Button href={siteUrl('/contact/')}>Neem contact op</Button>
+        <Button href={siteUrl('/contact/?onderwerp=onderzoek')}>Neem contact op</Button>
         <Button variant="petrol" href={siteUrl('/samenwerkingen/')}>Bekijk onze samenwerkingen</Button>
       </div>} />
     </SectionStack>

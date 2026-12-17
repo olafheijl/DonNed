@@ -1,22 +1,27 @@
-import PageSection from '../components/PageSection';
-import HeroSection from '../components/HeroSection';
 import ContactForm from '../components/ContactForm';
-import { pages, ui } from '../content';
+import { pages } from '../content';
+import { siteUrl } from '../sitePaths';
 
 export default function ContactPage() {
-  const page = pages['contact'];
   return (
-    <>
-      <HeroSection title={page.title} intro={page.intro} />
-      <PageSection title={ui.contact}>
-        <div className="contact-layout">
+    <section className="section shell">
+      <header className="section-heading">
+        <h1>{pages.contact.title}</h1>
+        <p>{pages.contact.intro}</p>
+      </header>
+      <div className="contact-layout">
+        <div>
+          <h2>Uw bericht voorbereiden</h2>
           <ContactForm />
-          <aside>
-            <h3>Over dit formulier</h3>
-            <p>U kunt het formulier uitproberen. Ingevulde gegevens worden op dit moment niet naar DonNed verstuurd.</p>
-          </aside>
         </div>
-      </PageSection>
-    </>
+        <aside>
+          <h2>Wat wilt u bespreken?</h2>
+          <p>Vertel kort hoe u nu werkt en waar u tegenaan loopt. Met één concrete vraag kunnen we al beginnen.</p>
+          <a className="text-link" href={siteUrl('/ai-in-uw-praktijk/#vragen')}>
+            Veelgestelde vragen over AI in uw praktijk
+          </a>
+        </aside>
+      </div>
+    </section>
   );
 }

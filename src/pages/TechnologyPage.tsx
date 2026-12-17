@@ -124,7 +124,7 @@ export default function TechnologyPage() {
       <ContactCallout
         {...copy.contact}
         actions={<div className="actions">
-          <Button href={siteUrl('/contact/')}>Neem contact op</Button>
+          <Button href={siteUrl('/contact/?onderwerp=praktijk')}>Neem contact op</Button>
           <Button variant="petrol" href={siteUrl('/samenwerkingen/')}>Bekijk onze samenwerkingen</Button>
         </div>}
       />

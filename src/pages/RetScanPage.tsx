@@ -20,7 +20,7 @@ export default function RetScanPage() {
         topic=""
         visual={<div className="retscan-hero-logo"><BrandLogo product /></div>}
         actions={<>
-          <Button href={siteUrl('/contact/')}>Neem contact op</Button>
+          <Button href={siteUrl('/contact/?onderwerp=retscan')}>Neem contact op</Button>
           <Button variant="petrol" href="#werking-retscan">Ontdek hoe RetScan werkt</Button>
         </>}
       />
@@ -129,7 +129,7 @@ export default function RetScanPage() {
       <ContactCallout
         {...copy.contact}
         actions={<div className="actions">
-          <Button href={siteUrl('/contact/')}>Neem contact op</Button>
+          <Button href={siteUrl('/contact/?onderwerp=retscan')}>Neem contact op</Button>
           <Button variant="petrol" href={siteUrl('/ai-technologie/')}>Bekijk onze technologie</Button>
         </div>}
       />

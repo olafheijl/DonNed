@@ -103,7 +103,7 @@ export default function CollaborationsPage() {
       </PageSection>
 
       <ContactCallout {...copy.contact} actions={<div className="actions">
-        <Button href={contact}>Plan een kennismaking</Button>
+        <Button href={contact}>Kennismaken met DonNed</Button>
         <Button variant="petrol" href={siteUrl('/onderzoek-validatie/#onderzoeksgebieden')}>Bekijk onze onderzoeksgebieden</Button>
       </div>} />
     </SectionStack>
