@@ -64,9 +64,7 @@ export default function CollaborationsPage() {
         {copy.partners.items.map(partner => (
           <article className="split collaboration-partner" key={partner.title}>
             <div className="collaboration-partner-mark" aria-hidden="true">
-              {'logo' in partner
-                ? <img src={siteUrl(`/merken/${encodeURIComponent(partner.logo)}`)} alt="" />
-                : <span>{partner.wordmark}</span>}
+              <img src={siteUrl(`/merken/${encodeURIComponent(partner.logo)}`)} alt="" />
             </div>
             <div>
               <p className="meta">{partner.category}</p>

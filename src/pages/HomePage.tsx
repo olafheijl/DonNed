@@ -15,9 +15,9 @@ import { ui, sections } from '../content';
 import { homepageNl } from '../content/homepageNl';
 import ImageComparison from '../components/ImageComparison';
 
-const challengeIcons = {
-  growth: 'M3 19h18M5 15l5-5 4 3 6-7m-5 0h5v5',
-  capacity: 'M9 4h6v4h4v6h-4v4H9v-4H5V8h4zM3 21h18',
+const approachIcons = {
+  network: 'M12 8v4M5 16v-4h14v4M9 2h6v6H9zM2 16h6v6H2zM16 16h6v6h-6z',
+  steps: 'M2 21h6v-6h6V9h6V3M15 3h5v5',
   detection: 'M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12zm13 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',
 };
 
@@ -37,15 +37,15 @@ export default function HomePage() {
           <PartnerCarousel partners={homepageNl.partners.items} />
         </div>
       </section>
-      <PageSection title={homepageNl.challenge.title} tone="mist">
+      <PageSection id="aanpak" title={homepageNl.approach.title} tone="mist">
         <div className="split care-challenge">
-          <SectionParagraphs paragraphs={homepageNl.challenge.paragraphs} />
+          <SectionParagraphs paragraphs={homepageNl.approach.paragraphs} />
           <dl className="care-challenge-points">
-            {homepageNl.challenge.items.map(({ icon, title, description }) => (
+            {homepageNl.approach.items.map(({ icon, title, description }) => (
               <div key={icon}>
                 <dt>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <path d={challengeIcons[icon]} />
+                    <path d={approachIcons[icon]} />
                   </svg>
                   {title}
                 </dt>
