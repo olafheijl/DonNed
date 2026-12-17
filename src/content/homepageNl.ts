@@ -1,72 +1,62 @@
 export const homepageNl = {
   hero: {
-    title: 'Medische AI voor toegankelijke oogzorg',
-    paragraphs: ['DonNed ontwikkelt en valideert AI-modellen voor de analyse van netvliesbeelden. Door wetenschappelijk onderzoek, klinische expertise en kunstmatige intelligentie te combineren, dragen wij bij aan vroegtijdige opsporing van oogziekten en toegankelijke, kwalitatief hoogwaardige oogzorg.'],
-    topic: 'Wetenschap · Medische AI · Klinische validatie',
+    title: 'Medische AI veilig inzetten in uw oogzorgpraktijk',
+    paragraphs: ['Wilt u als oogarts, optometrist of opticien aan de slag met AI? DonNed begeleidt u stap voor stap bij de invoering van AI voor oogscreening en verbindt u met zorgverleners in uw regio.'],
+    topic: 'Digitaal Oognetwerk Nederland',
   },
   partners: {
-    title: 'Academische en klinische samenwerkingen',
-    paragraphs: ['Samen met wetenschappelijke en klinische partners werken wij aan de ontwikkeling en validatie van medische AI.'],
+    title: 'Onze samenwerkingspartners',
+    paragraphs: ['Samen met wetenschappelijke, klinische en technologische partners werken wij aan de ontwikkeling, validatie en integratie van medische AI.'],
     items: [
       { name: 'Het Oogziekenhuis Rotterdam', logo: 'oog ziekenhuis rotterdam.png' },
       { name: 'Erasmus MC', logo: 'erasmus mc.png' },
+      { name: 'VIPLive van Topicus', logo: 'viplive.png'},
     ],
   },
-  challenge: {
-    title: 'Oogzorg toegankelijk houden',
+  approach: {
+    title: 'Waar begint u met AI in uw praktijk?',
     paragraphs: [
-      'De vraag naar oogheelkundige zorg neemt toe, onder andere door vergrijzing en betere behandelmogelijkheden. Tegelijkertijd staat de beschikbare capaciteit van oogartsen en optometristen onder druk.',
-      'Veel oogziekten ontwikkelen zich zonder dat patiënten in een vroeg stadium klachten ervaren. Tijdige opsporing is daarom van groot belang.',
-      'Met de ontwikkeling van medische AI wil DonNed bijdragen aan efficiëntere screening, vroegtijdige herkenning van oogziekten en een betere inzet van beschikbare zorgcapaciteit.',
-      'Onze ambitie sluit aan bij Juiste oogzorg op de juiste plek, de visie van het Nederlands Oogheelkundig Gezelschap, de Optometristen Vereniging Nederland en de Oogvereniging (maart 2020).',
+      'Misschien wilt u minder tijd besteden aan het beoordelen van routinebeelden. Of u wilt weten hoe u vanuit uw optiekzaak of praktijk kunt samenwerken met een oogarts in de regio.',
+      'We beginnen bij de vraag die voor u het belangrijkst is. Samen bekijken we welke rol AI daarbij kan spelen.',
     ],
     items: [
-      { icon: 'growth', title: 'Groeiende zorgvraag', description: 'Een toenemende behoefte aan oogheelkundige zorg.' },
-      { icon: 'capacity', title: 'Beperkte zorgcapaciteit', description: 'Een groeiende druk op oogartsen en optometristen.' },
-      { icon: 'detection', title: 'Vroegtijdige opsporing', description: 'Afwijkingen herkennen voordat klachten ontstaan.' },
+      { icon: 'network', title: 'Digitaal oognetwerk', description: 'We verbinden regionale zorgpartners in een landelijk netwerk, zodat zij samen afspraken kunnen maken over screening en vervolgzorg.' },
+      { icon: 'detection', title: 'Medische AI', description: 'We ontwikkelen AI die zorgprofessionals helpt bepalen welke netvliesfoto’s extra aandacht vragen.' },
+      { icon: 'steps', title: 'Begeleiding bij de implementatie', description: 'We helpen u bepalen hoe AI past bij uw apparatuur, uw software en de taakverdeling binnen uw team.' },
     ] as const,
   },
-  science: {
-    title: 'Wetenschap als fundament voor medische AI',
-    paragraphs: [
-      'De ontwikkeling van betrouwbare medische AI begint bij een klinische onderzoeksvraag. Bij DonNed combineren we oogheelkundige expertise, wetenschappelijk onderzoek en kunstmatige intelligentie.',
-      'Het initiële RetScan-model is onafhankelijk klinisch gevalideerd. De inzichten uit deze validatie vormen een belangrijk fundament voor de verdere ontwikkeling en optimalisatie van onze AI-modellen.',
-    ],
-    outcomes: [
-      { group: 'Any-DR', measure: 'Sensitiviteit' },
-      { group: 'Any-DR', measure: 'Specificiteit' },
-      { group: 'mtmDR', measure: 'Sensitiviteit' },
-      { group: 'vtDR', measure: 'Sensitiviteit' },
-    ],
-  },
-  technology: {
-    title: 'Van klinische onderzoeksvraag naar medische AI',
-    paragraphs: ['DonNed brengt medische kennis, wetenschappelijk onderzoek en technologische expertise samen in de ontwikkeling van AI-modellen voor netvliesanalyse.'],
+  implementation: {
+    title: 'Van de eerste foto tot de vervolgzorg',
+    paragraphs: ['Om te bepalen hoe AI in uw praktijk past, doorlopen we samen een screening. Daarbij kijken we naar drie momenten.'],
     steps: [
-      { icon: 'research', title: 'Wetenschappelijk onderzoek', description: 'Klinische vraagstukken, medische expertise en onderzoeksdata vormen de basis voor nieuwe AI-toepassingen.' },
-      { icon: 'model', title: 'AI-modelontwikkeling', description: 'Ontwikkeling, training en optimalisatie van modellen voor de herkenning van oogheelkundige afwijkingen.' },
-      { icon: 'validation', title: 'Klinische validatie', description: 'Wetenschappelijke evaluatie van modelprestaties, betrouwbaarheid en klinische toepasbaarheid.' },
+      { icon: 'eye', title: 'De foto maken', description: 'Wie maakt de netvliesfoto en met welke camera? We bekijken hoe uw team de beelden vastlegt en welke software u daarvoor gebruikt.' },
+      { icon: 'triage', title: 'Het beeld beoordelen', description: 'Welke beelden beoordeelt u nu zelf? We bespreken waar AI kan helpen en wie het beeld beoordeelt als de foto onvoldoende scherp is.' },
+      { icon: 'report', title: 'De uitslag opvolgen', description: 'Wie bespreekt de uitslag met de patiënt? We helpen u met uw zorgpartners af te spreken wanneer en naar wie u doorverwijst.' },
     ] as const,
   },
   retscan: {
-    title: 'Intelligente triage van netvliesbeelden',
+    title: 'Welke netvliesfoto’s vragen om verdere beoordeling?',
     paragraphs: [
-      'RetScan is ontwikkeld voor de geautomatiseerde analyse van fundusfoto’s bij screening op diabetische retinopathie.',
-      'Het algoritme is ontwikkeld om onderscheid te maken tussen negatieve screeningsonderzoeken en onderzoeken die verdere beoordeling vereisen.',
-      'Door negatieve screeningsonderzoeken geautomatiseerd af te handelen, kan de beschikbare zorgcapaciteit gerichter worden ingezet.',
+      'Bij mensen met diabetes kunnen de bloedvaten in het netvlies beschadigd raken. Dit heet diabetische retinopathie.',
+      'RetScan analyseert netvliesfoto’s en helpt uw team onderzoeken te selecteren die verdere beoordeling vragen. Zo kunt u uw aandacht richten op patiënten die mogelijk vervolgzorg nodig hebben.',
     ],
   },
-  research: {
-    title: 'Onze onderzoeksgebieden',
+  science: {
+    title: 'Hoe is RetScan onderzocht?',
     paragraphs: [
-      'DonNed onderzoekt hoe kunstmatige intelligentie kan bijdragen aan de vroegtijdige herkenning van oogheelkundige aandoeningen. Diabetische retinopathie vormt ons eerste ontwikkelgebied, gevolgd door onderzoek naar andere oogziekten.',
-      'Diabetische retinopathie (DR) — primair ontwikkelgebied. AI voor de herkenning van diabetesgerelateerde netvliesafwijkingen en efficiëntere oogscreening.',
-      'Glaucoom — conceptmodel gereed. Ontwikkeling van AI voor het identificeren van patiënten met een verhoogd risico op glaucoom.',
+      'Nederlandse oogartsen hebben het eerste RetScan-model onafhankelijk klinisch gevalideerd op verschillende datasets. Zij onderzochten hoe goed het model verschillende stadia van diabetische retinopathie herkent. Bij de ontwikkeling combineren we gegevens uit de praktijk met wetenschappelijk onderzoek. Ons doel is om aan te sluiten bij de Nederlandse richtlijnen voor screening.',
+    ],
+  },
+  impact: {
+    title: 'Meer tijd voor patiënten die een oogarts nodig hebben',
+    paragraphs: [
+      'Stel dat een optometrist bij een screening een mogelijke afwijking ziet. Wie beoordeelt de foto opnieuw en wie belt de patiënt? Met duidelijke afspraken in de regio kan het team de vervolgzorg direct organiseren.',
+      'Met AI voor de eerste beoordeling willen we tijd vrijmaken voor dit soort vragen. Ons doel is kortere wachttijden met het huidige team, zonder stijging van de kosten voor medisch-specialistische zorg.',
     ],
   },
   contact: {
-    title: 'Samen werken aan de toekomst van de oogzorg.',
-    paragraphs: ['Bent u geïnteresseerd in onze AI-technologie, wetenschappelijk onderzoek of een samenwerking met DonNed? Wij gaan graag met u in gesprek.'],
+    title: 'Wat kan AI voor uw praktijk betekenen?',
+    paragraphs: ['Vertel ons hoe u de oogscreening organiseert en waar u tegenaan loopt. Samen bespreken we een eerste stap die bij uw praktijk past.'],
   },
-  footer: 'DonNed is gespecialiseerd in onderzoek, ontwikkeling en validatie van medische AI voor netvliesanalyse. Vanuit wetenschappelijk onderzoek en klinische expertise dragen wij bij aan de toekomst van toegankelijke oogzorg.',
+  footer: 'Digitaal Oognetwerk Nederland verbindt regionale zorgpartners in een landelijk netwerk. We ontwikkelen medische AI voor oogscreening en begeleiden zorgprofessionals bij de toepassing ervan in hun praktijk.',
 };

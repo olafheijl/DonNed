@@ -507,10 +507,12 @@
 }
 .field-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.2rem 1rem;
 }
 .contact-form label {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
   display: grid;
   gap: 0.3rem;
   margin-top: 0.75rem;
@@ -554,7 +556,7 @@
 .story .visual {
   margin-block: 1.5rem;
 }
-@media (max-width: 68.75rem) {
+@media (max-width: 78rem) {
   .header-inner {
     flex-wrap: wrap;
     gap: 0;
@@ -683,4 +685,34 @@
   margin-block-start: 0.3rem;
   margin-inline-start: calc(var(--care-icon-size) + var(--care-icon-gap));
   color: var(--muted);
+}
+
+.practice-steps {
+  padding-left: 2rem;
+  list-style: decimal-leading-zero;
+}
+.practice-steps li {
+  padding: 1.25rem 0 1.25rem 1rem;
+  border-top: 1px solid var(--rule);
+}
+.practice-steps li::marker,
+.practice-questions summary {
+  color: var(--teal);
+  font-weight: 750;
+}
+.practice-steps h3 {
+  margin: 0;
+}
+.practice-steps p,
+.practice-questions p {
+  max-width: 72ch;
+  margin: 0.6rem 0 0;
+}
+.practice-questions details {
+  border-bottom: 1px solid var(--rule);
+  padding-block: 1.2rem;
+}
+.practice-questions summary {
+  cursor: pointer;
+  font-size: 1.1rem;
 }

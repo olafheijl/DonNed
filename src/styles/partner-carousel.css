@@ -41,7 +41,7 @@
 .partner-logo img {
   display: block;
   width: 100%;
-  height: clamp(2.75rem, 5vw, 3.75rem);
+  height: clamp(2.75rem, 5vw, 5rem);
   object-fit: contain;
 }
 

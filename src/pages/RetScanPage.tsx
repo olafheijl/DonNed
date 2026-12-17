@@ -1,3 +1,4 @@
+import { fundusImages } from '../content/fundusImages';
 import BrandLogo from '../components/BrandLogo';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
@@ -20,7 +21,7 @@ export default function RetScanPage() {
         topic=""
         visual={<div className="retscan-hero-logo"><BrandLogo product /></div>}
         actions={<>
-          <Button href={siteUrl('/contact/')}>Neem contact op</Button>
+          <Button href={siteUrl('/contact/?onderwerp=retscan')}>Neem contact op</Button>
           <Button variant="petrol" href="#werking-retscan">Ontdek hoe RetScan werkt</Button>
         </>}
       />
@@ -56,10 +57,7 @@ export default function RetScanPage() {
       <PageSection {...copy.explainability} tone="dark">
         <div className="split">
           <SectionParagraphs paragraphs={copy.explainability.paragraphs} />
-          <ImageComparison images={{
-            original: { src: siteUrl('/beelden/origineel fundus.png'), width: 916, height: 874 },
-            heatmap: { src: siteUrl('/beelden/fundus heatmap.png'), width: 920, height: 862 },
-          }} />
+          <ImageComparison images={fundusImages} />
         </div>
       </PageSection>
       <PageSection {...copy.validation} tone="mist">
@@ -88,7 +86,7 @@ export default function RetScanPage() {
           </div>
         </aside>
         <div className="actions">
-          <Button href={siteUrl('/onderzoek-validatie/')}>Meer over onderzoek & validatie</Button>
+          <Button href={siteUrl('/onderzoek-validatie/#retscan-validatie')}>Meer over onderzoek & validatie</Button>
         </div>
       </PageSection>
       <PageSection {...copy.value}>
@@ -106,7 +104,7 @@ export default function RetScanPage() {
         <div className="split">
           <div>
             <SectionParagraphs paragraphs={copy.integration.paragraphs} />
-            <Button href={siteUrl('/ai-technologie/')}>Meer over onze technologie</Button>
+            <Button href={siteUrl('/ai-in-uw-praktijk/')}>Bekijk het stappenplan voor uw praktijk</Button>
           </div>
           <figure className="retscan-integration">
             <ol>
@@ -129,7 +127,7 @@ export default function RetScanPage() {
       <ContactCallout
         {...copy.contact}
         actions={<div className="actions">
-          <Button href={siteUrl('/contact/')}>Neem contact op</Button>
+          <Button href={siteUrl('/contact/?onderwerp=retscan')}>Neem contact op</Button>
           <Button variant="petrol" href={siteUrl('/ai-technologie/')}>Bekijk onze technologie</Button>
         </div>}
       />

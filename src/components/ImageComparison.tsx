@@ -1,3 +1,4 @@
+import { siteUrl } from '../sitePaths';
 import { useState, type CSSProperties } from 'react';
 import VisualPlaceholder from './VisualPlaceholder';
 
@@ -12,10 +13,10 @@ export default function ImageComparison({
       <figure className="comparison comparison-paired" style={{ '--reveal': reveal + '%' } as CSSProperties}>
         <div className="comparison-stage">
           <div className="comparison-pane">
-            <img {...images.original} alt="Originele fundusfoto" loading="lazy" />
+            <img {...images.original} src={siteUrl(images.original.src)} alt="Originele fundusfoto" loading="lazy" />
           </div>
           <div className="comparison-pane comparison-heatmap">
-            <img {...images.heatmap} alt="Dezelfde fundusfoto met heatmap" loading="lazy" />
+            <img {...images.heatmap} src={siteUrl(images.heatmap.src)} alt="Dezelfde fundusfoto met heatmap" loading="lazy" />
           </div>
           <span className="comparison-divider" aria-hidden="true" />
           <input type="range" min="0" max="100" value={reveal} aria-label="Vergelijk origineel fundusbeeld en heatmap" onChange={event => setReveal(event.target.value)} />

@@ -96,13 +96,6 @@
   font-weight: 800;
 }
 
-.collaboration-expertise > div {
-  padding: 0.6rem 0;
-  border: 0;
-  border-top: 1px solid var(--rule);
-  border-radius: 0;
-}
-
 @media (min-width: 47.501rem) {
   .collaboration-partner:nth-of-type(even) .collaboration-partner-mark {
     grid-column: 2;

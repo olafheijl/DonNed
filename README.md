@@ -31,7 +31,7 @@ De logo’s staan in `public/merken/`. De bestandsnamen staan in `src/components
 
 Plaats de fundusfoto voor de homepage in `public/beelden/`, bijvoorbeeld als `fundus.jpg`. Zet daarna `homeFundusImage` onderaan `src/content/nl.ts` op `'/beelden/fundus.jpg'`. Met een lege waarde toont de hero de bestaande getekende visualisatie. De maat van de foto staat bij `.home-hero-photo` in `src/styles/homepage-hero.css`.
 
-Het contactformulier valideert lokaal en doet geen netwerkverzoek.
+Het contactformulier controleert de invoer lokaal en kopieert het bericht naar het klembord. Er is geen ontvanger of verzenddienst ingesteld. Bij activering van verzending moeten ook de contacttekst en privacyverklaring worden bijgewerkt.
 
 ## Publiceren op GitHub Pages
 

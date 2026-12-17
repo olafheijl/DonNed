@@ -1,18 +1,15 @@
 export const aboutNl = {
   "hero": {
-    "title": "Gedreven door wetenschap. Gericht op betere oogzorg.",
+    "title": "Over Digitaal Oognetwerk Nederland",
     "paragraphs": [
-      "DonNed is ontstaan vanuit de overtuiging dat hoogwaardige oogheelkundige zorg toegankelijk moet blijven voor iedereen die deze nodig heeft.",
-      "Door oogheelkundige expertise, wetenschappelijk onderzoek en kunstmatige intelligentie te combineren, ontwikkelen wij medische AI die kan bijdragen aan vroegtijdige herkenning van oogziekten en een betere inzet van beschikbare zorgcapaciteit."
+      "DonNed brengt oogartsen, onderzoekers en technologiepartners bij elkaar. Ons werk begon met een vraag uit de spreekkamer. Hoe houden we oogzorg toegankelijk als steeds meer mensen een onderzoek nodig hebben?"
     ]
   },
   "company": {
-    "title": "Medische AI vanuit de klinische praktijk",
+    "title": "Wie werken aan het oognetwerk?",
     "paragraphs": [
-      "DonNed, Digitaal Oognetwerk Nederland, is gespecialiseerd in onderzoek, ontwikkeling en validatie van kunstmatige intelligentie binnen de oogheelkunde.",
-      "Onze expertise richt zich op de analyse van netvliesbeelden en de ontwikkeling van AI-modellen voor het herkennen van klinisch relevante kenmerken en afwijkingen.",
-      "Wij combineren oogheelkundige kennis met wetenschappelijk onderzoek, machine learning en medische beeldanalyse.",
-      "Met RetScan, onze eerste AI-toepassing voor diabetische retinopathie, brengen wij deze disciplines samen. Vanuit deze basis onderzoeken en ontwikkelen wij nieuwe mogelijkheden voor medische AI binnen de oogzorg."
+      "Onze oogartsen werken met onderzoekers uit academische centra aan de ontwikkeling en validatie van medische AI. Ze combineren klinische expertise en wetenschappelijk onderzoek met gegevens uit de praktijk.",
+      "Met regionale zorgverleners bekijken we hoe de beoordeling van netvliesfoto’s en de verwijzing naar de oogarts op elkaar aansluiten."
     ],
     "label": "WIE ZIJN WIJ?"
   },
@@ -41,14 +38,10 @@ export const aboutNl = {
     ]
   },
   "story": {
-    "title": "Ontstaan vanuit een klinische behoefte",
+    "title": "Hoe RetScan ontstond",
     "paragraphs": [
-      "De oorsprong van DonNed ligt in de dagelijkse oogheelkundige praktijk.",
-      "Een toenemende vraag naar oogzorg, lange wachttijden en beperkte zorgcapaciteit vormden aanleiding om te onderzoeken hoe digitalisering en kunstmatige intelligentie kunnen bijdragen aan een andere organisatie van de oogheelkundige zorg.",
-      "Een van de eerste vraagstukken betrof de screening op diabetische retinopathie.",
-      "Vanuit de klinische behoefte om onderscheid te kunnen maken tussen netvliesbeelden zonder diabetische afwijkingen en beelden met vroege stadia van diabetische retinopathie, ontstond de ontwikkeling van RetScan.",
-      "De samenwerking tussen oogheelkundige en technologische experts vormde hierbij een belangrijke basis.",
-      "Vanuit de oorspronkelijke visie op digitale oogzorg heeft DonNed zich verder ontwikkeld tot een gespecialiseerde organisatie voor onderzoek, ontwikkeling en validatie van medische AI-modellen."
+      "Bij de screening van mensen met diabetes beoordelen zorgverleners veel netvliesfoto’s. Ook kleine veranderingen kunnen belangrijk zijn voor het vervolgonderzoek.",
+      "Oogartsen en technici onderzochten samen of AI die vroege veranderingen kon herkennen. Uit die samenwerking ontstond RetScan."
     ],
     "label": "ONS VERHAAL",
     "quote": {
@@ -58,16 +51,16 @@ export const aboutNl = {
     }
   },
   "history": {
-    "title": "Van visie naar medische AI",
+    "title": "De ontwikkeling van DonNed",
     "paragraphs": [
-      "Wat begon als een klinische vraag over de toegankelijkheid van de oogzorg, heeft zich ontwikkeld tot een gespecialiseerde benadering van medische AI."
+      "Van de eerste plannen voor een regionaal netwerk tot het onderzoek naar andere oogziekten."
     ],
     "label": "ONZE GESCHIEDENIS",
     "items": [
       {
         "title": "De oorsprong van de visie",
         "paragraphs": [
-          "Vanuit de oogheelkundige praktijk ontstaat een visie op een digitaal oogzorgnetwerk waarin samenwerking, digitalisering en kunstmatige intelligentie kunnen bijdragen aan toegankelijke oogzorg."
+          "Het idee voor een digitaal oognetwerk ontstaat uit een vraag van oogartsen. Hoe kunnen we samen met regionale zorgverleners meer patiënten helpen zonder dat de kosten van medisch-specialistische zorg verder stijgen?"
         ],
         "year": 2020,
         "yearVerified": false
@@ -83,7 +76,7 @@ export const aboutNl = {
       {
         "title": "Verbreding van de onderzoeksambitie",
         "paragraphs": [
-          "Naast diabetische retinopathie worden nieuwe mogelijkheden voor AI binnen de oogheelkunde onderzocht en verkend, waaronder glaucoom."
+          "DonNed verkent of netvliesbeelden ook kunnen helpen om een verhoogd risico op glaucoom te herkennen. Op langere termijn willen we de mogelijkheden voor onderzoek naar leeftijdsgebonden maculadegeneratie verkennen."
         ],
         "year": 2025,
         "yearVerified": false
@@ -92,7 +85,7 @@ export const aboutNl = {
         "title": "Verdere focus op medische AI",
         "paragraphs": [
           "DonNed richt zich op onderzoek, ontwikkeling en validatie van AI-modellen voor netvliesanalyse.",
-          "Naast de verdere ontwikkeling van RetScan is een eerste conceptmodel voor glaucoom ontwikkeld."
+          "Voor glaucoom is er inmiddels een eerste conceptmodel. De volgende stap is onderzoeken hoe betrouwbaar dit model werkt bij verschillende patiëntgroepen."
         ],
         "year": 2026,
         "yearVerified": false
@@ -149,35 +142,33 @@ export const aboutNl = {
     "label": "ONS TEAM"
   },
   "ambition": {
-    "title": "Verder kijken dan vandaag",
+    "title": "Wat verandert er voor patiënten en zorgverleners?",
+    "label": "MAATSCHAPPELIJKE IMPACT",
     "paragraphs": [
-      "De ontwikkeling van RetScan vormt een belangrijke basis voor verdere innovatie binnen DonNed.",
-      "Wij onderzoeken hoe kunstmatige intelligentie en netvliesanalyse ook kunnen bijdragen aan de herkenning van andere oogheelkundige aandoeningen.",
-      "Onze ambitie is om vanuit wetenschappelijk onderzoek nieuwe AI-modellen te ontwikkelen en deze zorgvuldig te evalueren en te valideren.",
-      "Daarbij blijft het maatschappelijke doel onveranderd: bijdragen aan toegankelijke, kwalitatief hoogwaardige oogzorg."
+      "DonNed wil met de beschikbare zorgprofessionals meer patiënten helpen en de medisch-specialistische zorg betaalbaar houden. Dat sluit aan bij de doelen van het Integraal Zorgakkoord (IZA) voor toegankelijke, kwalitatief goede en betaalbare zorg.",
+      "Om te beoordelen of een andere manier van screenen werkt, kunnen regionale zorgpartners de situatie vóór en na invoering vergelijken. Drie vragen helpen daarbij."
     ],
-    "label": "VERDER KIJKEN",
     "items": [
       {
-        "title": "Vroegtijdige herkenning",
+        "title": "Krijgt de patiënt eerder zorg?",
         "paragraphs": [
-          "Onderzoek naar mogelijkheden om oogheelkundige afwijkingen in een vroeg stadium te herkennen."
+          "Spreek af wie de uitslag doorgeeft en wie zo nodig een afspraak bij de oogarts regelt. Meet zowel de tijd tot de uitslag als de wachttijd tot het eerste vervolgconsult."
         ],
         "icon": "eye"
       },
       {
-        "title": "Nieuwe AI-modellen",
+        "title": "Waar komt tijd vrij?",
         "paragraphs": [
-          "Verdere ontwikkeling van gespecialiseerde AI-technologie voor nieuwe klinische vraagstukken binnen de oogheelkunde."
-        ],
-        "icon": "model"
-      },
-      {
-        "title": "Maatschappelijke impact",
-        "paragraphs": [
-          "Bijdragen aan efficiëntere screening en een betere inzet van beschikbare zorgcapaciteit."
+          "Vergelijk per honderd screenings hoeveel tijd de opticien, optometrist en oogarts besteden aan foto’s, beoordeling en overleg. Zo wordt ook zichtbaar of het werk verschuift naar een andere zorgverlener."
         ],
         "icon": "triage"
+      },
+      {
+        "title": "Wat kost het hele zorgtraject?",
+        "paragraphs": [
+          "Tel de kosten van apparatuur, software, scholing en extra beoordelingen mee. Vergelijk de kosten per patiënt én de totale uitgaven aan medisch-specialistische zorg in de regio."
+        ],
+        "icon": "report"
       }
     ]
   },

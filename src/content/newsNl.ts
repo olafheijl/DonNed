@@ -1,3 +1,4 @@
+import { fundusImages } from './fundusImages';
 export const newsCategories = ['Nieuws', 'In de media', 'Wetenschap & onderzoek', 'Visie & technologie'] as const;
 
 export type NewsArticle = {
@@ -15,17 +16,72 @@ export type NewsArticle = {
   source?: string;
   sourceUrl?: string;
   summary: string;
-  sections: readonly { title: string; paragraphs: readonly string[] }[];
+  sections: readonly { title: string; paragraphs: readonly string[]; link?: { href: string; label: string } }[];
   image: { src: string; alt: string; caption?: string };
   seo: { title: string; description: string };
 };
 
 const entries: readonly NewsArticle[] = [
   {
+    id: 'zorginnovatieprijs',
+    slug: 'donned-doet-mee-aan-de-zorginnovatieprijs',
+    status: 'published',
+    featured: true,
+    category: 'Nieuws',
+    title: 'DonNed doet mee aan de Zorginnovatieprijs',
+    publishedDate: '2026-12-17',
+    summary: 'DonNed neemt deel aan de Zorginnovatieprijs met haar innovatie op het gebied van medische AI voor oogscreening. Met deze deelname brengen wij onze ambitie om hoogwaardige oogzorg toegankelijk en toekomstbestendig te houden onder de aandacht.',
+    sections: [
+      {
+        title: 'Meer ruimte voor noodzakelijke oogzorg',
+        paragraphs: [
+          'De toenemende vraag naar oogheelkundige zorg en de beperkte beschikbaarheid van zorgprofessionals vragen om nieuwe oplossingen.',
+          'DonNed ontwikkelt AI-modellen voor de analyse van netvliesbeelden. Door intelligente triage kunnen negatieve screeningsonderzoeken worden onderscheiden van onderzoeken die verdere beoordeling vereisen.',
+          'Hiermee willen wij bijdragen aan een efficiëntere organisatie van screening en een gerichtere inzet van specialistische zorgcapaciteit.',
+        ],
+      },
+      {
+        title: 'Verder kijken dan diabetische retinopathie',
+        paragraphs: [
+          'Met RetScan richt DonNed zich op de geautomatiseerde analyse van fundusbeelden bij screening op diabetische retinopathie.',
+          'Daarnaast is een eerste conceptmodel voor glaucoom ontwikkeld. Op langere termijn zien wij mogelijkheden voor onderzoek naar leeftijdsgebonden maculadegeneratie en andere aandoeningen waarvan relevante kenmerken zichtbaar kunnen zijn op het netvlies.',
+        ],
+      },
+      {
+        title: 'Medische AI voor verschillende patiëntpopulaties',
+        paragraphs: [
+          'Een belangrijk wetenschappelijk aandachtspunt bij de ontwikkeling van medische AI is de toepasbaarheid bij uiteenlopende patiëntpopulaties.',
+          'Internationale samenwerking en onderzoek bieden mogelijkheden om AI-modellen verder te evalueren en te optimaliseren voor verschillende kenmerken van netvliesbeelden en patiëntpopulaties.',
+          'Onze ambitie is om bij te dragen aan medische AI die breed en gelijkwaardig toepasbaar is.',
+        ],
+      },
+      {
+        title: 'Samenwerken aan toekomstbestendige oogzorg',
+        paragraphs: [
+          'Technologische innovatie alleen is niet voldoende om de oogzorg duurzaam toegankelijk te houden.',
+          'Ook samenwerking tussen zorgaanbieders, onderzoeksinstellingen, zorgverzekeraars en technologiepartners is van belang. Passende zorgprocessen, duidelijke verantwoordelijkheden en duurzame bekostiging vormen belangrijke randvoorwaarden voor succesvolle implementatie.',
+          'Met onze deelname aan de Zorginnovatieprijs willen wij deze maatschappelijke en wetenschappelijke ambities verder onder de aandacht brengen.',
+        ],
+      },
+      {
+        title: 'Ontdek onze innovatie',
+        paragraphs: ['Meer weten over DonNed en onze bijdrage aan de toekomst van de oogheelkundige zorg?'],
+        link: {
+          href: 'https://zorginnovatie.nl/innovaties/digitaal-oognetwerk-nederland-donned',
+          label: 'Bekijk ons innovatieprofiel op Zorginnovatie.nl.',
+        },
+      },
+    ],
+    image: { src: fundusImages.heatmap.src, alt: 'Fundusfoto met heatmap' },
+    seo: {
+      title: 'DonNed doet mee aan de Zorginnovatieprijs',
+      description: 'DonNed neemt deel aan de Zorginnovatieprijs met medische AI voor oogscreening. Lees hoe intelligente triage meer ruimte kan maken voor noodzakelijke oogzorg.',
+    },
+  },
+  {
     id: 'sightline-2025-03',
     slug: 'ai-screenen-op-retinopathie',
     status: 'published',
-    featured: true,
     category: 'In de media',
     title: 'Met AI screenen op retinopathie: de oogheelkunde weer toegankelijk maken',
     year: 2025,
@@ -37,7 +93,7 @@ const entries: readonly NewsArticle[] = [
       { title: 'RetScan en oogscreening', paragraphs: ['Het interview gaat in op het ontstaan van RetScan en de mogelijkheden van kunstmatige intelligentie bij screening op diabetische retinopathie.'] },
       { title: 'Inzicht in de analyse', paragraphs: ['Ook bespreekt Minderhoud het belang van inzichtelijke AI-analyseresultaten en mogelijkheden voor toekomstig onderzoek naar andere oogheelkundige aandoeningen.'] },
     ],
-    image: { src: '/beelden/origineel fundus.png', alt: 'Fundusfoto met netvlies en bloedvaten', caption: 'Fundusfoto ter illustratie van het onderwerp.' },
+    image: { src: fundusImages.original.src, alt: 'Fundusfoto met netvlies en bloedvaten', caption: 'Fundusfoto ter illustratie van het onderwerp.' },
     seo: { title: 'Met AI screenen op retinopathie – SightLine', description: 'Lees de DonNed-samenvatting van het SightLine-interview met oogarts Janna Minderhoud over RetScan en toegankelijke oogzorg.' },
   },
   {
@@ -68,7 +124,7 @@ export const newsDrafts: readonly NewsArticle[] = [
     title: 'Waarom verklaarbare AI belangrijk is in de oogzorg',
     summary: 'Vertrouwen in medische AI vraagt om meer dan alleen een analyseresultaat. Segmentaties en heatmaps kunnen aanvullende inzichten bieden in beeldgebieden die relevant zijn voor de analyse.',
     sections: [],
-    image: { src: '/beelden/fundus heatmap.png', alt: 'Fundusfoto met heatmap' },
+    image: { src: fundusImages.heatmap.src, alt: 'Fundusfoto met heatmap' },
     seo: { title: 'Verklaarbare AI in de oogzorg', description: 'Over het gebruik van segmentaties en heatmaps bij medische AI.' },
   },
   {
@@ -102,36 +158,7 @@ export const newsDisplay = { homepageLimit: 2, overviewLimit: Number.POSITIVE_IN
 
 export const newsNl = {
   hero: {
-    title: 'Inzichten die de oogzorg verder brengen',
-    paragraphs: [
-      'Ontdek ontwikkelingen binnen DonNed, wetenschappelijke inzichten en verhalen over de rol van kunstmatige intelligentie in de oogheelkunde.',
-      'Van klinisch onderzoek en technologische innovatie tot de maatschappelijke uitdagingen binnen de oogzorg: wij delen kennis en inzichten die bijdragen aan de verdere ontwikkeling van medische AI.',
-    ],
-  },
-  overview: {
-    title: 'Nieuws, kennis en inzichten',
-    paragraphs: ['Lees meer over ontwikkelingen binnen DonNed, wetenschappelijk onderzoek, medische AI en de toekomst van toegankelijke oogzorg.'],
-  },
-  vision: {
-    title: 'De juiste oogzorg op de juiste plek',
-    paragraphs: [
-      'De toenemende vraag naar oogheelkundige zorg vraagt om nieuwe manieren om de beschikbare zorgcapaciteit effectief in te zetten.',
-      'Het Nederlands Oogheelkundig Gezelschap, de Optometristen Vereniging Nederland en de Oogvereniging benadrukken het belang van samenwerking en een passende organisatie van de oogzorg, met behoud van kwaliteit en aandacht voor toegankelijkheid.',
-      'DonNed onderschrijft deze maatschappelijke ambitie en onderzoekt hoe medische AI kan bijdragen aan vroegtijdige herkenning van oogziekten, efficiëntere screening en een gerichtere inzet van specialistische expertise.',
-    ],
-  },
-  research: {
-    title: 'Wetenschappelijke onderbouwing van medische AI',
-    paragraphs: [
-      'Wetenschappelijk onderzoek en klinische validatie vormen de basis voor de verdere ontwikkeling van onze AI-modellen.',
-      'Op onze pagina Onderzoek & validatie vindt u meer informatie over onze wetenschappelijke uitgangspunten, de onafhankelijke validatie van het initiële RetScan-model en onze onderzoeksgebieden.',
-    ],
-  },
-  contact: {
-    title: 'In gesprek over de toekomst van medische AI.',
-    paragraphs: [
-      'Bent u geïnteresseerd in onze ontwikkelingen, heeft u een wetenschappelijke vraag of wilt u meer weten over de activiteiten van DonNed?',
-      'Wij gaan graag met u in gesprek.',
-    ],
+    title: 'Nieuws & inzichten',
+    paragraphs: ['Lees het laatste nieuws over DonNed, interviews met onze oogartsen en bijdragen over de organisatie van de oogzorg.'],
   },
 };

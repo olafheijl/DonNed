@@ -49,7 +49,8 @@ export default function ResearchPage() {
         <p className="retscan-note">Deze vier stappen beschrijven een algemene wetenschappelijke validatiebenadering. De onderzoeksmethodiek kan per studie verschillen.</p>
       </PageSection>
 
-      <PageSection title={copy.results.title} label={copy.results.label} tone="dark" id={verifiedPublications.length ? undefined : 'publicaties'}>
+      <PageSection title={copy.results.title} label={copy.results.label} tone="dark" id="retscan-validatie">
+        {!verifiedPublications.length && <span id="publicaties" />}
         <SectionParagraphs paragraphs={copy.results.paragraphs} />
         <h3>Wetenschappelijke uitkomstmaten</h3>
         <dl className="research-outcomes">
@@ -90,6 +91,10 @@ export default function ResearchPage() {
         ))}
       </PageSection>
 
+      <PageSection title={copy.future.title} label="Mogelijk toekomstig onderzoek" id="maculadegeneratie">
+        <SectionParagraphs paragraphs={copy.future.paragraphs} />
+      </PageSection>
+
       <PageSection title={copy.road.title} label={copy.road.label}>
         <SectionParagraphs paragraphs={copy.road.paragraphs} />
         <div className="research-timeline"><ModelPipeline steps={copy.road.items} timeline /></div>
@@ -110,6 +115,11 @@ export default function ResearchPage() {
         <div className="actions"><Button href={siteUrl('/samenwerkingen/')}>Meer over onze samenwerkingen</Button></div>
       </PageSection>
 
+      <PageSection title="ZonMw-consortium" id="zonmw-consortium" label="Voorbeeldtekst · aanpassen vóór publicatie">
+        <p>Een mogelijke onderzoeksvraag voor een consortium is hoe regionale zorgpartners AI bij oogscreening kunnen inzetten en wat dit betekent voor de werkdruk en de tijd tot een uitslag.</p>
+        <p><strong>Redactie:</strong> Vul de officiële projectnaam, het onderzoeksdoel, de partners, de rol van DonNed en de link naar ZonMw in. Deelname en financiering zijn nog niet bevestigd.</p>
+      </PageSection>
+
       {verifiedPublications.length > 0 && (
         <PageSection title={copy.publications.title} label={copy.publications.label} id="publicaties">
           <SectionParagraphs paragraphs={copy.publications.paragraphs} />
@@ -118,7 +128,7 @@ export default function ResearchPage() {
       )}
 
       <ContactCallout {...copy.contact} actions={<div className="actions">
-        <Button href={siteUrl('/contact/')}>Neem contact op</Button>
+        <Button href={siteUrl('/contact/?onderwerp=onderzoek')}>Neem contact op</Button>
         <Button variant="petrol" href={siteUrl('/samenwerkingen/')}>Bekijk onze samenwerkingen</Button>
       </div>} />
     </SectionStack>

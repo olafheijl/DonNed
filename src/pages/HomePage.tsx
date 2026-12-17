@@ -1,3 +1,4 @@
+import { fundusImages } from '../content/fundusImages';
 import ArticlePreviewGrid from '../components/ArticlePreviewGrid';
 import { newsDisplay, publishedArticles } from '../content/newsNl';
 import SectionParagraphs from '../components/SectionParagraphs';
@@ -7,7 +8,6 @@ import SectionStack from '../components/SectionStack';
 import PartnerCarousel from '../components/PartnerCarousel';
 import HomePageHero from '../components/HomePageHero';
 import PageSection from '../components/PageSection';
-import VisualPlaceholder from '../components/VisualPlaceholder';
 import ModelPipeline from '../components/ModelPipeline';
 import ContactCallout from '../components/ContactCallout';
 import BrandLogo from '../components/BrandLogo';
@@ -15,9 +15,9 @@ import { ui, sections } from '../content';
 import { homepageNl } from '../content/homepageNl';
 import ImageComparison from '../components/ImageComparison';
 
-const challengeIcons = {
-  growth: 'M3 19h18M5 15l5-5 4 3 6-7m-5 0h5v5',
-  capacity: 'M9 4h6v4h4v6h-4v4H9v-4H5V8h4zM3 21h18',
+const approachIcons = {
+  network: 'M12 8v4M5 16v-4h14v4M9 2h6v6H9zM2 16h6v6H2zM16 16h6v6h-6z',
+  steps: 'M2 21h6v-6h6V9h6V3M15 3h5v5',
   detection: 'M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12zm13 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',
 };
 
@@ -37,15 +37,15 @@ export default function HomePage() {
           <PartnerCarousel partners={homepageNl.partners.items} />
         </div>
       </section>
-      <PageSection title={homepageNl.challenge.title} tone="mist">
+      <PageSection id="aanpak" title={homepageNl.approach.title} tone="mist">
         <div className="split care-challenge">
-          <SectionParagraphs paragraphs={homepageNl.challenge.paragraphs} />
+          <SectionParagraphs paragraphs={homepageNl.approach.paragraphs} />
           <dl className="care-challenge-points">
-            {homepageNl.challenge.items.map(({ icon, title, description }) => (
+            {homepageNl.approach.items.map(({ icon, title, description }) => (
               <div key={icon}>
                 <dt>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <path d={challengeIcons[icon]} />
+                    <path d={approachIcons[icon]} />
                   </svg>
                   {title}
                 </dt>
@@ -55,36 +55,15 @@ export default function HomePage() {
           </dl>
         </div>
       </PageSection>
-      <PageSection title={homepageNl.science.title} tone="dark">
-        <SectionParagraphs paragraphs={homepageNl.science.paragraphs} />
-        <dl className="metric-grid">
-          {homepageNl.science.outcomes.map(({ group, measure }) => (
-            <div key={`${group}-${measure}`}>
-              <dt>{group}</dt>
-              <dd><strong>{measure}</strong></dd>
-            </div>
-          ))}
-        </dl>
-        <Button variant="secondary" href={siteUrl('/onderzoek-validatie/')}>
-          {ui.research}
-        </Button>
-      </PageSection>
-      <PageSection title={homepageNl.technology.title} tone="mist">
-        <div className="split">
-          <VisualPlaceholder
-            label="[Visualisatie modelarchitectuur]"
-            kind="architecture"
-          />
-          <div>
-            <SectionParagraphs paragraphs={homepageNl.technology.paragraphs} />
-            <a className="text-link" href={siteUrl('/ai-technologie/')}>
-              {ui.technology} <span aria-hidden="true">→</span>
-            </a>
-          </div>
+      <PageSection title={homepageNl.implementation.title}>
+        <SectionParagraphs paragraphs={homepageNl.implementation.paragraphs} />
+        <div className="actions">
+          <Button href={siteUrl('/ai-in-uw-praktijk/')}>Bekijk het stappenplan</Button>
+          <a className="text-link" href={siteUrl('/contact/?onderwerp=praktijk')}>Bespreek uw werkwijze</a>
         </div>
-        <ModelPipeline steps={homepageNl.technology.steps} />
+        <ModelPipeline steps={homepageNl.implementation.steps} />
       </PageSection>
-      <PageSection title="RetScan" hideTitle>
+      <PageSection title="RetScan" tone="mist" hideTitle>
         <div className="split">
           <div className="retscan-intro">
             <BrandLogo product />
@@ -94,20 +73,34 @@ export default function HomePage() {
               {ui.discover}
             </Button>
           </div>
-          <ImageComparison images={{
-                      original: { src: siteUrl('/beelden/origineel fundus.png'), width: 916, height: 874 },
-                      heatmap: { src: siteUrl('/beelden/fundus heatmap.png'), width: 920, height: 862 },
-                    }} />
+          <ImageComparison images={fundusImages} />
         </div>
       </PageSection>
-      <PageSection title={sections.news} tone="mist">
+      <PageSection title={homepageNl.science.title} tone="dark">
+        <SectionParagraphs paragraphs={homepageNl.science.paragraphs} />
+        <div className="actions">
+          <Button variant="secondary" href={siteUrl('/onderzoek-validatie/#retscan-validatie')}>
+            Bekijk het onderzoek
+          </Button>
+          <Button variant="secondary" href={siteUrl('/ai-technologie/')}>
+            {ui.technology}
+          </Button>
+        </div>
+      </PageSection>
+      <PageSection title={homepageNl.impact.title} tone="mist" label="Maatschappelijke impact">
+        <SectionParagraphs paragraphs={homepageNl.impact.paragraphs} />
+        <a className="text-link" href={siteUrl('/over-donned/#maatschappelijke-impact')}>
+          Hoe meet u het effect op wachttijden, werkdruk en kosten?
+        </a>
+      </PageSection>
+      <PageSection title={sections.news}>
         <ArticlePreviewGrid items={publishedArticles.slice(0, newsDisplay.homepageLimit)} />
         <div className="actions">
           <Button href={siteUrl('/nieuws-inzichten/')}>
             Bekijk nieuws & inzichten
           </Button>
-          <Button variant="petrol" href={siteUrl('/onderzoek-validatie/#publicaties')}>
-            {ui.publications}
+          <Button variant="petrol" href={siteUrl('/samenwerkingen/#nog')}>
+            DonNed en het NOG
           </Button>
         </div>
       </PageSection>

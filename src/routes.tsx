@@ -1,3 +1,4 @@
+import PracticePage from './pages/PracticePage';
 import { legalNl } from './content/legalNl';
 import { aboutNl } from './content/aboutNl';
 import { articlePath, newsNl, publishedArticles, type NewsArticle } from './content/newsNl';
@@ -29,6 +30,7 @@ type Route = {
 };
 
 const pageComponents = {
+  'ai-in-uw-praktijk': PracticePage,
   retscan: RetScanPage,
   'ai-technologie': TechnologyPage,
   'onderzoek-validatie': ResearchPage,
@@ -41,6 +43,7 @@ const pageComponents = {
 } satisfies Record<keyof typeof pages, ComponentType>;
 
 const pageDescriptions = {
+  'ai-in-uw-praktijk': pages['ai-in-uw-praktijk'].intro,
   retscan: retScanNl.hero.paragraphs.join(' '),
   'ai-technologie': technologyNl.hero.paragraphs.join(' '),
   'onderzoek-validatie': researchNl.hero.paragraphs.join(' '),
@@ -55,7 +58,7 @@ const pageDescriptions = {
 export const notFound: Route = {
   path: '/404.html',
   title: 'Pagina niet gevonden',
-  description: '[Beschrijving pagina]',
+  description: 'De gevraagde pagina is niet gevonden. Ga terug naar de homepage van DonNed.',
   Page: NotFoundPage,
 };
 

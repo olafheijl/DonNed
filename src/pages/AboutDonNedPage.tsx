@@ -58,7 +58,7 @@ export default function AboutDonNedPage() {
         <div className="split">
           <div>
             <SectionParagraphs paragraphs={copy.company.paragraphs} />
-            <Button href={siteUrl('/ai-technologie/')}>Ontdek onze technologie</Button>
+            <Button href={siteUrl('/onderzoek-validatie/#retscan-validatie')}>Bekijk de klinische validatie</Button>
           </div>
           <div className="about-company-logo"><BrandLogo /></div>
         </div>
@@ -118,16 +118,22 @@ export default function AboutDonNedPage() {
         <TeamGrid members={team} />
       </PageSection>}
 
-      <PageSection title={copy.ambition.title} label={copy.ambition.label} tone="mist">
+      <PageSection title="Medische adviesraad" id="medische-adviesraad" label="Voorbeeldtekst · aanpassen vóór publicatie">
+        <p>Hoe gaat een zorgverlener om met een moeilijk te beoordelen netvliesfoto? Een medische adviesraad kan adviseren over zulke praktijkvragen, de interpretatie van onderzoeksresultaten en veilige vervolgzorg.</p>
+        <p><strong>Redactie:</strong> Bevestig de opdracht van de raad en vul de namen, functies en expertise van de leden in.</p>
+      </PageSection>
+
+      <PageSection id="maatschappelijke-impact" title={copy.ambition.title} label={copy.ambition.label} tone="mist">
         <SectionParagraphs paragraphs={copy.ambition.paragraphs} />
         <AboutPoints items={copy.ambition.items} />
+        <p>Beoordeel deze uitkomsten samen met de kwaliteit van de screening. Ga bijvoorbeeld na hoe vaak een afwijking pas bij een latere controle aan het licht komt.</p>
         <div className="actions">
           <Button href={siteUrl('/onderzoek-validatie/#onderzoeksgebieden')}>Bekijk onze onderzoeksgebieden</Button>
         </div>
       </PageSection>
 
       <ContactCallout {...copy.contact} actions={<div className="actions">
-        <Button href={siteUrl('/contact/')}>Maak kennis met DonNed</Button>
+        <Button href={siteUrl('/contact/?onderwerp=kennismaking')}>Maak kennis met DonNed</Button>
         <Button variant="petrol" href={siteUrl('/samenwerkingen/')}>Bekijk onze samenwerkingen</Button>
       </div>} />
     </SectionStack>

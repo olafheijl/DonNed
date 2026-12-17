@@ -1,16 +1,14 @@
 export const technologyNl = {
   "hero": {
-    "title": "Waar medische expertise en kunstmatige intelligentie samenkomen",
+    "title": "Hoe analyseert AI een netvliesfoto?",
     "paragraphs": [
-      "DonNed ontwikkelt AI-modellen voor de analyse van netvliesbeelden. Door oogheelkundige expertise, machine learning en medische beeldanalyse te combineren, werken wij aan technologie die klinisch relevante kenmerken en afwijkingen in netvliesbeelden kan herkennen.",
-      "Wetenschappelijk onderzoek, inzichtelijke analyseresultaten en klinische betrouwbaarheid vormen de basis van onze ontwikkeling."
+      "Een AI-model leert patronen herkennen aan de hand van voorbeelden. Ontdek hoe DonNed modellen ontwikkelt, hun uitkomsten combineert en met een heatmap laat zien welke delen van de foto aan de analyse bijdragen."
     ]
   },
   "expertise": {
-    "title": "Medische AI voor netvliesanalyse",
+    "title": "Wat ziet het model?",
     "paragraphs": [
-      "Een fundusfoto bevat waardevolle informatie over het netvlies, de bloedvaten en de oogzenuw. Met kunstmatige intelligentie kunnen patronen en kenmerken in deze beelden systematisch worden geanalyseerd.",
-      "DonNed ontwikkelt gespecialiseerde AI-technologie om deze informatie te vertalen naar klinisch relevante analyseresultaten."
+      "Op een fundusfoto zijn onder meer de bloedvaten en de oogzenuw te zien. Welke kenmerken een model moet leren herkennen, hangt af van de vraag die de oogarts wil beantwoorden."
     ],
     "label": "ONZE EXPERTISE",
     "items": [
@@ -48,7 +46,7 @@ export const technologyNl = {
     "title": "Van klinische onderzoeksvraag naar medisch AI-model",
     "paragraphs": [
       "De ontwikkeling van medische AI begint niet bij technologie, maar bij een klinische onderzoeksvraag.",
-      "DonNed combineert medische expertise met een gestructureerde aanpak van data-analyse, modelontwikkeling, evaluatie en klinische validatie."
+      "Bij DonNed combineren oogartsen en ontwikkelaars gegevens uit de praktijk met wetenschappelijk onderzoek. De klinische vraag bepaalt welke netvliesbeelden en beoordelingen nodig zijn om een model te trainen en te toetsen."
     ],
     "label": "ONZE ONTWIKKELMETHODIEK",
     "steps": [
@@ -216,11 +214,9 @@ export const technologyNl = {
     "label": "MODULAIRE AI-TECHNOLOGIE"
   },
   "contact": {
-    "title": "Samen nieuwe mogelijkheden van medische AI ontdekken.",
+    "title": "Een technische vraag?",
     "paragraphs": [
-      "Bent u actief binnen wetenschappelijk onderzoek, de oogheelkunde of medische technologie?",
-      "DonNed staat open voor samenwerking op het gebied van AI-modelontwikkeling, klinische validatie en nieuwe technologische toepassingen binnen de oogzorg.",
-      "Wij gaan graag met u in gesprek."
+      "Bespreek met ons welke beelden of koppelingen uw toepassing nodig heeft."
     ]
   }
 } as const;

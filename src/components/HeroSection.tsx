@@ -33,7 +33,7 @@ export default function HeroSection({
           <p>{intro}</p>
           {product && (
             <div className="actions">
-              <Button href={siteUrl('/contact/')}>
+              <Button href={siteUrl('/contact/?onderwerp=kennismaking')}>
                 {ui.meet}
               </Button>
             </div>

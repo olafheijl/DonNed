@@ -19,7 +19,7 @@ export const legalNl = {
       {
         title: 'Het contactformulier',
         paragraphs: [
-          'Het contactformulier is op dit moment een demonstratie. De controle van de ingevulde velden gebeurt in uw browser. Het formulier verstuurt uw gegevens niet naar DonNed en slaat ze niet op een server op.',
+          'Uw browser controleert de ingevulde velden. Als u op ‘Kopieer bericht’ klikt, plaatst de website uw bericht met uw naam en e-mailadres op uw klembord. De website verzendt de gegevens niet naar DonNed en slaat ze niet op een server op.',
           'Deel via deze website geen patiëntgegevens, medische informatie of netvliesbeelden.',
         ],
       },

@@ -1,17 +1,14 @@
 export const retScanNl = {
   "hero": {
-    "title": "Intelligente triage voor betere oogzorg",
+    "title": "RetScan voor diabetische retinopathie",
     "paragraphs": [
-      "RetScan is door DonNed ontwikkelde medische AI voor de geautomatiseerde analyse van netvliesbeelden. De technologie richt zich op het herkennen van diabetische retinopathie en het efficiënter organiseren van oogscreening.",
-      "Door negatieve screeningsonderzoeken te onderscheiden van onderzoeken die verdere beoordeling vereisen, is RetScan ontwikkeld om bij te dragen aan een gerichtere inzet van beschikbare zorgcapaciteit."
+      "RetScan analyseert netvliesfoto’s van mensen met diabetes. Het helpt zorgverleners onderscheid te maken tussen negatieve screeningsonderzoeken en onderzoeken die verdere beoordeling vragen."
     ]
   },
   "clinical": {
-    "title": "Ontwikkeld vanuit de klinische praktijk",
+    "title": "Waarom ook milde afwijkingen tellen",
     "paragraphs": [
-      "Diabetische retinopathie is een complicatie van diabetes waarbij afwijkingen ontstaan in het netvlies. Deze afwijkingen kunnen zich ontwikkelen zonder dat patiënten in een vroeg stadium klachten ervaren.",
-      "Regelmatige screening is daarom belangrijk. Binnen de Nederlandse screeningspraktijk speelt ook het onderscheid tussen gezonde netvliesbeelden en milde vormen van diabetische retinopathie een belangrijke rol bij het bepalen van het vervolgbeleid en het screeningsinterval.",
-      "RetScan is ontwikkeld vanuit deze specifieke klinische behoefte. Het algoritme richt zich niet uitsluitend op het herkennen van ernstige afwijkingen, maar ook op het herkennen van vroege stadia van diabetische retinopathie."
+      "Diabetes kan het netvlies beschadigen voordat iemand klachten heeft. Zelfs milde afwijkingen kunnen invloed hebben op het moment van de volgende screening. Daarom richt RetScan zich ook op vroege tekenen van diabetische retinopathie."
     ],
     "label": "DE KLINISCHE AANLEIDING",
     "points": [
@@ -71,8 +68,8 @@ export const retScanNl = {
   "validation": {
     "title": "Wetenschappelijk onderzocht en onafhankelijk gevalideerd",
     "paragraphs": [
-      "Wetenschappelijk onderzoek vormt een belangrijk fundament voor de ontwikkeling van RetScan. Het initiële RetScan-model is onafhankelijk klinisch gevalideerd, waarbij het vermogen van het algoritme om verschillende stadia van diabetische retinopathie te herkennen is onderzocht.",
-      "De inzichten uit deze validatie vormen de basis voor verdere ontwikkeling en optimalisatie van de AI-technologie."
+      "Nederlandse oogartsen hebben het eerste RetScan-model onafhankelijk klinisch gevalideerd op verschillende datasets. Zij onderzochten hoe goed het model verschillende stadia van diabetische retinopathie herkent.",
+      "Vraag bij de invoering in uw praktijk welke modelversie u gaat gebruiken en welk onderzoek bij die versie hoort."
     ],
     "label": "WETENSCHAPPELIJKE ONDERBOUWING",
     "metrics": [
@@ -112,11 +109,9 @@ export const retScanNl = {
     ]
   },
   "integration": {
-    "title": "Ontwikkeld voor integratie in digitale zorgprocessen",
+    "title": "RetScan koppelen aan uw software",
     "paragraphs": [
-      "DonNed richt zich op onderzoek, ontwikkeling en validatie van de onderliggende AI-technologie.",
-      "RetScan is ontwikkeld met het oog op integratie binnen digitale zorgapplicaties en screeningsprocessen. Technologiepartners kunnen via een API gebruikmaken van de analysetechnologie van DonNed binnen hun eigen oplossingen.",
-      "Deze benadering maakt het mogelijk om medische AI te combineren met bestaande en toekomstige digitale zorgprocessen."
+      "Technologiepartners kunnen de beeldanalyse van RetScan via een API in hun zorgapplicatie opnemen. Bekijk samen met uw leverancier hoe de foto wordt aangeboden en waar de beoordelaar de uitkomst terugziet."
     ],
     "label": "INTEGRATIE"
   },
@@ -141,7 +136,7 @@ export const retScanNl = {
       },
       {
         "title": "Is RetScan wetenschappelijk gevalideerd?",
-        "description": "Het initiële RetScan-model is onafhankelijk klinisch gevalideerd. De inzichten uit deze validatie vormen een belangrijk fundament voor de verdere ontwikkeling van RetScan."
+        "description": "Ja, voor het eerste model. Voor latere versies is aanvullende validatie nodig om te bepalen of de bevindingen ook daarvoor gelden."
       },
       {
         "title": "Kan RetScan worden geïntegreerd in andere zorgapplicaties?",

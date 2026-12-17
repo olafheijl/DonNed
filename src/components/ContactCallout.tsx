@@ -16,7 +16,7 @@ export default function ContactCallout({
           <h2>{title}</h2>
           <SectionParagraphs paragraphs={paragraphs} />
         </div>
-        {actions ?? <Button href={siteUrl('/contact/')}>{ui.meet}</Button>}
+        {actions ?? <Button href={siteUrl('/contact/?onderwerp=kennismaking')}>{ui.meet}</Button>}
       </div>
     </section>
   );

@@ -1,3 +1,4 @@
+import { fundusImages } from '../content/fundusImages';
 import Button from '../components/Button';
 import ContactCallout from '../components/ContactCallout';
 import HomePageHero from '../components/HomePageHero';
@@ -9,8 +10,8 @@ import TechnologyArchitecture from '../components/TechnologyArchitecture';
 import { technologyNl as copy } from '../content/technologyNl';
 import { siteUrl } from '../sitePaths';
 
-const original = siteUrl('/beelden/origineel fundus.png');
-const heatmap = siteUrl('/beelden/fundus heatmap.png');
+const original = siteUrl(fundusImages.original.src);
+const heatmap = siteUrl(fundusImages.heatmap.src);
 
 export default function TechnologyPage() {
   return (
@@ -24,7 +25,7 @@ export default function TechnologyPage() {
         </>}
         visual={
           <div className="technology-hero-visual">
-            <img src={original} alt="Fundusfoto van het netvlies" width={916} height={874} />
+            <img src={original} alt="Fundusfoto van het netvlies" width={fundusImages.original.width} height={fundusImages.original.height} />
             <svg viewBox="0 0 300 230" fill="none" aria-hidden="true">
               <path d="M37 73l58 46 58-62 55 89 56-46M95 119l58 62 55-35M153 57l55 12 56 31" />
               <g>{[[37, 73], [95, 119], [153, 57], [153, 181], [208, 69], [208, 146], [264, 100]].map(([x, y]) => (
@@ -124,7 +125,7 @@ export default function TechnologyPage() {
       <ContactCallout
         {...copy.contact}
         actions={<div className="actions">
-          <Button href={siteUrl('/contact/')}>Neem contact op</Button>
+          <Button href={siteUrl('/contact/?onderwerp=praktijk')}>Neem contact op</Button>
           <Button variant="petrol" href={siteUrl('/samenwerkingen/')}>Bekijk onze samenwerkingen</Button>
         </div>}
       />

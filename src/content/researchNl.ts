@@ -1,9 +1,9 @@
+import { fundusImages } from './fundusImages';
 export const researchNl = {
   "hero": {
-    "title": "Wetenschappelijke onderbouwing als fundament voor medische AI",
+    "title": "Onderzoek en klinische validatie van RetScan",
     "paragraphs": [
-      "Bij DonNed vormt wetenschappelijk onderzoek de basis voor de ontwikkeling van medische AI. Door klinische expertise, wetenschappelijke inzichten en technologische innovatie te combineren, ontwikkelen wij AI-modellen voor de analyse van netvliesbeelden.",
-      "Onze aandacht gaat uit naar klinische relevantie, betrouwbare modelprestaties en wetenschappelijke validatie, met als doel bij te dragen aan vroegtijdige herkenning van oogziekten en toegankelijke oogzorg."
+      "Hoe vaak herkent het model een afwijking? En hoe vaak beoordeelt het een beeld zonder afwijkingen correct? De antwoorden hangen onder meer af van de onderzochte patiëntengroep en de ernst van de afwijkingen."
     ]
   },
   "approach": {
@@ -34,9 +34,8 @@ export const researchNl = {
   "validation": {
     "title": "Van modelprestaties naar klinische toepasbaarheid",
     "paragraphs": [
-      "De prestaties van een AI-model moeten worden beoordeeld in relatie tot de klinische toepassing waarvoor het model wordt ontwikkeld.",
-      "Bij medische beeldanalyse is het belangrijk om inzicht te krijgen in het vermogen van een algoritme om relevante afwijkingen te herkennen, maar ook om vast te stellen onder welke omstandigheden het model minder goed presteert.",
-      "Klinische validatie vormt daarom een essentieel onderdeel van de verdere ontwikkeling van medische AI."
+      "Vergelijk de omstandigheden van het onderzoek met die in uw praktijk. Denk aan de patiënten die u screent, de gebruikte camera’s en de kwaliteit van de beelden.",
+      "Bespreek ook welke bevindingen volgens de geldende Nederlandse richtlijnen om vervolgonderzoek vragen. Dat bepaalt welke uitkomstmaat voor uw praktijk relevant is."
     ],
     "label": "KLINISCHE VALIDATIE",
     "items": [
@@ -65,11 +64,11 @@ export const researchNl = {
   "results": {
     "title": "Onafhankelijke validatie van het initiële RetScan-model",
     "paragraphs": [
-      "Het initiële RetScan-model is onafhankelijk klinisch gevalideerd. Daarbij is onderzocht in hoeverre het algoritme verschillende stadia van diabetische retinopathie kan herkennen op basis van fundusbeelden.",
-      "Een belangrijk uitgangspunt bij de ontwikkeling van RetScan is het onderscheid tussen netvliesbeelden zonder aanwijzingen voor diabetische retinopathie en beelden met vroege stadia van deze aandoening.",
-      "De inzichten uit de onafhankelijke validatie vormen een belangrijk fundament voor de verdere ontwikkeling en optimalisatie van RetScan."
+      "Nederlandse oogartsen hebben het eerste RetScan-model onafhankelijk klinisch gevalideerd op verschillende datasets. Ze onderzochten onder meer of het model onderscheid kon maken tussen beelden zonder zichtbare tekenen van de aandoening en beelden met milde afwijkingen.",
+      "Sensitiviteit geeft aan welk deel van de onderzoeken mét de gezochte afwijking het model herkent. Specificiteit geeft aan welk deel van de onderzoeken zonder die afwijking het model correct als negatief beoordeelt.",
+      "Voor de interpretatie van beide maten maakt het uit welke afwijkingen meetellen. Hieronder staan de drie grenzen die bij de beoordeling van diabetische retinopathie een rol spelen."
     ],
-    "label": "WETENSCHAPPELIJKE RESULTATEN",
+    "label": "ONDERZOEKSOPZET",
     "outcomes": [
       {
         "title": "Any-DR",
@@ -103,7 +102,7 @@ export const researchNl = {
           "Diabetische retinopathie is een complicatie van diabetes waarbij afwijkingen ontstaan in het netvlies. Deze afwijkingen kunnen zich ontwikkelen voordat patiënten klachten ervaren.",
           "DonNed richt zich met RetScan op de geautomatiseerde analyse van fundusbeelden, met bijzondere aandacht voor het herkennen van milde vormen van diabetische retinopathie en het onderscheid tussen negatieve screeningsonderzoeken en onderzoeken die verdere beoordeling vereisen."
         ],
-        "image": "/beelden/origineel fundus.png",
+        "image": fundusImages.original.src,
         "imageAlt": "Fundusfoto ter illustratie van netvliesonderzoek",
         "link": "/retscan/"
       },
@@ -121,6 +120,13 @@ export const researchNl = {
         "imageAlt": "Fundusfoto waarop de oogzenuw zichtbaar is",
         "link": null
       }
+    ]
+  },
+  "future": {
+    "title": "Leeftijdsgebonden maculadegeneratie",
+    "paragraphs": [
+      "Bij leeftijdsgebonden maculadegeneratie (LMD) raakt de macula beschadigd. Dit is het deel van het netvlies waarmee u scherp ziet, bijvoorbeeld tijdens het lezen.",
+      "Op langere termijn wil DonNed verkennen welke veranderingen in de macula op netvliesfoto’s zichtbaar zijn en of AI kan helpen die te herkennen. Dit is een mogelijke onderzoeksvraag voor de toekomst."
     ]
   },
   "road": {
@@ -157,7 +163,7 @@ export const researchNl = {
     "title": "Samen werken aan nieuwe inzichten",
     "paragraphs": [
       "De ontwikkeling en validatie van medische AI vragen om samenwerking tussen onderzoekers, oogheelkundige experts en technologieontwikkelaars.",
-      "DonNed werkt samen met gespecialiseerde onderzoeksinstellingen om nieuwe mogelijkheden van AI binnen de oogheelkunde te onderzoeken en verder te ontwikkelen."
+      "Voor vervolgonderzoek naar glaucoom en maculadegeneratie wil DonNed de samenwerking zoeken met Erasmus MC, Het Oogziekenhuis Rotterdam en het Nederlands Oogheelkundig Gezelschap (NOG)."
     ],
     "label": "WETENSCHAPPELIJKE SAMENWERKING",
     "items": [
