@@ -16,51 +16,35 @@ export const homepageNl = {
   approach: {
     title: 'Waar begint u met AI in uw praktijk?',
     paragraphs: [
-      'Wie maakt de netvliesfoto, wie beoordeelt het beeld en wanneer verwijst u een patiënt door? Samen met uw team brengen we in kaart hoe de screening nu verloopt.',
-      'We kijken waar AI uw team kan ondersteunen en welke afspraken u met andere zorgverleners nodig hebt. Zo blijft duidelijk wie op welk moment verantwoordelijk is voor de zorg.',
+      'Misschien wilt u minder tijd besteden aan het beoordelen van routinebeelden. Of u wilt weten hoe u vanuit uw optiekzaak of praktijk kunt samenwerken met een oogarts in de regio.',
+      'We beginnen bij de vraag die voor u het belangrijkst is. Samen bekijken we welke rol AI daarbij kan spelen.',
     ],
     items: [
       { icon: 'network', title: 'Digitaal oognetwerk', description: 'We verbinden regionale zorgpartners in een landelijk netwerk, zodat zij samen afspraken kunnen maken over screening en vervolgzorg.' },
-      { icon: 'detection', title: 'Medische AI', description: 'RetScan analyseert netvliesfoto’s en helpt bij het selecteren van beelden die verdere beoordeling op diabetische retinopathie vragen.' },
+      { icon: 'detection', title: 'Medische AI', description: 'We ontwikkelen AI die zorgprofessionals helpt bepalen welke netvliesfoto’s extra aandacht vragen.' },
       { icon: 'steps', title: 'Begeleiding bij de implementatie', description: 'We helpen u bepalen hoe AI past bij uw apparatuur, uw software en de taakverdeling binnen uw team.' },
     ] as const,
   },
-  science: {
-    title: 'Wetenschap als fundament voor medische AI',
-    paragraphs: [
-      'De ontwikkeling van betrouwbare medische AI begint bij een klinische onderzoeksvraag. Bij DonNed combineren we oogheelkundige expertise, wetenschappelijk onderzoek en kunstmatige intelligentie.',
-      'Het initiële RetScan-model is onafhankelijk klinisch gevalideerd. De inzichten uit deze validatie vormen een belangrijk fundament voor de verdere ontwikkeling en optimalisatie van onze AI-modellen.',
-    ],
-    outcomes: [
-      { group: 'Any-DR', measure: 'Sensitiviteit' },
-      { group: 'Any-DR', measure: 'Specificiteit' },
-      { group: 'mtmDR', measure: 'Sensitiviteit' },
-      { group: 'vtDR', measure: 'Sensitiviteit' },
-    ],
-  },
-  technology: {
-    title: 'Van klinische onderzoeksvraag naar medische AI',
-    paragraphs: ['DonNed brengt medische kennis, wetenschappelijk onderzoek en technologische expertise samen in de ontwikkeling van AI-modellen voor netvliesanalyse.'],
+  implementation: {
+    title: 'Van de eerste foto tot de vervolgzorg',
+    paragraphs: ['Om te bepalen hoe AI in uw praktijk past, doorlopen we samen een screening. Daarbij kijken we naar drie momenten.'],
     steps: [
-      { icon: 'research', title: 'Wetenschappelijk onderzoek', description: 'Klinische vraagstukken, medische expertise en onderzoeksdata vormen de basis voor nieuwe AI-toepassingen.' },
-      { icon: 'model', title: 'AI-modelontwikkeling', description: 'Ontwikkeling, training en optimalisatie van modellen voor de herkenning van oogheelkundige afwijkingen.' },
-      { icon: 'validation', title: 'Klinische validatie', description: 'Wetenschappelijke evaluatie van modelprestaties, betrouwbaarheid en klinische toepasbaarheid.' },
+      { icon: 'eye', title: 'De foto maken', description: 'Wie maakt de netvliesfoto en met welke camera? We bekijken hoe uw team de beelden vastlegt en welke software u daarvoor gebruikt.' },
+      { icon: 'triage', title: 'Het beeld beoordelen', description: 'Welke beelden beoordeelt u nu zelf? We bespreken waar AI kan helpen en wie het beeld beoordeelt als de foto onvoldoende scherp is.' },
+      { icon: 'report', title: 'De uitslag opvolgen', description: 'Wie bespreekt de uitslag met de patiënt? We helpen u met uw zorgpartners af te spreken wanneer en naar wie u doorverwijst.' },
     ] as const,
   },
   retscan: {
-    title: 'Intelligente triage van netvliesbeelden',
+    title: 'Welke netvliesfoto’s vragen om verdere beoordeling?',
     paragraphs: [
-      'RetScan is ontwikkeld voor de geautomatiseerde analyse van fundusfoto’s bij screening op diabetische retinopathie.',
-      'Het algoritme is ontwikkeld om onderscheid te maken tussen negatieve screeningsonderzoeken en onderzoeken die verdere beoordeling vereisen.',
-      'Door negatieve screeningsonderzoeken geautomatiseerd af te handelen, kan de beschikbare zorgcapaciteit gerichter worden ingezet.',
+      'Bij mensen met diabetes kunnen de bloedvaten in het netvlies beschadigd raken. Dit heet diabetische retinopathie.',
+      'RetScan analyseert netvliesfoto’s en helpt uw team onderzoeken te selecteren die verdere beoordeling vragen. Zo kunt u uw aandacht richten op patiënten die mogelijk vervolgzorg nodig hebben.',
     ],
   },
-  research: {
-    title: 'Onze onderzoeksgebieden',
+  science: {
+    title: 'Hoe is RetScan onderzocht?',
     paragraphs: [
-      'DonNed onderzoekt hoe kunstmatige intelligentie kan bijdragen aan de vroegtijdige herkenning van oogheelkundige aandoeningen. Diabetische retinopathie vormt ons eerste ontwikkelgebied, gevolgd door onderzoek naar andere oogziekten.',
-      'Diabetische retinopathie (DR) — primair ontwikkelgebied. AI voor de herkenning van diabetesgerelateerde netvliesafwijkingen en efficiëntere oogscreening.',
-      'Glaucoom — conceptmodel gereed. Ontwikkeling van AI voor het identificeren van patiënten met een verhoogd risico op glaucoom.',
+      'Nederlandse oogartsen hebben het eerste RetScan-model onafhankelijk klinisch gevalideerd op verschillende datasets. Bij zo’n beoordeling zijn twee vragen belangrijk. Hoe vaak herkent het model een afwijking? En hoe vaak beoordeelt het een beeld zonder afwijkingen correct?',
     ],
   },
   contact: {

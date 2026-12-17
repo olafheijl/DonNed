@@ -7,7 +7,6 @@ import SectionStack from '../components/SectionStack';
 import PartnerCarousel from '../components/PartnerCarousel';
 import HomePageHero from '../components/HomePageHero';
 import PageSection from '../components/PageSection';
-import VisualPlaceholder from '../components/VisualPlaceholder';
 import ModelPipeline from '../components/ModelPipeline';
 import ContactCallout from '../components/ContactCallout';
 import BrandLogo from '../components/BrandLogo';
@@ -55,36 +54,12 @@ export default function HomePage() {
           </dl>
         </div>
       </PageSection>
-      <PageSection title={homepageNl.science.title} tone="dark">
-        <SectionParagraphs paragraphs={homepageNl.science.paragraphs} />
-        <dl className="metric-grid">
-          {homepageNl.science.outcomes.map(({ group, measure }) => (
-            <div key={`${group}-${measure}`}>
-              <dt>{group}</dt>
-              <dd><strong>{measure}</strong></dd>
-            </div>
-          ))}
-        </dl>
-        <Button variant="secondary" href={siteUrl('/onderzoek-validatie/')}>
-          {ui.research}
-        </Button>
+      <PageSection title={homepageNl.implementation.title}>
+        <SectionParagraphs paragraphs={homepageNl.implementation.paragraphs} />
+        <Button href={siteUrl('/contact/')}>Bespreek uw werkwijze</Button>
+        <ModelPipeline steps={homepageNl.implementation.steps} />
       </PageSection>
-      <PageSection title={homepageNl.technology.title} tone="mist">
-        <div className="split">
-          <VisualPlaceholder
-            label="[Visualisatie modelarchitectuur]"
-            kind="architecture"
-          />
-          <div>
-            <SectionParagraphs paragraphs={homepageNl.technology.paragraphs} />
-            <a className="text-link" href={siteUrl('/ai-technologie/')}>
-              {ui.technology} <span aria-hidden="true">→</span>
-            </a>
-          </div>
-        </div>
-        <ModelPipeline steps={homepageNl.technology.steps} />
-      </PageSection>
-      <PageSection title="RetScan" hideTitle>
+      <PageSection title="RetScan" tone="mist" hideTitle>
         <div className="split">
           <div className="retscan-intro">
             <BrandLogo product />
@@ -100,7 +75,18 @@ export default function HomePage() {
                     }} />
         </div>
       </PageSection>
-      <PageSection title={sections.news} tone="mist">
+      <PageSection title={homepageNl.science.title} tone="dark">
+        <SectionParagraphs paragraphs={homepageNl.science.paragraphs} />
+        <div className="actions">
+          <Button variant="secondary" href={siteUrl('/onderzoek-validatie/')}>
+            Bekijk het onderzoek
+          </Button>
+          <Button variant="secondary" href={siteUrl('/ai-technologie/')}>
+            {ui.technology}
+          </Button>
+        </div>
+      </PageSection>
+      <PageSection title={sections.news}>
         <ArticlePreviewGrid items={publishedArticles.slice(0, newsDisplay.homepageLimit)} />
         <div className="actions">
           <Button href={siteUrl('/nieuws-inzichten/')}>
