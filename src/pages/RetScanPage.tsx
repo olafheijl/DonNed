@@ -106,7 +106,7 @@ export default function RetScanPage() {
         <div className="split">
           <div>
             <SectionParagraphs paragraphs={copy.integration.paragraphs} />
-            <Button href={siteUrl('/ai-technologie/')}>Meer over onze technologie</Button>
+            <Button href={siteUrl('/ai-in-uw-praktijk/')}>Bekijk het stappenplan voor uw praktijk</Button>
           </div>
           <figure className="retscan-integration">
             <ol>

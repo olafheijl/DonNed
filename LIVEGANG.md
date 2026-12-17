@@ -25,6 +25,8 @@ Werk op `homepage`. Een push naar `main` start de publicatie op GitHub Pages. Co
 
 ## Laatste controle
 
+- [ ] Controleer na de laatste redactieronde of elke pagina ook via een zoekmachine zelfstandig te begrijpen is. Test bij vier of meer artikelen in minstens twee categorieën de nieuwsfilters en controleer of het uitgelichte artikel alleen bij de juiste categorie verschijnt.
+
 - [ ] Zoek in de productiebuild naar ‘Voorbeeldtekst’, ‘Redactie’ en ontbrekende inhoud. Laat medische en redactionele eindversies goedkeuren.
 - [ ] Test met Node 24, `npm ci` en `npm run build` met de uiteindelijke `DONNED_SITE_URL` en `DONNED_BASE_PATH`. Controleer sitemap, canonieke URL’s, paginatitels, afbeeldingen, navigatie, sectielinks en 404-pagina.
 - [ ] Loop op telefoon en desktop met toetsenbord en schermlezer de route van homepage naar praktijkpagina en contact door. Controleer contrast, focus, zoom en de beeldvergelijking.

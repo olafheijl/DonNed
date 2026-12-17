@@ -1,9 +1,8 @@
 export const researchNl = {
   "hero": {
-    "title": "Wetenschappelijke onderbouwing als fundament voor medische AI",
+    "title": "Onderzoek en klinische validatie van RetScan",
     "paragraphs": [
-      "Hoe goed herkent RetScan afwijkingen op netvliesfoto’s? Nederlandse oogartsen hebben het eerste model onafhankelijk klinisch gevalideerd op verschillende datasets.",
-      "Ontdek wat de onderzoekers hebben beoordeeld en welke vragen van belang zijn voor uw eigen screeningspraktijk."
+      "Hoe vaak herkent het model een afwijking? En hoe vaak beoordeelt het een beeld zonder afwijkingen correct? De antwoorden hangen onder meer af van de onderzochte patiëntengroep en de ernst van de afwijkingen."
     ]
   },
   "approach": {
@@ -64,7 +63,7 @@ export const researchNl = {
   "results": {
     "title": "Onafhankelijke validatie van het initiële RetScan-model",
     "paragraphs": [
-      "De onderzoekers bekeken hoe goed het eerste RetScan-model verschillende stadia van diabetische retinopathie herkende. Ze onderzochten onder meer of het model onderscheid kon maken tussen beelden zonder zichtbare tekenen van de aandoening en beelden met milde afwijkingen.",
+      "Nederlandse oogartsen hebben het eerste RetScan-model onafhankelijk klinisch gevalideerd op verschillende datasets. Ze onderzochten onder meer of het model onderscheid kon maken tussen beelden zonder zichtbare tekenen van de aandoening en beelden met milde afwijkingen.",
       "Sensitiviteit geeft aan welk deel van de onderzoeken mét de gezochte afwijking het model herkent. Specificiteit geeft aan welk deel van de onderzoeken zonder die afwijking het model correct als negatief beoordeelt.",
       "Voor de interpretatie van beide maten maakt het uit welke afwijkingen meetellen. Hieronder staan de drie grenzen die bij de beoordeling van diabetische retinopathie een rol spelen."
     ],

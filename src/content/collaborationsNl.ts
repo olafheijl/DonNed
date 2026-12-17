@@ -1,17 +1,14 @@
 export const collaborationsNl = {
   "hero": {
-    "title": "Samen wetenschap en technologie verder brengen",
+    "title": "Met wie werkt DonNed samen?",
     "paragraphs": [
-      "De ontwikkeling van betrouwbare medische AI vraagt om samenwerking tussen wetenschap, klinische expertise en technologie.",
-      "DonNed brengt deze disciplines samen bij het onderzoeken, ontwikkelen en valideren van AI-modellen voor de oogheelkunde. Samen met onze partners werken wij aan nieuwe mogelijkheden voor vroegtijdige herkenning van oogziekten en toegankelijke oogzorg."
+      "Oogzorginstellingen en onderzoekers helpen ons klinische vragen te onderzoeken. Met technologiepartners werken we aan de aansluiting van RetScan op de software van zorgverleners."
     ]
   },
   "vision": {
-    "title": "Innovatie ontstaat door kennis te verbinden",
+    "title": "Wat brengt iedere partner in?",
     "paragraphs": [
-      "Medische AI ontwikkelt zich op het snijvlak van wetenschap, klinische praktijk en technologie.",
-      "Door expertise vanuit deze verschillende disciplines samen te brengen, ontstaan mogelijkheden om relevante klinische vraagstukken te onderzoeken en te vertalen naar nieuwe AI-toepassingen.",
-      "Samenwerking vormt daarom een belangrijk uitgangspunt bij DonNed."
+      "Bij de ontwikkeling van RetScan begint de samenwerking met een vraag uit de praktijk. Hoe herkennen we vroege tekenen van diabetische retinopathie op een netvliesfoto?"
     ],
     "label": "SAMEN INNOVEREN",
     "items": [
@@ -33,9 +30,9 @@ export const collaborationsNl = {
     ]
   },
   "partners": {
-    "title": "Samenwerking in onderzoek en technologie",
+    "title": "Onze partners",
     "paragraphs": [
-      "DonNed werkt samen met onderzoeksinstellingen en technologiepartners in de oogzorg. Door wetenschappelijke kennis, medische expertise en AI-technologie te combineren, onderzoeken wij nieuwe mogelijkheden voor de herkenning van oogheelkundige aandoeningen."
+      "Van wetenschappelijk onderzoek tot de koppeling met een zorgplatform. Hieronder leest u wie aan welk onderdeel werkt."
     ],
     "label": "ONZE PARTNERS",
     "items": [
@@ -106,43 +103,8 @@ export const collaborationsNl = {
       }
     ]
   },
-  "expertise": {
-    "title": "Medische AI-expertise als basis voor samenwerking",
-    "paragraphs": [
-      "DonNed combineert oogheelkundige kennis met gespecialiseerde expertise op het gebied van kunstmatige intelligentie en medische beeldanalyse.",
-      "Binnen samenwerkingen richten wij ons op de ontwikkeling en wetenschappelijke evaluatie van AI-technologie, vanuit de klinische vraagstelling tot de verdere ontwikkeling van een medisch AI-model."
-    ],
-    "label": "ONZE TOEGEVOEGDE WAARDE",
-    "items": [
-      {
-        "title": "Oogheelkundige expertise",
-        "description": "Kennis van oogheelkundige aandoeningen, screeningsvraagstukken en klinische behoeften.",
-        "icon": "eye"
-      },
-      {
-        "title": "Medische beeldanalyse",
-        "description": "Gespecialiseerde kennis van de analyse van fundusbeelden en het herkennen van klinisch relevante beeldkenmerken.",
-        "icon": "report"
-      },
-      {
-        "title": "AI-modelontwikkeling",
-        "description": "Ontwikkeling en optimalisatie van machine-learningmodellen voor specifieke medische toepassingen.",
-        "icon": "model"
-      },
-      {
-        "title": "Wetenschappelijke evaluatie",
-        "description": "Onderzoek naar modelprestaties, klinische relevantie, mogelijkheden en beperkingen van AI-technologie.",
-        "icon": "validation"
-      },
-      {
-        "title": "Modulaire AI-technologie",
-        "description": "Ontwikkeling van analysetechnologie met het oog op verdere innovatie en integratie binnen digitale zorgoplossingen.",
-        "icon": "triage"
-      }
-    ]
-  },
   "organizations": {
-    "title": "Samen van onderzoek naar innovatie",
+    "title": "Hoe kan uw organisatie bijdragen?",
     "paragraphs": [
       "De verdere ontwikkeling van medische AI biedt mogelijkheden voor samenwerking met uiteenlopende organisaties binnen wetenschap, zorg en technologie.",
       "DonNed gaat graag in gesprek met organisaties die vanuit hun eigen expertise willen bijdragen aan nieuwe toepassingen van AI in de oogheelkunde."
@@ -172,10 +134,9 @@ export const collaborationsNl = {
     ]
   },
   "contact": {
-    "title": "Samen werken aan de toekomst van medische AI.",
+    "title": "Samen een vraag onderzoeken?",
     "paragraphs": [
-      "Heeft u een wetenschappelijke onderzoeksvraag, een klinische uitdaging of een idee voor een nieuwe toepassing van medische AI?",
-      "Wij gaan graag met u in gesprek over de mogelijkheden voor samenwerking met DonNed."
+      "Vertel ons welk probleem u in uw praktijk tegenkomt en welke expertise u zoekt."
     ]
   }
 } as const;

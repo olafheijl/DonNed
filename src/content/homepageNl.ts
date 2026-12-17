@@ -44,7 +44,7 @@ export const homepageNl = {
   science: {
     title: 'Hoe is RetScan onderzocht?',
     paragraphs: [
-      'Nederlandse oogartsen hebben het eerste RetScan-model onafhankelijk klinisch gevalideerd op verschillende datasets. Bij zo’n beoordeling zijn twee vragen belangrijk. Hoe vaak herkent het model een afwijking? En hoe vaak beoordeelt het een beeld zonder afwijkingen correct?',
+      'Nederlandse oogartsen hebben het eerste RetScan-model onafhankelijk klinisch gevalideerd op verschillende datasets. Zij onderzochten hoe goed het model verschillende stadia van diabetische retinopathie herkent.',
     ],
   },
   impact: {

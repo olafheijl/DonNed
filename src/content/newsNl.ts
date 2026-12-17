@@ -157,36 +157,7 @@ export const newsDisplay = { homepageLimit: 2, overviewLimit: Number.POSITIVE_IN
 
 export const newsNl = {
   hero: {
-    title: 'Inzichten die de oogzorg verder brengen',
-    paragraphs: [
-      'Ontdek ontwikkelingen binnen DonNed, wetenschappelijke inzichten en verhalen over de rol van kunstmatige intelligentie in de oogheelkunde.',
-      'Van klinisch onderzoek en technologische innovatie tot de maatschappelijke uitdagingen binnen de oogzorg: wij delen kennis en inzichten die bijdragen aan de verdere ontwikkeling van medische AI.',
-    ],
-  },
-  overview: {
-    title: 'Nieuws, kennis en inzichten',
-    paragraphs: ['Lees meer over ontwikkelingen binnen DonNed, wetenschappelijk onderzoek, medische AI en de toekomst van toegankelijke oogzorg.'],
-  },
-  vision: {
-    title: 'De juiste oogzorg op de juiste plek',
-    paragraphs: [
-      'De toenemende vraag naar oogheelkundige zorg vraagt om nieuwe manieren om de beschikbare zorgcapaciteit effectief in te zetten.',
-      'Het Nederlands Oogheelkundig Gezelschap, de Optometristen Vereniging Nederland en de Oogvereniging benadrukken het belang van samenwerking en een passende organisatie van de oogzorg, met behoud van kwaliteit en aandacht voor toegankelijkheid.',
-      'DonNed onderschrijft deze maatschappelijke ambitie en onderzoekt hoe medische AI kan bijdragen aan vroegtijdige herkenning van oogziekten, efficiëntere screening en een gerichtere inzet van specialistische expertise.',
-    ],
-  },
-  research: {
-    title: 'Wetenschappelijke onderbouwing van medische AI',
-    paragraphs: [
-      'Wetenschappelijk onderzoek en klinische validatie vormen de basis voor de verdere ontwikkeling van onze AI-modellen.',
-      'Op onze pagina Onderzoek & validatie vindt u meer informatie over onze wetenschappelijke uitgangspunten, de onafhankelijke validatie van het initiële RetScan-model en onze onderzoeksgebieden.',
-    ],
-  },
-  contact: {
-    title: 'In gesprek over de toekomst van medische AI.',
-    paragraphs: [
-      'Bent u geïnteresseerd in onze ontwikkelingen, heeft u een wetenschappelijke vraag of wilt u meer weten over de activiteiten van DonNed?',
-      'Wij gaan graag met u in gesprek.',
-    ],
+    title: 'Nieuws & inzichten',
+    paragraphs: ['Lees het laatste nieuws over DonNed, interviews met onze oogartsen en bijdragen over de organisatie van de oogzorg.'],
   },
 };

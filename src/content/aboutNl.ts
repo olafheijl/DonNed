@@ -1,18 +1,15 @@
 export const aboutNl = {
   "hero": {
-    "title": "Gedreven door wetenschap. Gericht op betere oogzorg.",
+    "title": "Over Digitaal Oognetwerk Nederland",
     "paragraphs": [
-      "DonNed is ontstaan vanuit de overtuiging dat hoogwaardige oogheelkundige zorg toegankelijk moet blijven voor iedereen die deze nodig heeft.",
-      "Door oogheelkundige expertise, wetenschappelijk onderzoek en kunstmatige intelligentie te combineren, ontwikkelen wij medische AI die kan bijdragen aan vroegtijdige herkenning van oogziekten en een betere inzet van beschikbare zorgcapaciteit."
+      "DonNed brengt oogartsen, onderzoekers en technologiepartners bij elkaar. Ons werk begon met een vraag uit de spreekkamer. Hoe houden we oogzorg toegankelijk als steeds meer mensen een onderzoek nodig hebben?"
     ]
   },
   "company": {
-    "title": "Medische AI vanuit de klinische praktijk",
+    "title": "Wie werken aan het oognetwerk?",
     "paragraphs": [
-      "Digitaal Oognetwerk Nederland (DonNed) bouwt aan een landelijk netwerk door zorgverleners in de regio met elkaar te verbinden.",
-      "Onze oogartsen werken met onderzoekers uit academische centra aan de ontwikkeling en validatie van medische AI voor netvliesanalyse. Zij combineren klinische expertise en wetenschappelijk onderzoek met gegevens uit de praktijk.",
-      "We begeleiden oogartsen, optometristen en opticiens bij de invoering van AI, van het bespreken van hun huidige werkwijze tot de toepassing in de dagelijkse oogzorg.",
-      "Met RetScan, onze eerste AI-toepassing voor diabetische retinopathie, ondersteunen we de beoordeling van netvliesbeelden. Vanuit deze basis onderzoeken en ontwikkelen wij nieuwe mogelijkheden voor medische AI binnen de oogzorg."
+      "Onze oogartsen werken met onderzoekers uit academische centra aan de ontwikkeling en validatie van medische AI. Ze combineren klinische expertise en wetenschappelijk onderzoek met gegevens uit de praktijk.",
+      "Met regionale zorgverleners bekijken we hoe de beoordeling van netvliesfoto’s en de verwijzing naar de oogarts op elkaar aansluiten."
     ],
     "label": "WIE ZIJN WIJ?"
   },
@@ -41,14 +38,10 @@ export const aboutNl = {
     ]
   },
   "story": {
-    "title": "Ontstaan vanuit een klinische behoefte",
+    "title": "Hoe RetScan ontstond",
     "paragraphs": [
-      "De oorsprong van DonNed ligt in de dagelijkse oogheelkundige praktijk.",
-      "Een toenemende vraag naar oogzorg, lange wachttijden en beperkte zorgcapaciteit vormden aanleiding om te onderzoeken hoe digitalisering en kunstmatige intelligentie kunnen bijdragen aan een andere organisatie van de oogheelkundige zorg.",
-      "Een van de eerste vraagstukken betrof de screening op diabetische retinopathie.",
-      "Vanuit de klinische behoefte om onderscheid te kunnen maken tussen netvliesbeelden zonder diabetische afwijkingen en beelden met vroege stadia van diabetische retinopathie, ontstond de ontwikkeling van RetScan.",
-      "De samenwerking tussen oogheelkundige en technologische experts vormde hierbij een belangrijke basis.",
-      "Vanuit de oorspronkelijke visie op digitale oogzorg heeft DonNed zich verder ontwikkeld tot een gespecialiseerde organisatie voor onderzoek, ontwikkeling en validatie van medische AI-modellen."
+      "Bij de screening van mensen met diabetes beoordelen zorgverleners veel netvliesfoto’s. Ook kleine veranderingen kunnen belangrijk zijn voor het vervolgonderzoek.",
+      "Oogartsen en technici onderzochten samen of AI die vroege veranderingen kon herkennen. Uit die samenwerking ontstond RetScan."
     ],
     "label": "ONS VERHAAL",
     "quote": {
@@ -58,9 +51,9 @@ export const aboutNl = {
     }
   },
   "history": {
-    "title": "Van visie naar medische AI",
+    "title": "De ontwikkeling van DonNed",
     "paragraphs": [
-      "Wat begon als een klinische vraag over de toegankelijkheid van de oogzorg, heeft zich ontwikkeld tot een gespecialiseerde benadering van medische AI."
+      "Van de eerste plannen voor een regionaal netwerk tot het onderzoek naar andere oogziekten."
     ],
     "label": "ONZE GESCHIEDENIS",
     "items": [
