@@ -69,6 +69,13 @@ export const collaborationsNl = {
       }
     ]
   },
+  "nog": {
+    "title": "Nederlands Oogheelkundig Gezelschap",
+    "paragraphs": [
+      "Het Nederlands Oogheelkundig Gezelschap (NOG) ondersteunt DonNed.",
+      "In maart 2020 publiceerden het NOG, de Optometristen Vereniging Nederland en de Oogvereniging samen de visie ‘De juiste oogzorg op de juiste plek’. Voor DonNed betekent dit dat zorgverleners in de regio afspreken wie de screening uitvoert, wie de beelden beoordeelt en wanneer een oogarts de zorg overneemt."
+    ]
+  },
   "opportunities": {
     "title": "Samen nieuwe mogelijkheden onderzoeken",
     "paragraphs": [

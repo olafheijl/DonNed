@@ -76,6 +76,13 @@ export default function CollaborationsPage() {
         ))}
       </PageSection>
 
+      <PageSection title={copy.nog.title} id="nog">
+        <SectionParagraphs paragraphs={copy.nog.paragraphs} />
+        <a className="text-link" href={siteUrl('/nieuws-inzichten/juiste-oogzorg-op-de-juiste-plek/')}>
+          Lees over de gezamenlijke visie op oogzorg
+        </a>
+      </PageSection>
+
       <PageSection title={copy.opportunities.title} label={copy.opportunities.label} tone="dark">
         <SectionParagraphs paragraphs={copy.opportunities.paragraphs} />
         <CollaborationPoints items={copy.opportunities.items} className="collaboration-pairs collaboration-opportunities" />

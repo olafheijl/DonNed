@@ -81,7 +81,7 @@ export default function HomePage() {
       <PageSection title={homepageNl.science.title} tone="dark">
         <SectionParagraphs paragraphs={homepageNl.science.paragraphs} />
         <div className="actions">
-          <Button variant="secondary" href={siteUrl('/onderzoek-validatie/')}>
+          <Button variant="secondary" href={siteUrl('/onderzoek-validatie/#retscan-validatie')}>
             Bekijk het onderzoek
           </Button>
           <Button variant="secondary" href={siteUrl('/ai-technologie/')}>
@@ -95,8 +95,8 @@ export default function HomePage() {
           <Button href={siteUrl('/nieuws-inzichten/')}>
             Bekijk nieuws & inzichten
           </Button>
-          <Button variant="petrol" href={siteUrl('/onderzoek-validatie/#publicaties')}>
-            {ui.publications}
+          <Button variant="petrol" href={siteUrl('/samenwerkingen/#nog')}>
+            DonNed en het NOG
           </Button>
         </div>
       </PageSection>

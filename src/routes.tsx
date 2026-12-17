@@ -58,7 +58,7 @@ const pageDescriptions = {
 export const notFound: Route = {
   path: '/404.html',
   title: 'Pagina niet gevonden',
-  description: '[Beschrijving pagina]',
+  description: 'De gevraagde pagina is niet gevonden. Ga terug naar de homepage van DonNed.',
   Page: NotFoundPage,
 };
 

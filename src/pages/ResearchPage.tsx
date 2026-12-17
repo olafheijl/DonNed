@@ -49,7 +49,8 @@ export default function ResearchPage() {
         <p className="retscan-note">Deze vier stappen beschrijven een algemene wetenschappelijke validatiebenadering. De onderzoeksmethodiek kan per studie verschillen.</p>
       </PageSection>
 
-      <PageSection title={copy.results.title} label={copy.results.label} tone="dark" id={verifiedPublications.length ? undefined : 'publicaties'}>
+      <PageSection title={copy.results.title} label={copy.results.label} tone="dark" id="retscan-validatie">
+        {!verifiedPublications.length && <span id="publicaties" />}
         <SectionParagraphs paragraphs={copy.results.paragraphs} />
         <h3>Wetenschappelijke uitkomstmaten</h3>
         <dl className="research-outcomes">
@@ -108,6 +109,11 @@ export default function ResearchPage() {
           ))}
         </div>
         <div className="actions"><Button href={siteUrl('/samenwerkingen/')}>Meer over onze samenwerkingen</Button></div>
+      </PageSection>
+
+      <PageSection title="ZonMw-consortium" id="zonmw-consortium" label="Voorbeeldtekst · aanpassen vóór publicatie">
+        <p>Een mogelijke onderzoeksvraag voor een consortium is hoe regionale zorgpartners AI bij oogscreening kunnen inzetten en wat dit betekent voor de werkdruk en de tijd tot een uitslag.</p>
+        <p><strong>Redactie:</strong> Vul de officiële projectnaam, het onderzoeksdoel, de partners, de rol van DonNed en de link naar ZonMw in. Deelname en financiering zijn nog niet bevestigd.</p>
       </PageSection>
 
       {verifiedPublications.length > 0 && (

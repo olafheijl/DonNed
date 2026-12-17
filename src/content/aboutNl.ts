@@ -10,7 +10,7 @@ export const aboutNl = {
     "title": "Medische AI vanuit de klinische praktijk",
     "paragraphs": [
       "Digitaal Oognetwerk Nederland (DonNed) bouwt aan een landelijk netwerk door zorgverleners in de regio met elkaar te verbinden.",
-      "Onze oogartsen en onderzoekers ontwikkelen en valideren medische AI voor de analyse van netvliesbeelden. Daarbij combineren we klinische expertise en wetenschappelijk onderzoek met gegevens uit de praktijk.",
+      "Onze oogartsen werken met onderzoekers uit academische centra aan de ontwikkeling en validatie van medische AI voor netvliesanalyse. Zij combineren klinische expertise en wetenschappelijk onderzoek met gegevens uit de praktijk.",
       "We begeleiden oogartsen, optometristen en opticiens bij de invoering van AI, van het bespreken van hun huidige werkwijze tot de toepassing in de dagelijkse oogzorg.",
       "Met RetScan, onze eerste AI-toepassing voor diabetische retinopathie, ondersteunen we de beoordeling van netvliesbeelden. Vanuit deze basis onderzoeken en ontwikkelen wij nieuwe mogelijkheden voor medische AI binnen de oogzorg."
     ],

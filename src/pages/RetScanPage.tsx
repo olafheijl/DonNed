@@ -88,7 +88,7 @@ export default function RetScanPage() {
           </div>
         </aside>
         <div className="actions">
-          <Button href={siteUrl('/onderzoek-validatie/')}>Meer over onderzoek & validatie</Button>
+          <Button href={siteUrl('/onderzoek-validatie/#retscan-validatie')}>Meer over onderzoek & validatie</Button>
         </div>
       </PageSection>
       <PageSection {...copy.value}>

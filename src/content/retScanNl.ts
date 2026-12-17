@@ -71,8 +71,8 @@ export const retScanNl = {
   "validation": {
     "title": "Wetenschappelijk onderzocht en onafhankelijk gevalideerd",
     "paragraphs": [
-      "Wetenschappelijk onderzoek vormt een belangrijk fundament voor de ontwikkeling van RetScan. Het initiële RetScan-model is onafhankelijk klinisch gevalideerd, waarbij het vermogen van het algoritme om verschillende stadia van diabetische retinopathie te herkennen is onderzocht.",
-      "De inzichten uit deze validatie vormen de basis voor verdere ontwikkeling en optimalisatie van de AI-technologie."
+      "Nederlandse oogartsen hebben het eerste RetScan-model onafhankelijk klinisch gevalideerd op verschillende datasets. Zij onderzochten hoe goed het model verschillende stadia van diabetische retinopathie herkent.",
+      "Vraag bij de invoering in uw praktijk welke modelversie u gaat gebruiken en welk onderzoek bij die versie hoort."
     ],
     "label": "WETENSCHAPPELIJKE ONDERBOUWING",
     "metrics": [
@@ -141,7 +141,7 @@ export const retScanNl = {
       },
       {
         "title": "Is RetScan wetenschappelijk gevalideerd?",
-        "description": "Het initiële RetScan-model is onafhankelijk klinisch gevalideerd. De inzichten uit deze validatie vormen een belangrijk fundament voor de verdere ontwikkeling van RetScan."
+        "description": "Ja, voor het eerste model. Voor latere versies is aanvullende validatie nodig om te bepalen of de bevindingen ook daarvoor gelden."
       },
       {
         "title": "Kan RetScan worden geïntegreerd in andere zorgapplicaties?",
