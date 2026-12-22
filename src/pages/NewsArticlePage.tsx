@@ -20,7 +20,7 @@ export default function NewsArticlePage({ article }: { article: NewsArticle }) {
         </p>
         <p className="lead">{article.summary}</p>
         <figure className="news-story-image">
-          <img src={siteUrl(article.image.src)} alt={article.image.alt} />
+          <img data-logo={article.image.logo} src={siteUrl(article.image.src)} alt={article.image.alt} />
           {article.image.caption && <figcaption>{article.image.caption}</figcaption>}
         </figure>
         {article.introduction && <SectionParagraphs paragraphs={article.introduction} />}

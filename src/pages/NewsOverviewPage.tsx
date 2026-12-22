@@ -7,7 +7,7 @@ import PageSection from '../components/PageSection';
 import HomePageHero from '../components/HomePageHero';
 import SectionStack from '../components/SectionStack';
 import { ui } from '../content';
-import { articleDate, articlePath, newsCategories, newsDisplay, newsNl as copy, publishedArticles } from '../content/newsNl';
+import { newsCategories, newsDisplay, newsNl as copy, publishedArticles } from '../content/newsNl';
 
 export default function NewsOverviewPage() {
   const [category, setCategory] = useState('');
@@ -16,9 +16,6 @@ export default function NewsOverviewPage() {
   const items = publishedArticles
     .filter((article) => !category || article.category === category)
     .slice(0, newsDisplay.overviewLimit);
-
-  const featured = items.find(article => article.featured);
-  const otherArticles = items.filter(article => article !== featured);
 
   return (
     <SectionStack>
@@ -50,19 +47,7 @@ export default function NewsOverviewPage() {
           </label>
           <p role="status">{items.length === 1 ? '1 artikel weergegeven.' : `${items.length} artikelen weergegeven.`}</p>
         </>}
-        {featured && (
-          <div className="split news-feature">
-            <img src={siteUrl(featured.image.src)} alt={featured.image.alt} />
-            <div>
-              <p className="meta">Uitgelicht · {featured.category}</p>
-              <p className="news-byline">{featured.source ?? articleDate(featured)}</p>
-              <h3>{featured.title}</h3>
-              <p>{featured.summary}</p>
-              <Button href={siteUrl(articlePath(featured))}>Lees het artikel</Button>
-            </div>
-          </div>
-        )}
-        {otherArticles.length > 0 && <ArticlePreviewGrid items={otherArticles} />}
+        <ArticlePreviewGrid items={items} />
         <div className="actions">
           <Button href={siteUrl('/onderzoek-validatie/')}>Bekijk onderzoek & validatie</Button>
         </div>

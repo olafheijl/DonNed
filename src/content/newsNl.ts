@@ -5,7 +5,6 @@ export type NewsArticle = {
   id: string;
   slug: string;
   status: 'draft' | 'published';
-  featured?: boolean;
   category: (typeof newsCategories)[number];
   title: string;
   year?: number;
@@ -18,7 +17,7 @@ export type NewsArticle = {
   summary: string;
   introduction?: readonly string[];
   sections: readonly { title: string; paragraphs: readonly string[]; link?: { href: string; label: string } }[];
-  image: { src: string; alt: string; caption?: string };
+  image: { src: string; alt: string; caption?: string; logo?: boolean };
   seo: { title: string; description: string };
 };
 
@@ -27,7 +26,6 @@ const entries: readonly NewsArticle[] = [
     id: 'zorginnovatieprijs',
     slug: 'donned-doet-mee-aan-de-zorginnovatieprijs',
     status: 'published',
-    featured: true,
     category: 'Nieuws',
     title: 'DonNed doet mee aan de Zorginnovatieprijs',
     publishedDate: '2026-12-17',
@@ -73,7 +71,7 @@ const entries: readonly NewsArticle[] = [
         },
       },
     ],
-    image: { src: fundusImages.heatmap.src, alt: 'Fundusfoto met heatmap' },
+    image: { src: '/merken/Logo%20DONNED.png', alt: 'DonNed', logo: true },
     seo: {
       title: 'DonNed doet mee aan de Zorginnovatieprijs',
       description: 'DonNed neemt deel aan de Zorginnovatieprijs met medische AI voor oogscreening. Lees hoe intelligente triage meer ruimte kan maken voor noodzakelijke oogzorg.',

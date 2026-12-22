@@ -9,22 +9,76 @@
   stroke-width: 1.5;
 }
 
-.news-feature > img,
-.news-article-grid .article-image,
+.article-grid.news-article-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  align-items: stretch;
+}
+
+.news-article-grid article {
+  --inset: clamp(1.15rem, 2vw, 1.65rem);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 1rem;
+  background: white;
+  box-shadow: 0 4px 16px rgb(15 48 70 / 6%);
+}
+
+.news-article-grid article:is(:hover, :focus-within) {
+  border-color: var(--teal);
+  box-shadow: 0 6px 22px rgb(15 48 70 / 12%);
+}
+
+.news-article-grid .article-image {
+  width: 100%;
+  aspect-ratio: 1.91;
+  object-fit: cover;
+  border-bottom: 1px solid var(--rule);
+}
+
 .news-story-image img {
   display: block;
   width: 100%;
-  aspect-ratio: 1.5;
   border-radius: var(--radius);
-  background: var(--night);
-  object-fit: contain;
 }
 
-.news-article-grid .article-image img {
-  display: block;
-  width: 100%;
-  height: 100%;
+.news-article-grid img[data-logo],
+.news-story-image img[data-logo] {
   object-fit: contain;
+  padding: 6% 14%;
+  background: white;
+}
+
+.news-article-grid .meta {
+  margin: var(--inset) var(--inset) 0;
+}
+
+.news-article-grid h3 {
+  margin: .6rem var(--inset);
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  line-height: 1.25;
+}
+
+.news-article-grid .article-summary {
+  margin: 0 var(--inset) 1.5rem;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+.article-grid.news-article-grid .text-link {
+  margin: auto var(--inset) var(--inset);
+  align-self: flex-start;
+  position: static;
+}
+
+.news-article-grid .text-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
 }
 
 .news-article-grid,
@@ -38,7 +92,6 @@
   color: var(--muted);
 }
 
-.news-feature h3,
 .news-story h1 {
   margin-block-start: 0.5rem;
 }
@@ -62,18 +115,4 @@
 
 .news-story-section h2 {
   font-size: clamp(1.45rem, 3vw, 2rem);
-}
-
-.news-feature + .news-article-grid { margin-top: 3rem; }
-
-@media (max-width: 63rem) {
-  .news-article-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 35rem) {
-  .news-article-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
