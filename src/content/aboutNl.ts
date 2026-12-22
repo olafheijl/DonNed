@@ -2,7 +2,7 @@ export const aboutNl = {
   "hero": {
     "title": "Over Digitaal Oognetwerk Nederland",
     "paragraphs": [
-      "DonNed brengt oogartsen, onderzoekers en technologiepartners bij elkaar. Ons werk begon met een vraag uit de spreekkamer. Hoe houden we oogzorg toegankelijk als steeds meer mensen een onderzoek nodig hebben?"
+      "Iedereen die een oogarts nodig heeft, moet op tijd terechtkunnen. Daarom werken we met zorgverleners in de regio aan slimmere oogscreening en kortere wachttijden."
     ]
   },
   "company": {
@@ -14,24 +14,24 @@ export const aboutNl = {
     "label": "WIE ZIJN WIJ?"
   },
   "purpose": {
-    "title": "Een duidelijke missie. Een gezamenlijke ambitie.",
+    "title": "Op tijd bij de oogarts",
     "label": "WAT ONS DRIJFT",
     "items": [
       {
         "title": "Onze missie",
-        "message": "Toegankelijke, kwalitatief hoogwaardige oogzorg door inzet van medische AI.",
+        "message": "We willen voorkomen dat mensen zicht verliezen terwijl ze wachten op zorg.",
         "paragraphs": [
-          "Wij ontwikkelen en valideren AI-technologie die kan bijdragen aan vroegtijdige herkenning van oogziekten, efficiëntere screening en een gerichtere inzet van beschikbare zorgcapaciteit.",
-          "Daarbij vormen klinische relevantie, wetenschappelijke onderbouwing en kwaliteit belangrijke uitgangspunten."
+          "Oogartsen besteden veel tijd aan het beoordelen van routineonderzoeken. Met RetScan willen we die tijd vrijmaken voor patiënten die nader onderzoek of behandeling nodig hebben.",
+          "Daarom onderzoeken we hoe AI veilig kan helpen bij de eerste beoordeling van netvliesfoto’s."
         ],
         "icon": "triage"
       },
       {
         "title": "Onze visie",
-        "message": "Het netvlies als toegangspoort tot vroegtijdige herkenning van oogziekten.",
+        "message": "Oogscreening dichtbij huis, met een duidelijke route naar de oogarts.",
         "paragraphs": [
-          "Wij geloven dat de combinatie van netvliesonderzoek en kunstmatige intelligentie nieuwe mogelijkheden biedt voor de vroegtijdige herkenning van oogheelkundige aandoeningen.",
-          "Door wetenschappelijk onderzoek, technologische ontwikkeling en klinische samenwerking met elkaar te verbinden, willen wij bijdragen aan een toekomst waarin patiënten tijdig de juiste oogzorg ontvangen."
+          "Wij willen dat patiënten na een screening weten wat de uitslag betekent en bij wie ze terechtkunnen.",
+          "Daarvoor maken we samen met regionale zorgverleners afspraken over wie de foto beoordeelt, de patiënt informeert en zo nodig doorverwijst."
         ],
         "icon": "eye"
       }
