@@ -23,6 +23,7 @@ export default function NewsArticlePage({ article }: { article: NewsArticle }) {
           <img src={siteUrl(article.image.src)} alt={article.image.alt} />
           {article.image.caption && <figcaption>{article.image.caption}</figcaption>}
         </figure>
+        {article.introduction && <SectionParagraphs paragraphs={article.introduction} />}
         {article.sections.map(({ title, paragraphs, link }) => (
           <section className="news-story-section" key={title}>
             <h2>{title}</h2>
