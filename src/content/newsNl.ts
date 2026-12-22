@@ -145,7 +145,7 @@ const entries: readonly NewsArticle[] = [
         ],
       },
     ],
-    image: { src: fundusImages.original.src, alt: 'Fundusfoto met netvlies en bloedvaten', caption: 'Fundusfoto ter illustratie van het onderwerp.' },
+    image: { src: '/beelden/janna.avif', alt: 'Oogarts dr. Janna Minderhoud', caption: 'Janna Minderhoud · Bron: Roche, SightLine Magazine' },
     seo: { title: 'Met AI screenen op retinopathie – SightLine', description: 'Oogarts Janna Minderhoud vertelt in SightLine hoe RetScan kan helpen de oogheelkunde toegankelijk te houden.' },
   },
   {
