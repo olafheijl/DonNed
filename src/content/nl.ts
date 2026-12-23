@@ -1,7 +1,7 @@
 export const locale = 'nl';
 
 export const navigation = [
-  ['/', 'Home'], ['/ai-in-uw-praktijk/', 'AI in uw praktijk'], ['/retscan/', 'RetScan'], ['/ai-technologie/', 'AI & technologie'],
+  ['/', 'Home'], ['/ai-in-uw-praktijk/', 'AI voor zorgverleners'], ['/retscan/', 'RetScan'], ['/ai-technologie/', 'AI & technologie'],
   ['/onderzoek-validatie/', 'Onderzoek & validatie'], ['/samenwerkingen/', 'Samenwerkingen'],
   ['/nieuws-inzichten/', 'Nieuws'], ['/over-donned/', 'Over DonNed'], ['/contact/', 'Contact'],
 ] as const;
@@ -35,7 +35,7 @@ export const metrics = ['Sensitiviteit', 'Specificiteit', 'Klinische prestatiema
 export const placeholders = (label: string) => `[${label}]`;
 
 export const pages = {
-  'ai-in-uw-praktijk': { title: 'AI in uw praktijk', intro: 'Ontdek hoe u samen met DonNed medische AI voor oogscreening invoert, van de eerste inventarisatie tot de evaluatie met uw team.', modules: [] },
+  'ai-in-uw-praktijk': { title: 'AI voor zorgverleners', intro: 'Ontdek wat RetScan kan betekenen voor de oogscreening bij medisch diagnostische centra en huisartsen.', modules: [] },
   'retscan': { title: 'RetScan', intro: 'Beschrijving RetScan', visual: 'Afbeelding netvliesanalyse',
     modules: ['Onderliggende AI-modellen', 'Technologische mogelijkheden', 'Klinische workflow', 'Productvoordelen', 'Klinische prestaties', 'Wetenschappelijke validatie', 'Integratiemogelijkheden'] },
   'ai-technologie': { title: 'AI & technologie', intro: 'Beschrijving AI-model', visual: 'Visualisatie modelarchitectuur',
@@ -46,7 +46,7 @@ export const pages = {
   'nieuws-inzichten': { title: 'Nieuws', intro: 'Introductie nieuws', visual: 'Afbeelding uitgelicht artikel', modules: [] },
   'over-donned': { title: 'Over DonNed', intro: 'Beschrijving DonNed', visual: 'Afbeelding DonNed',
     modules: ['Missie', 'Visie', 'Ontstaansgeschiedenis', 'Team', 'Expertise', 'Samenwerkingspartners'] },
-  'contact': { title: 'Contact', intro: 'Wilt u kennismaken of heeft u een vraag over AI in uw praktijk, RetScan of samenwerking? Bereid hier uw bericht voor. Verzenden via de website is nog niet mogelijk.', visual: '', modules: [] },
+  'contact': { title: 'Contact', intro: 'Wilt u kennismaken of heeft u een vraag over AI voor zorgverleners, RetScan of samenwerking? Bereid hier uw bericht voor. Verzenden via de website is nog niet mogelijk.', visual: '', modules: [] },
   'privacyverklaring': { title: 'Privacyverklaring', intro: 'Tekst privacyverklaring', visual: '', modules: [] },
   'cookiebeleid': { title: 'Cookiebeleid', intro: 'Tekst cookiebeleid', visual: '', modules: [] },
 };

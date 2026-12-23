@@ -13,6 +13,7 @@ import './styles/collaborations-page.css';
 import './styles/news-page.css';
 import './styles/about-page.css';
 import './styles/vision.css';
+import './styles/care.css';
 import App from './App';
 import { getRoute } from './routes';
 import { sitePath } from './sitePaths';

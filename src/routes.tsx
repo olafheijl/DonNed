@@ -1,3 +1,4 @@
+import { audiences } from './content/practiceNl';
 import PracticePage from './pages/PracticePage';
 import { legalNl } from './content/legalNl';
 import { aboutNl } from './content/aboutNl';
@@ -74,6 +75,12 @@ export const routes: Route[] = [
     title: pages[slug].title,
     description: pageDescriptions[slug],
     Page: pageComponents[slug],
+  })),
+  ...audiences.map(audience => ({
+    path: audience.path,
+    title: `AI voor ${audience.title.toLowerCase()}`,
+    description: audience.intro,
+    Page: () => <PracticePage audience={audience} />,
   })),
   ...publishedArticles.map((article) => ({
     path: articlePath(article),

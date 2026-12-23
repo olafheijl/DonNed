@@ -20,7 +20,7 @@ export default function HomePage() {
             <p>DonNed ontwikkelt en onderzoekt AI die zorgverleners helpt om oogziekten vroeg te herkennen op netvliesfoto’s.</p>
             <div className="actions">
               <a className="vision-primary" href="#analyse">Bekijk de analyse <span aria-hidden="true">↓</span></a>
-              <a className="vision-link" href={siteUrl('/ai-in-uw-praktijk/')}>AI in uw praktijk</a>
+              <a className="vision-link" href={siteUrl('/ai-in-uw-praktijk/')}>AI voor zorgverleners</a>
             </div>
           </div>
           <RetinaArt />
