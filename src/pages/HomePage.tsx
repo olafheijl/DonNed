@@ -2,7 +2,6 @@ import ArticlePreviewGrid from '../components/ArticlePreviewGrid';
 import { newsDisplay, publishedArticles } from '../content/newsNl';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
-import PartnerCarousel from '../components/PartnerCarousel';
 import PageSection from '../components/PageSection';
 import ContactCallout from '../components/ContactCallout';
 import { ui, sections } from '../content';
@@ -31,7 +30,13 @@ export default function HomePage() {
       <div className="vision-sheet">
         <section className="shell vision-partners">
           <a href={siteUrl('/samenwerkingen/')}>Onze partners <span aria-hidden="true">→</span></a>
-          <PartnerCarousel partners={homepageNl.partners.items} />
+          <ul className="vision-logos">
+            {homepageNl.partners.items.map(({ name, logo }) => (
+              <li key={logo}>
+                <img src={siteUrl(`/merken/${encodeURIComponent(logo)}`)} alt={name} />
+              </li>
+            ))}
+          </ul>
         </section>
         <section className="shell vision-story">
           <h2>Oogziekten kunnen al ontstaan voordat iemand iets merkt.</h2>

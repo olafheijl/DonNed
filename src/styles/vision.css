@@ -91,8 +91,36 @@
 }
 .vision-partners a { font-weight: 650; white-space: nowrap; }
 .vision-partners a:hover { text-decoration: underline; }
-.vision-partners .partner-carousel { flex: 1; min-width: 0; margin: 0; }
-.vision-partners .partner-track { justify-content: space-evenly; }
+#root:has(.vision) .header-brand-mark { background: transparent; }
+.vision-logos {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.vision-logos li {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2.4;
+  overflow: hidden;
+  grid-template-rows: minmax(0, 1fr);
+}
+.vision-logos img {
+  width: 82%;
+  height: 100%;
+  object-fit: contain;
+}
+/* Compenseer de ingebouwde witruimte rond de woordmerken. */
+.vision-logos img[alt="Het Oogziekenhuis Rotterdam"] { transform: scale(1.48); }
+.vision-logos img[alt="Erasmus MC"] { transform: scale(1.82) translateY(-6.7%); }
+.vision-logos img[alt="VIPLive"] { transform: scale(2.2); }
+.vision-logos img[alt="Beter Zien"] { transform: scale(.9); }
+@media (max-width: 48rem) {
+  .vision-logos { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1rem; }
+}
 .vision-story, .vision-analysis { padding-block: clamp(4rem, 9vw, 9rem); }
 .vision-story h2 { font-size: clamp(2.2rem, 5vw, 5rem); max-width: 24ch; font-weight: 600; }
 .vision-story > div { margin: 3rem 5% 0 auto; max-width: 33rem; }
