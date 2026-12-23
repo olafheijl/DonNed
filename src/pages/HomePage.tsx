@@ -1,117 +1,73 @@
 import ArticlePreviewGrid from '../components/ArticlePreviewGrid';
 import { newsDisplay, publishedArticles } from '../content/newsNl';
-import SectionParagraphs from '../components/SectionParagraphs';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
-import SectionStack from '../components/SectionStack';
 import PartnerCarousel from '../components/PartnerCarousel';
-import HomePageHero from '../components/HomePageHero';
 import PageSection from '../components/PageSection';
-import VisualPlaceholder from '../components/VisualPlaceholder';
-import ModelPipeline from '../components/ModelPipeline';
 import ContactCallout from '../components/ContactCallout';
-import BrandLogo from '../components/BrandLogo';
 import { ui, sections } from '../content';
 import { homepageNl } from '../content/homepageNl';
 import ImageComparison from '../components/ImageComparison';
 
-const challengeIcons = {
-  growth: 'M3 19h18M5 15l5-5 4 3 6-7m-5 0h5v5',
-  capacity: 'M9 4h6v4h4v6h-4v4H9v-4H5V8h4zM3 21h18',
-  detection: 'M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12zm13 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',
-};
+import RetinaArt from '../components/RetinaArt';
+import { fundusImages } from '../content/fundusImages';
 
 export default function HomePage() {
   return (
-    <SectionStack>
-      <HomePageHero />
-      <section className="partner-strip">
+    <div className="vision">
+      <section className="vision-intro">
         <div className="shell">
-          <header className="strip-heading">
-            <h2>{homepageNl.partners.title}</h2>
-            <a className="text-link" href={siteUrl('/samenwerkingen/')}>
-              Bekijk samenwerkingen <span aria-hidden="true">→</span>
-            </a>
-          </header>
-          <SectionParagraphs paragraphs={homepageNl.partners.paragraphs} />
-          <PartnerCarousel partners={homepageNl.partners.items} />
+          <div className="vision-copy">
+            <h1>Medische AI voor <em>oogzorg.</em></h1>
+            <p>DonNed ontwikkelt en onderzoekt AI die zorgverleners helpt om oogziekten vroeg te herkennen op netvliesfoto’s.</p>
+            <div className="actions">
+              <a className="vision-primary" href="#analyse">Bekijk de analyse <span aria-hidden="true">↓</span></a>
+              <a className="vision-link" href={siteUrl('/ai-in-uw-praktijk/')}>AI in uw praktijk</a>
+            </div>
+          </div>
+          <RetinaArt />
         </div>
       </section>
-      <PageSection title={homepageNl.challenge.title} tone="mist">
-        <div className="split care-challenge">
-          <SectionParagraphs paragraphs={homepageNl.challenge.paragraphs} />
-          <dl className="care-challenge-points">
-            {homepageNl.challenge.items.map(({ icon, title, description }) => (
-              <div key={icon}>
-                <dt>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <path d={challengeIcons[icon]} />
-                  </svg>
-                  {title}
-                </dt>
-                <dd>{description}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </PageSection>
-      <PageSection title={homepageNl.science.title} tone="dark">
-        <SectionParagraphs paragraphs={homepageNl.science.paragraphs} />
-        <dl className="metric-grid">
-          {homepageNl.science.outcomes.map(({ group, measure }) => (
-            <div key={`${group}-${measure}`}>
-              <dt>{group}</dt>
-              <dd><strong>{measure}</strong></dd>
-            </div>
-          ))}
-        </dl>
-        <Button variant="secondary" href={siteUrl('/onderzoek-validatie/')}>
-          {ui.research}
-        </Button>
-      </PageSection>
-      <PageSection title={homepageNl.technology.title} tone="mist">
-        <div className="split">
-          <VisualPlaceholder
-            label="[Visualisatie modelarchitectuur]"
-            kind="architecture"
-          />
+      <div className="vision-sheet">
+        <section className="shell vision-partners">
+          <a href={siteUrl('/samenwerkingen/')}>Onze partners <span aria-hidden="true">→</span></a>
+          <PartnerCarousel partners={homepageNl.partners.items} />
+        </section>
+        <section className="shell vision-story">
+          <h2>Oogziekten kunnen al ontstaan voordat iemand iets merkt.</h2>
           <div>
-            <SectionParagraphs paragraphs={homepageNl.technology.paragraphs} />
-            <a className="text-link" href={siteUrl('/ai-technologie/')}>
-              {ui.technology} <span aria-hidden="true">→</span>
-            </a>
+            <p>Bij diabetes kunnen kleine bloedvaten in het netvlies beschadigd raken. Op een fundusfoto zijn die veranderingen soms al zichtbaar terwijl iemand nog scherp ziet.</p>
+            <p>Steeds meer mensen hebben oogzorg nodig. Samen met oogartsen onderzoeken we hoe AI kan helpen om op tijd te bepalen wie verder onderzoek nodig heeft.</p>
+            <a className="vision-link" href={siteUrl('/onderzoek-validatie/')}>Ons onderzoek</a>
           </div>
-        </div>
-        <ModelPipeline steps={homepageNl.technology.steps} />
-      </PageSection>
-      <PageSection title="RetScan" hideTitle>
-        <div className="split">
-          <div className="retscan-intro">
-            <BrandLogo product />
-            <h3>{homepageNl.retscan.title}</h3>
-            <SectionParagraphs paragraphs={homepageNl.retscan.paragraphs} />
-            <Button href={siteUrl('/retscan/')}>
-              {ui.discover}
+        </section>
+        <section id="analyse" className="vision-analysis">
+          <div className="shell split">
+            <div>
+              <h2>Waar kijkt de AI naar?</h2>
+              <p>RetScan analyseert netvliesfoto’s op tekenen van diabetische retinopathie. Verschuif de lijn om de foto te vergelijken met de heatmap.</p>
+              <p>De kleuren laten zien welke gebieden meewegen in de analyse. Ze geven op zichzelf geen diagnose.</p>
+              <div className="actions">
+                <a className="vision-link" href={siteUrl('/retscan/')}>Ontdek RetScan</a>
+                <a className="vision-link" href={siteUrl('/ai-technologie/')}>Hoe de AI werkt</a>
+              </div>
+            </div>
+            <ImageComparison images={fundusImages} />
+          </div>
+        </section>
+        <PageSection title={sections.news} tone="mist">
+          <ArticlePreviewGrid items={publishedArticles.slice(0, newsDisplay.homepageLimit)} />
+          <div className="actions">
+            <Button href={siteUrl('/nieuws-inzichten/')}>
+              Bekijk nieuws & inzichten
+            </Button>
+            <Button variant="petrol" href={siteUrl('/onderzoek-validatie/#publicaties')}>
+              {ui.publications}
             </Button>
           </div>
-          <ImageComparison images={{
-                      original: { src: '/beelden/origineel fundus.png', width: 916, height: 874 },
-                      heatmap: { src: '/beelden/fundus heatmap.png', width: 920, height: 862 },
-                    }} />
-        </div>
-      </PageSection>
-      <PageSection title={sections.news} tone="mist">
-        <ArticlePreviewGrid items={publishedArticles.slice(0, newsDisplay.homepageLimit)} />
-        <div className="actions">
-          <Button href={siteUrl('/nieuws-inzichten/')}>
-            Bekijk nieuws & inzichten
-          </Button>
-          <Button variant="petrol" href={siteUrl('/onderzoek-validatie/#publicaties')}>
-            {ui.publications}
-          </Button>
-        </div>
-      </PageSection>
-      <ContactCallout {...homepageNl.contact} />
-    </SectionStack>
+        </PageSection>
+        <ContactCallout {...homepageNl.contact} />
+      </div>
+    </div>
   );
 }
