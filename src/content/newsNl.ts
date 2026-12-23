@@ -208,7 +208,7 @@ export const newsDisplay = { homepageLimit: 2, overviewLimit: Number.POSITIVE_IN
 
 export const newsNl = {
   hero: {
-    title: 'Nieuws & inzichten',
+    title: 'Nieuws',
     paragraphs: ['Lees het laatste nieuws over DonNed, interviews met onze oogartsen en bijdragen over de organisatie van de oogzorg.'],
   },
 };

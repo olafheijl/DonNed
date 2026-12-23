@@ -3,7 +3,7 @@ export const locale = 'nl';
 export const navigation = [
   ['/', 'Home'], ['/ai-in-uw-praktijk/', 'AI in uw praktijk'], ['/retscan/', 'RetScan'], ['/ai-technologie/', 'AI & technologie'],
   ['/onderzoek-validatie/', 'Onderzoek & validatie'], ['/samenwerkingen/', 'Samenwerkingen'],
-  ['/nieuws-inzichten/', 'Nieuws & inzichten'], ['/over-donned/', 'Over DonNed'], ['/contact/', 'Contact'],
+  ['/nieuws-inzichten/', 'Nieuws'], ['/over-donned/', 'Over DonNed'], ['/contact/', 'Contact'],
 ] as const;
 
 export const ui = {
@@ -23,7 +23,7 @@ export const sections = {
   ai: 'AI-technologie en modelontwikkeling',
   practice: 'Van onderzoek naar klinische praktijk',
   projects: 'Lopende onderzoeksprojecten',
-  news: 'Nieuws & inzichten',
+  news: 'Nieuws',
 };
 
 export const audiences = ['Huisartsen en zorggroepen', 'Diagnostische centra', 'Oogzorginstellingen', 'Onderzoeks- en innovatiepartners'];
@@ -43,7 +43,7 @@ export const pages = {
   'onderzoek-validatie': { title: 'Onderzoek & validatie', intro: 'Beschrijving wetenschappelijk onderzoek', visual: 'Visualisatie klinische validatie',
     modules: ['Klinische validatie', 'Retrospectieve studies', 'Prospectieve studies', 'Onderzoeksmethodologie', 'Academische samenwerkingen'] },
   'samenwerkingen': { title: 'Samenwerkingen', intro: 'Beschrijving wetenschappelijke samenwerking', visual: 'Afbeelding onderzoekssamenwerking', modules: [] },
-  'nieuws-inzichten': { title: 'Nieuws & inzichten', intro: 'Introductie nieuws en inzichten', visual: 'Afbeelding uitgelicht artikel', modules: [] },
+  'nieuws-inzichten': { title: 'Nieuws', intro: 'Introductie nieuws', visual: 'Afbeelding uitgelicht artikel', modules: [] },
   'over-donned': { title: 'Over DonNed', intro: 'Beschrijving DonNed', visual: 'Afbeelding DonNed',
     modules: ['Missie', 'Visie', 'Ontstaansgeschiedenis', 'Team', 'Expertise', 'Samenwerkingspartners'] },
   'contact': { title: 'Contact', intro: 'Wilt u kennismaken of heeft u een vraag over AI in uw praktijk, RetScan of samenwerking? Bereid hier uw bericht voor. Verzenden via de website is nog niet mogelijk.', visual: '', modules: [] },

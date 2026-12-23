@@ -71,7 +71,7 @@ export default function HomePage() {
           <ArticlePreviewGrid items={publishedArticles.slice(0, newsDisplay.homepageLimit)} />
           <div className="actions">
             <Button href={siteUrl('/nieuws-inzichten/')}>
-              Bekijk nieuws & inzichten
+              Bekijk al het nieuws
             </Button>
             <Button variant="petrol" href={siteUrl('/onderzoek-validatie/#publicaties')}>
               {ui.publications}
