@@ -149,3 +149,72 @@
   .vision-partners { display: block; }
   .vision-story > div { margin: 2rem 0 0; }
 }
+
+.scan-view { margin: 0; }
+.scan-images { display: flex; justify-content: center; }
+.scan-images img { width: 50%; height: auto; object-fit: contain; }
+.scan-view figcaption { display: none; }
+
+/* Without scroll timelines or with reduced motion, show both images side by side. */
+@supports (animation-timeline: view()) and (animation-range: contain 10% contain 90%) {
+  @media (prefers-reduced-motion: no-preference) and (min-height: 28rem) {
+    .vision-analysis .split { align-items: start; }
+    .scan-track {
+      view-timeline-name: --fundus;
+      view-timeline-inset: 0;
+      height: 190svh;
+    }
+    .scan-view {
+      position: sticky;
+      top: max(7rem, calc(50svh - 14rem));
+      width: min(100%, 30rem, calc(100svh - 12rem));
+      margin-inline: auto;
+    }
+    .scan-images { position: relative; }
+    .scan-images img { width: 100%; }
+    .scan-images img + img {
+      position: absolute;
+      inset: 0;
+      animation: reveal-fundus linear both;
+    }
+    .scan-images::after {
+      content: '';
+      position: absolute;
+      inset-inline: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--sea) 8%, white 50%, var(--sea) 92%, transparent);
+      box-shadow: 0 0 12px 3px #43ffed99;
+      animation: scan-fundus linear both;
+    }
+    .scan-view figcaption {
+      display: block;
+      text-align: center;
+      color: var(--sea);
+      margin-top: 1rem;
+      animation: scan-hint linear both;
+    }
+    .scan-images img + img, .scan-images::after, .scan-view figcaption {
+      animation-timeline: --fundus;
+      animation-range: contain 8% contain 90%;
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) and (min-height: 28rem) and (min-width: 47.51rem) {
+    .vision-analysis .split > :first-child {
+      position: sticky;
+      top: max(7rem, calc(50svh - 10rem));
+    }
+  }
+}
+@keyframes reveal-fundus {
+  from { clip-path: inset(0 0 100%); }
+  to { clip-path: inset(0); }
+}
+@keyframes scan-fundus {
+  from { top: 0; opacity: 0; }
+  5%, 95% { opacity: 1; }
+  to { top: 100%; opacity: 0; }
+}
+@keyframes scan-hint {
+  from { opacity: 1; }
+  15%, to { opacity: 0; }
+}

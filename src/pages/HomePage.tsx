@@ -6,7 +6,6 @@ import PageSection from '../components/PageSection';
 import ContactCallout from '../components/ContactCallout';
 import { ui, sections } from '../content';
 import { homepageNl } from '../content/homepageNl';
-import ImageComparison from '../components/ImageComparison';
 
 import RetinaArt from '../components/RetinaArt';
 import { fundusImages } from '../content/fundusImages';
@@ -50,14 +49,22 @@ export default function HomePage() {
           <div className="shell split">
             <div>
               <h2>Waar kijkt de AI naar?</h2>
-              <p>RetScan analyseert netvliesfoto’s op tekenen van diabetische retinopathie. Verschuif de lijn om de foto te vergelijken met de heatmap.</p>
+              <p>RetScan analyseert netvliesfoto’s op tekenen van diabetische retinopathie. Vergelijk de originele foto met de heatmap.</p>
               <p>De kleuren laten zien welke gebieden meewegen in de analyse. Ze geven op zichzelf geen diagnose.</p>
               <div className="actions">
                 <a className="vision-link" href={siteUrl('/retscan/')}>Ontdek RetScan</a>
                 <a className="vision-link" href={siteUrl('/ai-technologie/')}>Hoe de AI werkt</a>
               </div>
             </div>
-            <ImageComparison images={fundusImages} />
+            <div className="scan-track">
+              <figure className="scan-view">
+                <div className="scan-images">
+                  <img {...fundusImages.original} src={siteUrl(fundusImages.original.src)} alt="Originele fundusfoto" />
+                  <img {...fundusImages.heatmap} src={siteUrl(fundusImages.heatmap.src)} alt="Dezelfde fundusfoto met de AI-heatmap" />
+                </div>
+                <figcaption>Scroll omlaag om de heatmap te zien</figcaption>
+              </figure>
+            </div>
           </div>
         </section>
         <PageSection title={sections.news} tone="mist">
