@@ -1,10 +1,28 @@
+import { audiences as careAudiences } from './practiceNl';
+
 export const locale = 'nl';
 
+export const technologyLinks = [
+  { path: '/retscan/', title: 'RetScan', description: 'Screening op diabetische retinopathie' },
+  { path: '/ai-technologie/', title: 'AI & technologie', description: 'Van netvliesfoto tot AI-analyse' },
+  { path: '/onderzoek-validatie/', title: 'Onderzoek & validatie', description: 'Klinische studies en publicaties' },
+];
+
 export const navigation = [
-  ['/', 'Home'], ['/ai-in-uw-praktijk/', 'Voor zorgverleners'], ['/technologie/', 'Technologie'],
-  ['/samenwerkingen/', 'Samenwerkingen'],
-  ['/nieuws-inzichten/', 'Nieuws'], ['/over-donned/', 'Over DonNed'], ['/contact/', 'Contact'],
-] as const;
+  {
+    path: '/ai-in-uw-praktijk/', title: 'Voor zorgverleners',
+    links: careAudiences.map(({ path, title, focus }) => ({ path, title, description: focus })),
+  },
+  { path: '/technologie/', title: 'Technologie', links: technologyLinks },
+  {
+    path: '/over-donned/', title: 'Over DonNed',
+    links: [
+      { path: '/over-donned/', title: 'Over ons', description: 'Onze missie en ons team' },
+      { path: '/samenwerkingen/', title: 'Samenwerkingen', description: 'Onze partners in zorg en onderzoek' },
+      { path: '/nieuws-inzichten/', title: 'Nieuws', description: 'Artikelen en interviews' },
+    ],
+  },
+];
 
 export const ui = {
   skip: 'Naar inhoud', menu: 'Menu', mainNav: 'Hoofdnavigatie', footerNav: 'Footernavigatie',
@@ -36,6 +54,12 @@ export const placeholders = (label: string) => `[${label}]`;
 
 export const pages = {
   'ai-in-uw-praktijk': { title: 'Voor zorgverleners', intro: 'Ontdek wat RetScan kan betekenen voor de oogscreening bij medisch diagnostische centra en huisartsen.', modules: [] },
+  'retscan': { title: 'RetScan', intro: 'Beschrijving RetScan', visual: 'Afbeelding netvliesanalyse',
+    modules: ['Onderliggende AI-modellen', 'Technologische mogelijkheden', 'Klinische workflow', 'Productvoordelen', 'Klinische prestaties', 'Wetenschappelijke validatie', 'Integratiemogelijkheden'] },
+  'ai-technologie': { title: 'AI & technologie', intro: 'Beschrijving AI-model', visual: 'Visualisatie modelarchitectuur',
+    modules: ['Netvliesbeeldanalyse', 'Modelprestaties', 'Toekomstig onderzoek en ontwikkeling'] },
+  'onderzoek-validatie': { title: 'Onderzoek & validatie', intro: 'Beschrijving wetenschappelijk onderzoek', visual: 'Visualisatie klinische validatie',
+    modules: ['Klinische validatie', 'Retrospectieve studies', 'Prospectieve studies', 'Onderzoeksmethodologie', 'Academische samenwerkingen'] },
   technologie: { title: 'Technologie', intro: 'Ontdek hoe RetScan netvliesfoto’s analyseert, hoe de AI werkt en hoe DonNed de resultaten onderzoekt.', modules: [] },
   'samenwerkingen': { title: 'Samenwerkingen', intro: 'Beschrijving wetenschappelijke samenwerking', visual: 'Afbeelding onderzoekssamenwerking', modules: [] },
   'nieuws-inzichten': { title: 'Nieuws', intro: 'Introductie nieuws', visual: 'Afbeelding uitgelicht artikel', modules: [] },

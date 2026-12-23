@@ -1,9 +1,13 @@
+import TechnologyOverview from './pages/TechnologyOverview';
 import { audiences } from './content/practiceNl';
 import PracticePage from './pages/PracticePage';
 import { legalNl } from './content/legalNl';
 import { aboutNl } from './content/aboutNl';
 import { articlePath, newsNl, publishedArticles, type NewsArticle } from './content/newsNl';
 import { collaborationsNl } from './content/collaborationsNl';
+import { researchNl } from './content/researchNl';
+import { technologyNl } from './content/technologyNl';
+import { retScanNl } from './content/retScanNl';
 import { homepageNl } from './content/homepageNl';
 import type { ComponentType } from 'react';
 import AboutDonNedPage from './pages/AboutDonNedPage';
@@ -14,6 +18,8 @@ import { CookiesPage, PrivacyPage } from './pages/LegalPage';
 import NewsArticlePage from './pages/NewsArticlePage';
 import NewsOverviewPage from './pages/NewsOverviewPage';
 import NotFoundPage from './pages/NotFoundPage';
+import ResearchPage from './pages/ResearchPage';
+import RetScanPage from './pages/RetScanPage';
 import TechnologyPage from './pages/TechnologyPage';
 import { pages } from './content';
 
@@ -26,8 +32,11 @@ type Route = {
 };
 
 const pageComponents = {
+  technologie: TechnologyOverview,
   'ai-in-uw-praktijk': PracticePage,
-  technologie: TechnologyPage,
+  retscan: RetScanPage,
+  'ai-technologie': TechnologyPage,
+  'onderzoek-validatie': ResearchPage,
   samenwerkingen: CollaborationsPage,
   'nieuws-inzichten': NewsOverviewPage,
   'over-donned': AboutDonNedPage,
@@ -37,8 +46,11 @@ const pageComponents = {
 } satisfies Record<keyof typeof pages, ComponentType>;
 
 const pageDescriptions = {
-  'ai-in-uw-praktijk': pages['ai-in-uw-praktijk'].intro,
   technologie: pages.technologie.intro,
+  'ai-in-uw-praktijk': pages['ai-in-uw-praktijk'].intro,
+  retscan: retScanNl.hero.paragraphs.join(' '),
+  'ai-technologie': technologyNl.hero.paragraphs.join(' '),
+  'onderzoek-validatie': researchNl.hero.paragraphs.join(' '),
   samenwerkingen: collaborationsNl.hero.paragraphs.join(' '),
   'nieuws-inzichten': newsNl.hero.paragraphs.join(' '),
   'over-donned': aboutNl.hero.paragraphs.join(' '),

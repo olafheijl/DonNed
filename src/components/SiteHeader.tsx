@@ -1,25 +1,31 @@
 import { siteUrl } from '../sitePaths';
 import { useEffect, useRef, useState } from 'react';
-import { audiences } from '../content/practiceNl';
 import BrandLogo from './BrandLogo';
 import Button from './Button';
 import { navigation, ui } from '../content';
 
 export default function SiteHeader({ pathname }: { pathname: string }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [careOpen, setCareOpen] = useState(false);
-  const careLink = useRef<HTMLAnchorElement>(null);
-  const careGroup = useRef<HTMLDivElement>(null);
+  const [open, setOpen] = useState('');
+  const nav = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    if (!careOpen) return;
+    if (!open && !menuOpen) return;
     const dismiss = (event: PointerEvent) => {
-      if (!careGroup.current?.contains(event.target as Node)) setCareOpen(false);
+      const target = event.target as Node;
+      if (!nav.current?.contains(target) && !menuButton.current?.contains(target)) {
+        setOpen('');
+        setMenuOpen(false);
+      }
     };
     const escape = (event: KeyboardEvent) => {
       if (event.key !== 'Escape') return;
-      if (careGroup.current?.contains(document.activeElement)) careLink.current?.focus();
-      setCareOpen(false);
+      if (menuOpen) menuButton.current?.focus();
+      else if (nav.current?.contains(document.activeElement)) {
+        nav.current.querySelector<HTMLAnchorElement>('.nav-group:focus-within > a')?.focus();
+      }
+      setOpen('');
+      setMenuOpen(false);
     };
     document.addEventListener('pointerdown', dismiss);
     document.addEventListener('keydown', escape);
@@ -27,28 +33,31 @@ export default function SiteHeader({ pathname }: { pathname: string }) {
       document.removeEventListener('pointerdown', dismiss);
       document.removeEventListener('keydown', escape);
     };
-  }, [careOpen]);
+  }, [open, menuOpen]);
 
   const menuButton = useRef<HTMLButtonElement>(null);
   const [compact, setCompact] = useState(false);
 
   useEffect(() => {
+    const mobile = window.matchMedia('(max-width: 58rem), (hover: none)');
+    const resetMenus = () => {
+      setMenuOpen(false);
+      setOpen('');
+    };
+    mobile.addEventListener('change', resetMenus);
     const updateLogo = () => setCompact(window.scrollY >= 56);
     updateLogo();
     window.addEventListener('scroll', updateLogo, { passive: true });
-    return () => window.removeEventListener('scroll', updateLogo);
+    return () => {
+      window.removeEventListener('scroll', updateLogo);
+      mobile.removeEventListener('change', resetMenus);
+    };
   }, []);
 
   return (
     <header
       className="site-header"
       data-compact={compact}
-      onKeyDown={(event) => {
-        if (event.key === 'Escape' && menuOpen && !careOpen) {
-          setMenuOpen(false);
-          menuButton.current?.focus();
-        }
-      }}
     >
       <div className="header-inner">
         <a className="brand header-brand" href={siteUrl('/')} aria-label="DonNed — Home">
@@ -74,74 +83,52 @@ export default function SiteHeader({ pathname }: { pathname: string }) {
         >
           <span aria-hidden="true">☰</span> {ui.menu}
         </Button>
-        <nav id="hoofdnavigatie" aria-label={ui.mainNav}>
-          {navigation.map(([path, label]) => {
-            const active =
-              path === '/' ? pathname === path : pathname.startsWith(path);
-            const linkProps = {
-              href: siteUrl(path),
-              'aria-current': pathname === path ? 'page' as const : undefined,
-              onClick: () => setMenuOpen(false),
-            };
-
-            if (path === '/ai-in-uw-praktijk/') {
-              return (
-                <div
-                  key={path}
-                  className="care-nav"
-                  ref={careGroup}
-                  onPointerEnter={event => {
-                    if (event.pointerType === 'mouse' && !menuOpen) setCareOpen(true);
-                  }}
-                  onPointerLeave={event => {
-                    if (event.pointerType === 'mouse' && !event.currentTarget.contains(document.activeElement)) {
-                      setCareOpen(false);
-                    }
-                  }}
-                  onBlur={event => {
-                    if (!event.currentTarget.contains(event.relatedTarget)) setCareOpen(false);
+        <nav ref={nav} id="hoofdnavigatie" aria-label={ui.mainNav}>
+          {navigation.map(({ path, title, links }) => {
+            const active = pathname === path || links.some(link => pathname.startsWith(link.path));
+            return (
+              <div
+                key={path}
+                className="nav-group"
+                onPointerEnter={event => {
+                  if (event.pointerType === 'mouse' && !menuOpen) setOpen(path);
+                }}
+                onPointerLeave={event => {
+                  if (event.pointerType === 'mouse' && !event.currentTarget.querySelector('.nav-panel:focus-within')) setOpen('');
+                }}
+                onBlur={event => {
+                  if (!event.currentTarget.contains(event.relatedTarget)) setOpen('');
+                }}
+              >
+                <a
+                  href={siteUrl(path)}
+                  className={active ? 'active' : undefined}
+                  aria-current={pathname === path ? 'page' : undefined}
+                  onFocus={() => { if (!menuOpen) setOpen(path); }}
+                  onKeyDown={event => {
+                    if (event.key !== 'ArrowDown') return;
+                    event.preventDefault();
+                    const group = event.currentTarget.parentElement;
+                    setOpen(path);
+                    requestAnimationFrame(() => group?.querySelector<HTMLAnchorElement>('.nav-panel a')?.focus());
                   }}
                 >
-                  <a
-                    ref={careLink}
-                    className={active ? 'active' : undefined}
-                    {...linkProps}
-                    onFocus={() => setCareOpen(true)}
-                    onKeyDown={event => {
-                      if (event.key === 'ArrowDown') {
-                        event.preventDefault();
-                        setCareOpen(true);
-                        requestAnimationFrame(() => careGroup.current?.querySelector<HTMLAnchorElement>('#care-links a')?.focus());
-                      }
-                    }}
-                  >
-                    <span>{label}</span>
-                  </a>
-                  <div id="care-links" hidden={!careOpen && !menuOpen}>
-                    {audiences.map(({ path, title }) => (
-                      <a key={path} href={siteUrl(path)} aria-current={pathname === path ? 'page' : undefined}>
-                        {title}
-                      </a>
-                    ))}
-                  </div>
+                  <span>{title}</span>
+                </a>
+                <div className="nav-panel" hidden={!menuOpen && open !== path}>
+                  {links.map(link => (
+                    <a key={link.path} href={siteUrl(link.path)} aria-current={pathname === link.path ? 'page' : undefined}>
+                      {link.title}
+                      <small>{link.description}</small>
+                    </a>
+                  ))}
                 </div>
-              );
-            }
-
-            if (path === '/contact/') {
-              return <Button key={path} className="nav-contact" {...linkProps}>{label}</Button>;
-            }
-
-            return (
-              <a
-                key={path}
-                className={active ? 'active' : undefined}
-                {...linkProps}
-              >
-                <span>{label}</span>
-              </a>
+              </div>
             );
           })}
+          <Button className="nav-contact" href={siteUrl('/contact/')} aria-current={pathname === '/contact/' ? 'page' : undefined}>
+            Contact
+          </Button>
         </nav>
       </div>
     </header>

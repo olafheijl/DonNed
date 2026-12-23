@@ -1,8 +1,6 @@
-import RetScanPage from './RetScanPage';
-import ResearchPage from './ResearchPage';
-import { pages } from '../content';
 import { fundusImages } from '../content/fundusImages';
 import Button from '../components/Button';
+import ContactCallout from '../components/ContactCallout';
 import HomePageHero from '../components/HomePageHero';
 import ModelPipeline from '../components/ModelPipeline';
 import PageSection from '../components/PageSection';
@@ -17,32 +15,13 @@ const original = siteUrl(fundusImages.original.src);
 
 export default function TechnologyPage() {
   return (
-    <>
-      <header className="shell technology-index">
-        <h1>{pages.technologie.title}</h1>
-        <p>{pages.technologie.intro}</p>
-        <nav className="actions" aria-label="Op deze pagina">
-          <a className="text-link" href="#retscan">RetScan</a>
-          <a className="text-link" href="#ai-technologie">AI &amp; technologie</a>
-          <a className="text-link" href="#onderzoek-validatie">Onderzoek &amp; validatie</a>
-        </nav>
-      </header>
-      <RetScanPage />
-      <AiSection />
-      <ResearchPage />
-    </>
-  );
-}
-
-function AiSection() {
-  return (
     <SectionStack>
-      <HomePageHero sectionId="ai-technologie"
+      <HomePageHero
         {...copy.hero}
         topic=""
         actions={<>
           <Button href="#technologische-expertise">Bekijk de vier stappen</Button>
-          <Button variant="petrol" href={siteUrl('/technologie/#retscan')}>Ontdek RetScan</Button>
+          <Button variant="petrol" href={siteUrl('/retscan/')}>Ontdek RetScan</Button>
         </>}
         visual={
           <div className="technology-hero-visual">
@@ -71,10 +50,11 @@ function AiSection() {
       <PageSection title="Hoe is RetScan onderzocht?">
         <SectionParagraphs paragraphs={copy.validation} />
         <div className="actions">
-          <Button href={siteUrl('/technologie/#retscan-validatie')}>Bekijk het onderzoek</Button>
+          <Button href={siteUrl('/onderzoek-validatie/#retscan-validatie')}>Bekijk het onderzoek</Button>
         </div>
       </PageSection>
 
+      <ContactCallout {...copy.contact} />
     </SectionStack>
   );
 }

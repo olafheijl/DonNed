@@ -14,7 +14,7 @@
   padding-block: clamp(3rem, 7vw, 6.5rem);
 }
 
-.home-hero :is(h1, h2) {
+.home-hero h1 {
   font-size: clamp(1.5rem, 5.7vw, 3.5rem);
   font-weight: 750;
   letter-spacing: -0.035em;

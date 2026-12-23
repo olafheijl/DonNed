@@ -12,7 +12,7 @@ import { researchNl as copy, verifiedPublications, verifiedResearchResults } fro
 export default function ResearchPage() {
   return (
     <SectionStack>
-      <HomePageHero sectionId="onderzoek-validatie"
+      <HomePageHero
         {...copy.hero}
         topic=""
         actions={<>
@@ -65,7 +65,7 @@ export default function ResearchPage() {
             ? 'De weergegeven onderzoeksresultaten hebben betrekking op het initiële RetScan-model binnen de betreffende validatiestudie. Deze resultaten zijn niet zonder aanvullende validatie van toepassing op latere modelversies.'
             : 'De validatie heeft betrekking op het initiële RetScan-model binnen de betreffende studie. De bevindingen zijn niet zonder aanvullende validatie van toepassing op latere modelversies.'}
         </p>
-        <div className="actions"><Button href={siteUrl('/technologie/#retscan')}>Ontdek RetScan</Button></div>
+        <div className="actions"><Button href={siteUrl('/retscan/')}>Ontdek RetScan</Button></div>
       </PageSection>
 
       <PageSection title={copy.areas.title} label={copy.areas.label} id="onderzoeksgebieden" tone="mist">

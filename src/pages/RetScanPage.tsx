@@ -2,6 +2,7 @@ import { fundusImages } from '../content/fundusImages';
 import BrandLogo from '../components/BrandLogo';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
+import ContactCallout from '../components/ContactCallout';
 import HomePageHero from '../components/HomePageHero';
 import ImageComparison from '../components/ImageComparison';
 import ModelPipeline, { PipelineIcon } from '../components/ModelPipeline';
@@ -15,7 +16,7 @@ const clinicalIcons = ['eye', 'validation', 'triage'] as const;
 export default function RetScanPage() {
   return (
     <SectionStack>
-      <HomePageHero sectionId="retscan"
+      <HomePageHero
         {...copy.hero}
         topic=""
         visual={<div className="retscan-hero-logo"><BrandLogo product /></div>}
@@ -85,7 +86,7 @@ export default function RetScanPage() {
           </div>
         </aside>
         <div className="actions">
-          <Button href={siteUrl('/technologie/#retscan-validatie')}>Meer over onderzoek & validatie</Button>
+          <Button href={siteUrl('/onderzoek-validatie/#retscan-validatie')}>Meer over onderzoek & validatie</Button>
         </div>
       </PageSection>
       <PageSection {...copy.value}>
@@ -123,6 +124,13 @@ export default function RetScanPage() {
           </details>
         ))}
       </PageSection>
+      <ContactCallout
+        {...copy.contact}
+        actions={<div className="actions">
+          <Button href={siteUrl('/contact/?onderwerp=retscan')}>Neem contact op</Button>
+          <Button variant="petrol" href={siteUrl('/ai-technologie/')}>Bekijk onze technologie</Button>
+        </div>}
+      />
     </SectionStack>
   );
 }

@@ -13,11 +13,13 @@ export default function SiteFooter({ description = '[Korte bedrijfsomschrijving]
           <p className="footer-description">{description}</p>
         </div>
         <nav aria-label={ui.footerNav}>
-          {navigation.map(([path, label]) => (
+          {navigation.flatMap(group => group.links.some(link => link.path === group.path)
+            ? group.links : [group, ...group.links]).map(({ path, title }) => (
             <a key={path} href={siteUrl(path)}>
-              {label}
+              {title}
             </a>
           ))}
+          <a href={siteUrl('/contact/')}>Contact</a>
         </nav>
         <div className="footer-address">
           <h2>Contact</h2>

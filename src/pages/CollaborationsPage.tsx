@@ -98,7 +98,7 @@ export default function CollaborationsPage() {
 
         <ContactCallout {...copy.contact} actions={<div className="actions">
           <Button href={contact}>Kennismaken met DonNed</Button>
-          <Button variant="petrol" href={siteUrl('/technologie/#onderzoeksgebieden')}>Bekijk onze onderzoeksgebieden</Button>
+          <Button variant="petrol" href={siteUrl('/onderzoek-validatie/#onderzoeksgebieden')}>Bekijk onze onderzoeksgebieden</Button>
         </div>} />
       </div>
     </div>

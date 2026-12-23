@@ -38,7 +38,7 @@ export default function PracticePage({ audience }: { audience?: Audience }) {
           <div>
             <h2>{audience?.heading ?? 'Van eerste gesprek tot evaluatie'}</h2>
             <p>DonNed levert uitsluitend AI-software. Uw organisatie regelt de fotografie, medische beoordeling en vervolgzorg met de betrokken zorgverleners.</p>
-            <a className="vision-link" href={siteUrl('/technologie/#retscan')}>Hoe werkt RetScan?</a>
+            <a className="vision-link" href={siteUrl('/retscan/')}>Hoe werkt RetScan?</a>
           </div>
           <ol>
             {(audience?.workflow ?? practiceNl.steps).map(([title, text]) => (
@@ -49,7 +49,7 @@ export default function PracticePage({ audience }: { audience?: Audience }) {
         {audience && <section className="vision-analysis">
           <div className="shell care-columns">
             <div><h2>{audience.measure}</h2><p>{audience.note}</p>
-              <a className="vision-link" href={siteUrl('/technologie/#onderzoek-validatie')}>Onderzoek en validatie</a>
+              <a className="vision-link" href={siteUrl('/onderzoek-validatie/')}>Onderzoek en validatie</a>
             </div>
             <div className="care-metric">
               <small>Meetpunt voor een pilot</small>

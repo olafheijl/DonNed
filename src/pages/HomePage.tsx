@@ -42,7 +42,7 @@ export default function HomePage() {
           <div>
             <p>Bij diabetes kunnen kleine bloedvaten in het netvlies beschadigd raken. Op een fundusfoto zijn die veranderingen soms al zichtbaar terwijl iemand nog scherp ziet.</p>
             <p>Steeds meer mensen hebben oogzorg nodig. Samen met oogartsen onderzoeken we hoe AI kan helpen om op tijd te bepalen wie verder onderzoek nodig heeft.</p>
-            <a className="vision-link" href={siteUrl('/technologie/#onderzoek-validatie')}>Ons onderzoek</a>
+            <a className="vision-link" href={siteUrl('/onderzoek-validatie/')}>Ons onderzoek</a>
           </div>
         </section>
         <section id="analyse" className="vision-analysis">
@@ -52,8 +52,8 @@ export default function HomePage() {
               <p>RetScan analyseert netvliesfoto’s op tekenen van diabetische retinopathie. Vergelijk de originele foto met de heatmap.</p>
               <p>De kleuren laten zien welke gebieden meewegen in de analyse. Ze geven op zichzelf geen diagnose.</p>
               <div className="actions">
-                <a className="vision-link" href={siteUrl('/technologie/#retscan')}>Ontdek RetScan</a>
-                <a className="vision-link" href={siteUrl('/technologie/#ai-technologie')}>Hoe de AI werkt</a>
+                <a className="vision-link" href={siteUrl('/retscan/')}>Ontdek RetScan</a>
+                <a className="vision-link" href={siteUrl('/ai-technologie/')}>Hoe de AI werkt</a>
               </div>
             </div>
             <div className="scan-track">
@@ -73,7 +73,7 @@ export default function HomePage() {
             <Button href={siteUrl('/nieuws-inzichten/')}>
               Bekijk al het nieuws
             </Button>
-            <Button variant="petrol" href={siteUrl('/technologie/#publicaties')}>
+            <Button variant="petrol" href={siteUrl('/onderzoek-validatie/#publicaties')}>
               {ui.publications}
             </Button>
           </div>

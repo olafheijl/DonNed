@@ -76,14 +76,3 @@ for (const route of [...routes, notFound]) {
 
 const urls = routes.map(({ path }) => `  <url><loc>${escapeHtml(absolute(path))}</loc></url>`).join('\n');
 await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
-
-// Keep bookmarked sections and query parameters when moving to the combined page.
-for (const section of ['retscan', 'ai-technologie', 'onderzoek-validatie']) {
-  const target = siteUrl('/technologie/');
-  const directory = join('dist', section);
-  await mkdir(directory, { recursive: true });
-  await writeFile(join(directory, 'index.html'), `<!doctype html><html lang="nl">
-    <meta charset="utf-8"><title>Technologie | DonNed</title>
-    <script>location.replace(${JSON.stringify(target)} + location.search + (location.hash || '#${section}'))</script>
-    <a href="${escapeHtml(target)}#${section}">Ga naar Technologie</a></html>`);
-}
