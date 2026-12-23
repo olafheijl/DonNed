@@ -8,7 +8,7 @@ export const aboutNl = {
   "company": {
     "title": "Wie werken aan het oognetwerk?",
     "paragraphs": [
-      "Onze oogartsen werken met onderzoekers uit academische centra aan de ontwikkeling en validatie van medische AI. Ze combineren klinische expertise en wetenschappelijk onderzoek met gegevens uit de praktijk.",
+      "Bij Digitaal Oognetwerk Nederland (DonNed) werken oogartsen en onderzoekers uit academische centra samen aan AI voor oogscreening.",
       "Met regionale zorgverleners bekijken we hoe de beoordeling van netvliesfoto’s en de verwijzing naar de oogarts op elkaar aansluiten."
     ],
     "label": "WIE ZIJN WIJ?"
