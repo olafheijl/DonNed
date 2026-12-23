@@ -42,7 +42,7 @@ export default function NewsOverviewPage() {
           </>}
           <ArticlePreviewGrid items={items} />
           <div className="actions">
-            <a className="vision-link" href={siteUrl('/onderzoek-validatie/')}>Bekijk onderzoek & validatie</a>
+            <a className="vision-link" href={siteUrl('/technologie/#onderzoek-validatie')}>Bekijk onderzoek & validatie</a>
           </div>
         </PageSection>
       </div>

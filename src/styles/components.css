@@ -721,18 +721,7 @@
   position: relative;
   display: flex;
   align-items: center;
-  margin-right: -.55rem;
 }
-.care-nav button {
-  display: grid;
-  place-items: center;
-  width: 1.65rem;
-  height: 2rem;
-  background: transparent;
-  border: none;
-  color: var(--teal);
-}
-.care-nav button[aria-expanded="true"] svg { transform: rotate(180deg); }
 #care-links {
   position: absolute;
   top: 100%;
@@ -756,6 +745,5 @@
 }
 @media (max-width: 78rem) {
   .care-nav { grid-column: 1 / -1; flex-wrap: wrap; margin: 0; }
-  .care-nav button { width: 2.75rem; height: 2.75rem; }
   #care-links { position: static; width: 100%; box-shadow: none; }
 }

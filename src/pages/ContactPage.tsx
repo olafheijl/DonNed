@@ -18,7 +18,7 @@ export default function ContactPage() {
           <h2>Wat wilt u bespreken?</h2>
           <p>Vertel kort hoe u nu werkt en waar u tegenaan loopt. Met één concrete vraag kunnen we al beginnen.</p>
           <a className="text-link" href={siteUrl('/ai-in-uw-praktijk/#vragen')}>
-            Veelgestelde vragen over AI voor zorgverleners
+            Veelgestelde vragen voor zorgverleners
           </a>
         </aside>
       </div>

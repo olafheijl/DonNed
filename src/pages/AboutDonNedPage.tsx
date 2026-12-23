@@ -58,7 +58,7 @@ export default function AboutDonNedPage() {
         <div className="split">
           <div>
             <SectionParagraphs paragraphs={copy.company.paragraphs} />
-            <Button href={siteUrl('/onderzoek-validatie/#retscan-validatie')}>Bekijk de klinische validatie</Button>
+            <Button href={siteUrl('/technologie/#retscan-validatie')}>Bekijk de klinische validatie</Button>
           </div>
           <div className="about-company-logo"><BrandLogo /></div>
         </div>
@@ -128,7 +128,7 @@ export default function AboutDonNedPage() {
         <AboutPoints items={copy.ambition.items} />
         <p>Beoordeel deze uitkomsten samen met de kwaliteit van de screening. Ga bijvoorbeeld na hoe vaak een afwijking pas bij een latere controle aan het licht komt.</p>
         <div className="actions">
-          <Button href={siteUrl('/onderzoek-validatie/#onderzoeksgebieden')}>Bekijk onze onderzoeksgebieden</Button>
+          <Button href={siteUrl('/technologie/#onderzoeksgebieden')}>Bekijk onze onderzoeksgebieden</Button>
         </div>
       </PageSection>
 

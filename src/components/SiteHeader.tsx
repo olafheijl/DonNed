@@ -8,7 +8,7 @@ import { navigation, ui } from '../content';
 export default function SiteHeader({ pathname }: { pathname: string }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [careOpen, setCareOpen] = useState(false);
-  const careButton = useRef<HTMLButtonElement>(null);
+  const careLink = useRef<HTMLAnchorElement>(null);
   const careGroup = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -18,7 +18,7 @@ export default function SiteHeader({ pathname }: { pathname: string }) {
     };
     const escape = (event: KeyboardEvent) => {
       if (event.key !== 'Escape') return;
-      if (careGroup.current?.contains(document.activeElement)) careButton.current?.focus();
+      if (careGroup.current?.contains(document.activeElement)) careLink.current?.focus();
       setCareOpen(false);
     };
     document.addEventListener('pointerdown', dismiss);
@@ -102,20 +102,22 @@ export default function SiteHeader({ pathname }: { pathname: string }) {
                     if (!event.currentTarget.contains(event.relatedTarget)) setCareOpen(false);
                   }}
                 >
-                  <a className={active ? 'active' : undefined} {...linkProps}><span>{label}</span></a>
-                  <button
-                    type="button"
-                    ref={careButton}
-                    aria-label="Doelgroepen voor zorgverleners"
-                    aria-controls="care-links"
-                    aria-expanded={careOpen}
-                    onClick={() => setCareOpen(!careOpen)}
+                  <a
+                    ref={careLink}
+                    className={active ? 'active' : undefined}
+                    {...linkProps}
+                    onFocus={() => setCareOpen(true)}
+                    onKeyDown={event => {
+                      if (event.key === 'ArrowDown') {
+                        event.preventDefault();
+                        setCareOpen(true);
+                        requestAnimationFrame(() => careGroup.current?.querySelector<HTMLAnchorElement>('#care-links a')?.focus());
+                      }
+                    }}
                   >
-                    <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true">
-                      <path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6" />
-                    </svg>
-                  </button>
-                  <div id="care-links" hidden={!careOpen}>
+                    <span>{label}</span>
+                  </a>
+                  <div id="care-links" hidden={!careOpen && !menuOpen}>
                     {audiences.map(({ path, title }) => (
                       <a key={path} href={siteUrl(path)} aria-current={pathname === path ? 'page' : undefined}>
                         {title}

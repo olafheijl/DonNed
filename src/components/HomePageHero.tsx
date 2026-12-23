@@ -12,17 +12,18 @@ export default function HomePageHero({
   topic = homepageNl.hero.topic,
   actions,
   visual,
-}: { title?: string; paragraphs?: readonly string[]; topic?: string; actions?: ReactNode; visual?: ReactNode }) {
+  sectionId,
+}: { sectionId?: string; title?: string; paragraphs?: readonly string[]; topic?: string; actions?: ReactNode; visual?: ReactNode }) {
   return (
-    <section className="home-hero">
+    <section id={sectionId} className="home-hero">
       <div className="shell home-hero-layout">
         <div className="home-hero-copy">
-          <h1>{title}</h1>
+          {sectionId ? <h2>{title}</h2> : <h1>{title}</h1>}
           <SectionParagraphs paragraphs={paragraphs} />
           <div className="actions">
             {actions ?? <>
               <Button href={siteUrl('/contact/')}>{ui.meet}</Button>
-              <a className="text-link" href={siteUrl('/retscan/')}>{ui.discover}</a>
+              <a className="text-link" href={siteUrl('/technologie/#retscan')}>{ui.discover}</a>
             </>}
           </div>
           {topic && <p className="home-hero-topic">{topic}</p>}

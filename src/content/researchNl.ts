@@ -104,7 +104,7 @@ export const researchNl = {
         ],
         "image": fundusImages.original.src,
         "imageAlt": "Fundusfoto ter illustratie van netvliesonderzoek",
-        "link": "/retscan/"
+        "link": "/technologie/#retscan"
       },
       {
         "subtitle": "Glaucoma",

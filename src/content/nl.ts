@@ -1,8 +1,8 @@
 export const locale = 'nl';
 
 export const navigation = [
-  ['/', 'Home'], ['/ai-in-uw-praktijk/', 'AI voor zorgverleners'], ['/retscan/', 'RetScan'], ['/ai-technologie/', 'AI & technologie'],
-  ['/onderzoek-validatie/', 'Onderzoek & validatie'], ['/samenwerkingen/', 'Samenwerkingen'],
+  ['/', 'Home'], ['/ai-in-uw-praktijk/', 'Voor zorgverleners'], ['/technologie/', 'Technologie'],
+  ['/samenwerkingen/', 'Samenwerkingen'],
   ['/nieuws-inzichten/', 'Nieuws'], ['/over-donned/', 'Over DonNed'], ['/contact/', 'Contact'],
 ] as const;
 
@@ -35,18 +35,13 @@ export const metrics = ['Sensitiviteit', 'Specificiteit', 'Klinische prestatiema
 export const placeholders = (label: string) => `[${label}]`;
 
 export const pages = {
-  'ai-in-uw-praktijk': { title: 'AI voor zorgverleners', intro: 'Ontdek wat RetScan kan betekenen voor de oogscreening bij medisch diagnostische centra en huisartsen.', modules: [] },
-  'retscan': { title: 'RetScan', intro: 'Beschrijving RetScan', visual: 'Afbeelding netvliesanalyse',
-    modules: ['Onderliggende AI-modellen', 'Technologische mogelijkheden', 'Klinische workflow', 'Productvoordelen', 'Klinische prestaties', 'Wetenschappelijke validatie', 'Integratiemogelijkheden'] },
-  'ai-technologie': { title: 'AI & technologie', intro: 'Beschrijving AI-model', visual: 'Visualisatie modelarchitectuur',
-    modules: ['Netvliesbeeldanalyse', 'Modelprestaties', 'Toekomstig onderzoek en ontwikkeling'] },
-  'onderzoek-validatie': { title: 'Onderzoek & validatie', intro: 'Beschrijving wetenschappelijk onderzoek', visual: 'Visualisatie klinische validatie',
-    modules: ['Klinische validatie', 'Retrospectieve studies', 'Prospectieve studies', 'Onderzoeksmethodologie', 'Academische samenwerkingen'] },
+  'ai-in-uw-praktijk': { title: 'Voor zorgverleners', intro: 'Ontdek wat RetScan kan betekenen voor de oogscreening bij medisch diagnostische centra en huisartsen.', modules: [] },
+  technologie: { title: 'Technologie', intro: 'Ontdek hoe RetScan netvliesfoto’s analyseert, hoe de AI werkt en hoe DonNed de resultaten onderzoekt.', modules: [] },
   'samenwerkingen': { title: 'Samenwerkingen', intro: 'Beschrijving wetenschappelijke samenwerking', visual: 'Afbeelding onderzoekssamenwerking', modules: [] },
   'nieuws-inzichten': { title: 'Nieuws', intro: 'Introductie nieuws', visual: 'Afbeelding uitgelicht artikel', modules: [] },
   'over-donned': { title: 'Over DonNed', intro: 'Beschrijving DonNed', visual: 'Afbeelding DonNed',
     modules: ['Missie', 'Visie', 'Ontstaansgeschiedenis', 'Team', 'Expertise', 'Samenwerkingspartners'] },
-  'contact': { title: 'Contact', intro: 'Wilt u kennismaken of heeft u een vraag over AI voor zorgverleners, RetScan of samenwerking? Bereid hier uw bericht voor. Verzenden via de website is nog niet mogelijk.', visual: '', modules: [] },
+  'contact': { title: 'Contact', intro: 'Wilt u kennismaken of heeft u een vraag over oogscreening, RetScan of samenwerking? Bereid hier uw bericht voor. Verzenden via de website is nog niet mogelijk.', visual: '', modules: [] },
   'privacyverklaring': { title: 'Privacyverklaring', intro: 'Tekst privacyverklaring', visual: '', modules: [] },
   'cookiebeleid': { title: 'Cookiebeleid', intro: 'Tekst cookiebeleid', visual: '', modules: [] },
 };
