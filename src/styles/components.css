@@ -410,7 +410,7 @@
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.25fr 0.8fr 0.8fr;
+  grid-template-columns: 1fr 1.25fr .65fr;
   gap: 1.5rem 2rem;
 }
 .footer-description {
@@ -423,7 +423,7 @@
 .footer nav {
   display: grid;
   grid-auto-flow: column;
-  grid-template-rows: repeat(4, auto);
+  grid-template-rows: repeat(6, auto);
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-content: start;
   justify-items: start;
@@ -556,7 +556,7 @@
 .story .visual {
   margin-block: 1.5rem;
 }
-@media (max-width: 78rem) {
+@media (max-width: 58rem), (hover: none) {
   .header-inner {
     flex-wrap: wrap;
     gap: 0;
@@ -715,4 +715,63 @@
 .practice-questions summary {
   cursor: pointer;
   font-size: 1.1rem;
+}
+
+.nav-group { position: relative; }
+.nav-panel {
+  position: absolute;
+  top: 100%;
+  left: -1.5rem;
+  width: 21rem;
+  padding: .55rem;
+  margin-top: 1rem;
+  border: 1px solid #d5e5e9;
+  border-radius: 1.2rem;
+  background: rgb(255 255 255 / 97%);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 16px 40px #04182822;
+}
+.nav-group:last-of-type .nav-panel { left: auto; right: -1rem; }
+.nav-panel::before {
+  content: '';
+  position: absolute;
+  inset: -1.1rem 0 100%;
+}
+#hoofdnavigatie .nav-panel a {
+  display: block;
+  width: 100%;
+  white-space: normal;
+  padding: .85rem 1rem;
+  border-radius: .8rem;
+  font-size: .95rem;
+  transition: background-color .18s;
+}
+.nav-panel small {
+  display: block;
+  color: var(--muted);
+  font-size: .81rem;
+  font-weight: 450;
+}
+.nav-panel a:is(:hover, :focus-visible, [aria-current]) {
+  color: var(--teal);
+  background: var(--mist);
+}
+@media (min-width: 58.01rem) and (hover: hover) {
+  .site-header nav { gap: clamp(1.2rem, 3vw, 3rem); }
+  .site-header nav a { font-size: .94rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .nav-panel { animation: nav-arrive .18s ease-out; }
+  @keyframes nav-arrive { from { opacity: 0; transform: translateY(-5px); } }
+}
+@media (max-width: 58rem), (hover: none) {
+  .site-header nav { grid-template-columns: 1fr; gap: .9rem; }
+  .nav-group > a { display: block; padding-block: .4rem; }
+  .nav-panel { position: static; width: auto; padding: 0; margin: .4rem 0 0; border: 0; box-shadow: none; }
+  .nav-panel::before, .nav-panel small { display: none; }
+  #hoofdnavigatie .nav-panel a { padding: .55rem 1rem; font-size: .86rem; font-weight: 500; }
+}
+@media (max-width: 58rem) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-address { grid-column: auto; }
 }

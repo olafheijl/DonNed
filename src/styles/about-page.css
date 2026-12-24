@@ -1,120 +1,58 @@
-.about-company-logo {
-  display: grid;
-  place-items: center;
-  justify-self: center;
-  width: min(100%, 24rem);
+.about .vision-intro .shell {
+  justify-content: space-between;
+  min-height: max(42rem, 86svh);
 }
-
-.about-company-logo .brand-img {
+.about figure, .about blockquote { margin: 0; }
+.about .vision-copy h1 { font-size: clamp(2.6rem, 6vw, 6rem); max-width: none; }
+.about blockquote {
+  margin-block: 2rem 1.25rem;
+  font: 500 clamp(1.6rem, 2.85vw, 2.8rem)/1.22 'Manrope Variable', sans-serif;
+  letter-spacing: -.035em;
+  max-width: 22ch;
+  text-wrap: balance;
+}
+.about cite, .about-portrait figcaption { color: #bed4df; font-size: .85rem; }
+.about-portrait { width: 43%; }
+.about-portrait img {
+  display: block;
   width: 100%;
-  max-width: none;
   height: auto;
+  aspect-ratio: 1 / 1.04;
+  object-fit: cover;
+  border-radius: 50% 50% 1rem 1rem;
+  margin-bottom: .8rem;
 }
-
-.about-purpose,
-.about-points,
-.about-team-grid,
-.about-timeline {
+.about h2 { font-weight: 600; text-wrap: balance; }
+.about .section:not(.callout) p { max-width: 66ch; font-size: 1.08rem; color: var(--muted); }
+.about .vision-link { display: inline-block; margin-top: 1.25rem; color: var(--teal); }
+.about .vision-intro .vision-link, .about .callout .vision-link, .about .vision-analysis .vision-link { color: var(--sea); }
+.about-opening, .about-purpose article, .about-points > div {
   display: grid;
-  gap: 1rem;
+  grid-template-columns: 39% 54%;
+  gap: 7%;
 }
-
-.about-purpose {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+.about-purpose { border-top: 1px solid var(--rule); }
+.about-purpose article { margin-top: 3rem; }
+.about-purpose h3 { color: var(--teal); }
+.about-purpose p.about-statement {
+  margin: 0 0 1.2rem;
+  font: 550 clamp(1.5rem, 2.6vw, 2.4rem)/1.2 'Manrope Variable', sans-serif;
+  color: var(--ink);
+  letter-spacing: -.03em;
 }
-
-.about-purpose > article,
-.about-points > article {
-  padding: clamp(1rem, 3vw, 1.65rem);
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  background: var(--white);
+.about-fundus { width: min(85%, 26rem); height: auto; margin: auto; border-radius: 50%; }
+.about details, .about-points > div { border-top: 1px solid var(--rule); padding-block: 1.45rem; }
+.about summary, .about-points dt { font: 650 1.35rem/1.35 'Manrope Variable', sans-serif; }
+.about summary::marker { color: var(--teal); }
+.about-points { margin-top: 2.5rem; }
+.about-points p:first-child { margin-top: 0; }
+.about .mist { background: #f0f7f7; }
+@media (max-width: 48rem) {
+  .about .vision-intro .shell { gap: 2rem; }
+  .about-portrait { width: min(100%, 28rem); }
+  .about-portrait img { aspect-ratio: 1.4; }
+  .about-opening, .about-purpose article, .about-points > div { grid-template-columns: 1fr; gap: 1rem; }
 }
-
-.about-purpose > article + article {
-  background: #d7edee;
-}
-
-.about-points--mist > article {
-  background: var(--mist);
-}
-
-.about-purpose svg,
-.about-points svg {
-  display: block;
-  width: 1.7rem;
-  margin-block-end: 0.6rem;
-  color: var(--teal);
-}
-
-.about-points {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  margin-block-start: 1.25rem;
-}
-
-.about-story {
-  align-items: start;
-}
-
-.about-story figure {
-  margin: 0;
-}
-
-.about-story img {
-  display: block;
-  width: min(100%, 25rem);
-  height: auto;
-  margin-inline: auto;
-}
-
-.about-story figcaption {
-  margin-block-start: 0.65rem;
-  font-size: 0.85rem;
-  color: #c9dee3;
-}
-
-.about-story > figure figcaption {
-  text-align: center;
-}
-
-.about-quote {
-  padding: 0.8rem 1rem;
-  border-inline-start: 1px solid var(--orange);
-  background: var(--night-deep);
-}
-
-.about-quote blockquote {
-  margin: 0;
-  font-family: 'Manrope Variable', sans-serif;
-  font-size: clamp(1.2rem, 2.4vw, 1.7rem);
-  font-weight: 750;
-}
-
-.about-timeline {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0;
-  margin-block-start: 1.5rem;
-  padding: 0;
-  list-style: none;
-}
-
-.about-timeline .faq {
-  block-size: 100%;
-  padding: 0.75rem 1rem 0.75rem 0;
-}
-
-.about-timeline summary {
-  font-weight: 750;
-}
-
-.about-timeline summary:hover {
-  color: var(--teal);
-}
-
-.about-timeline time {
-  color: var(--teal);
-}
-
 .about-team-grid {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
 }
@@ -131,17 +69,4 @@
 .about-team-grid a {
   display: inline-block;
   margin-block-start: 0.6rem;
-}
-
-@media (max-width: 47.5rem) {
-  .about-purpose,
-  .about-timeline {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .about-timeline .faq {
-    padding: 0.6rem 0 0.6rem 1rem;
-    border-top: 0;
-    border-inline-start: 1px solid var(--petrol);
-  }
 }

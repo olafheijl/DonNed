@@ -1,0 +1,220 @@
+#root:has(.vision) .site-header {
+  position: fixed;
+  inset: 14px 0 auto;
+  width: min(96%, 89rem);
+  margin: auto;
+  border-radius: 22px;
+  background: rgb(255 255 255 / 94%);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 6px 24px #051c3014;
+}
+.vision {
+  --sea: #76efda;
+  background: #041828;
+}
+.vision-intro {
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  color: white;
+  background: radial-gradient(ellipse at 75% 50%, #0c4753, transparent 47%), #041828;
+}
+.vision-intro .shell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: max(45rem, 92svh);
+  padding-block: 9rem 6rem;
+}
+.vision-copy { position: relative; z-index: 1; width: 52%; }
+.vision-copy h1 {
+  font-size: clamp(3rem, 6.6vw, 6.3rem);
+  line-height: 1.04;
+  letter-spacing: -.06em;
+  font-weight: 600;
+  max-width: 11ch;
+}
+.vision-copy em { color: var(--sea); font-style: normal; }
+.vision-copy p, .vision-analysis p, .vision-story p {
+  font-size: clamp(1.05rem, 1.4vw, 1.27rem);
+  max-width: 42ch;
+  margin-block: 1.4rem;
+}
+.vision-copy p, .vision-analysis p { color: #c3d9e3; }
+.vision-link { border-bottom: 1px solid; font-weight: 600; }
+.vision-link:hover { border-color: transparent; }
+.vision-primary {
+  background: var(--sea);
+  color: #052030;
+  border-radius: 2rem;
+  padding: .85rem 1.45rem;
+  font-weight: 650;
+}
+.vision-primary:hover { background: white; }
+.vision-primary span { margin-left: .75rem; }
+.retina-art {
+  position: absolute;
+  width: 44%;
+  aspect-ratio: 1;
+  right: 2%;
+  top: 53%;
+  transform: translateY(-50%);
+}
+.retina-art canvas { position: absolute; width: 140%; max-width: none; left: -15%; top: -10%; }
+.retina-orbit, .retina-orbit::before, .retina-orbit::after {
+  position: absolute;
+  inset: -5%;
+  content: '';
+  border-radius: 50%;
+  border: 1px solid #85f9ef40;
+}
+.retina-orbit::before { inset: -10%; border: 2px dotted #8dfbf645; }
+.retina-orbit::after {
+  inset: 0 auto auto 50%;
+  width: 8px;
+  height: 8px;
+  background: #a4ffef;
+  box-shadow: 0 0 18px 4px #56e8fb;
+}
+.vision-sheet {
+  position: relative;
+  background: white;
+  margin-top: -2rem;
+  border-radius: clamp(1.6rem, 4vw, 4rem) clamp(1.6rem, 4vw, 4rem) 0 0;
+}
+.vision-partners {
+  display: flex;
+  gap: 6%;
+  align-items: center;
+  padding-block: 2rem;
+  border-bottom: 1px solid var(--rule);
+}
+.vision-partners a { font-weight: 650; white-space: nowrap; }
+.vision-partners a:hover { text-decoration: underline; }
+#root:has(.vision) .header-brand-mark { background: transparent; }
+.vision-logos {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.vision-logos li {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2.4;
+  overflow: hidden;
+  grid-template-rows: minmax(0, 1fr);
+}
+.vision-logos img {
+  width: 82%;
+  height: 100%;
+  object-fit: contain;
+}
+/* Compenseer de ingebouwde witruimte rond de woordmerken. */
+.vision-logos img[alt="Het Oogziekenhuis Rotterdam"] { transform: scale(1.48); }
+.vision-logos img[alt="Erasmus MC"] { transform: scale(1.82) translateY(-6.7%); }
+.vision-logos img[alt="VIPLive"] { transform: scale(2.2); }
+.vision-logos img[alt="Beter Zien"] { transform: scale(.9); }
+@media (max-width: 48rem) {
+  .vision-logos { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1rem; }
+}
+.vision-story, .vision-analysis { padding-block: clamp(4rem, 9vw, 9rem); }
+.vision-story h2 { font-size: clamp(2.2rem, 5vw, 5rem); max-width: 24ch; font-weight: 600; }
+.vision-story > div { margin: 3rem 5% 0 auto; max-width: 33rem; }
+.vision-analysis, .vision .callout {
+  color: white;
+  background: radial-gradient(ellipse at right, #10424c, transparent 65%), #041828;
+}
+.vision-analysis .vision-link { color: var(--sea); }
+@keyframes orbit { to { transform: rotate(360deg); } }
+@keyframes breathe { to { transform: translateY(-2%) scale(1.025); } }
+@media (prefers-reduced-motion: no-preference) {
+  .retina-orbit { animation: orbit 60s linear infinite; }
+  .retina-art canvas { animation: breathe 8s ease-in-out infinite alternate; }
+}
+@media (prefers-reduced-motion: reduce), (max-height: 44rem) {
+  .vision-intro { position: relative; }
+}
+@media (max-width: 48rem) {
+  .vision-intro { position: relative; }
+  .vision-intro .shell { flex-direction: column; padding-block: 8rem 5rem; gap: 3rem; }
+  .vision-copy { width: 100%; }
+  .vision-copy h1 { font-size: clamp(2.65rem, 11vw, 4rem); }
+  .vision-copy .actions { font-size: .9rem; }
+  .vision-primary { padding: .75rem 1rem; }
+  .retina-art { position: relative; inset: auto; transform: none; width: min(75%, 22rem); }
+  .vision-partners { display: block; }
+  .vision-story > div { margin: 2rem 0 0; }
+}
+
+.scan-view { margin: 0; }
+.scan-images { display: flex; justify-content: center; }
+.scan-images img { width: 50%; height: auto; object-fit: contain; }
+.scan-view figcaption { display: none; }
+
+/* Without scroll timelines or with reduced motion, show both images side by side. */
+@supports (animation-timeline: view()) and (animation-range: contain 10% contain 90%) {
+  @media (prefers-reduced-motion: no-preference) and (min-height: 28rem) {
+    .vision-analysis .split { align-items: start; }
+    .scan-track {
+      view-timeline-name: --fundus;
+      view-timeline-inset: 0;
+      height: 190svh;
+    }
+    .scan-view {
+      position: sticky;
+      top: max(7rem, calc(50svh - 14rem));
+      width: min(100%, 30rem, calc(100svh - 12rem));
+      margin-inline: auto;
+    }
+    .scan-images { position: relative; }
+    .scan-images img { width: 100%; }
+    .scan-images img + img {
+      position: absolute;
+      inset: 0;
+      animation: reveal-fundus linear both;
+    }
+    .scan-images::after {
+      content: '';
+      position: absolute;
+      inset-inline: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--sea) 8%, white 50%, var(--sea) 92%, transparent);
+      box-shadow: 0 0 12px 3px #43ffed99;
+      animation: scan-fundus linear both;
+    }
+    .scan-view figcaption {
+      display: block;
+      text-align: center;
+      color: var(--sea);
+      margin-top: 1rem;
+      animation: scan-hint linear both;
+    }
+    .scan-images img + img, .scan-images::after, .scan-view figcaption {
+      animation-timeline: --fundus;
+      animation-range: contain 8% contain 90%;
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) and (min-height: 28rem) and (min-width: 47.51rem) {
+    .vision-analysis .split > :first-child {
+      position: sticky;
+      top: max(7rem, calc(50svh - 10rem));
+    }
+  }
+}
+@keyframes reveal-fundus {
+  from { clip-path: inset(0 0 100%); }
+  to { clip-path: inset(0); }
+}
+@keyframes scan-fundus {
+  from { top: 0; opacity: 0; }
+  5%, 95% { opacity: 1; }
+  to { top: 100%; opacity: 0; }
+}
+@keyframes scan-hint {
+  from { opacity: 1; }
+  15%, to { opacity: 0; }
+}

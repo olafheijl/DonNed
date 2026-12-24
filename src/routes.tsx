@@ -1,3 +1,5 @@
+import TechnologyOverview from './pages/TechnologyOverview';
+import { audiences } from './content/practiceNl';
 import PracticePage from './pages/PracticePage';
 import { legalNl } from './content/legalNl';
 import { aboutNl } from './content/aboutNl';
@@ -30,6 +32,7 @@ type Route = {
 };
 
 const pageComponents = {
+  technologie: TechnologyOverview,
   'ai-in-uw-praktijk': PracticePage,
   retscan: RetScanPage,
   'ai-technologie': TechnologyPage,
@@ -43,6 +46,7 @@ const pageComponents = {
 } satisfies Record<keyof typeof pages, ComponentType>;
 
 const pageDescriptions = {
+  technologie: pages.technologie.intro,
   'ai-in-uw-praktijk': pages['ai-in-uw-praktijk'].intro,
   retscan: retScanNl.hero.paragraphs.join(' '),
   'ai-technologie': technologyNl.hero.paragraphs.join(' '),
@@ -74,6 +78,12 @@ export const routes: Route[] = [
     title: pages[slug].title,
     description: pageDescriptions[slug],
     Page: pageComponents[slug],
+  })),
+  ...audiences.map(audience => ({
+    path: audience.path,
+    title: `AI voor ${audience.title.toLowerCase()}`,
+    description: audience.intro,
+    Page: () => <PracticePage audience={audience} />,
   })),
   ...publishedArticles.map((article) => ({
     path: articlePath(article),

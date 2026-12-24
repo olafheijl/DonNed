@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="167" viewBox="0 0 242 167">
+  <title>Beter Zien Revoir</title>
+  <rect width="242" height="167" rx="10" fill="#1c2a43"/>
+  <g fill="none" stroke="white" stroke-width="2">
+    <path d="M100 50.5Q121 23 142 50.5Q121 77 100 50.5Z"/>
+    <circle cx="121" cy="50.5" r="6.8"/>
+    <path d="M28 98V80.5h5.5c7 0 7 8.3 0 8.3H28h6c7.5 0 7.5 9.2 0 9.2Z
+      M61 80.5H51V98h10M51 89h9 M68.5 80.5h14M75.5 81v18
+      M101.5 80.5h-10V98H102M91.5 89h9
+      M112 99V80.5h6c6.8 0 6.8 9.8 0 9.8h-6M117 90.3l7 8.7
+      M145 80.5h13L146 98h13M168.5 79.5V99
+      M190 80.5h-10V98h10M180 89h9 M202 99V80.5h1L215 98h.5V79.5"/>
+    <g stroke-width="2.3">
+      <path d="M71.5 124v-9h3.8c4 0 4 5 0 5h-3.8M75 120l3.3 4
+        M97 115h-6v8h6M91 119h5.5M108.5 114.2l3.8 9h.6l3.8-9
+        M151 114v10 M164.5 124v-9h3.8c4 0 4 5 0 5h-3.8M168 120l3.3 4"/>
+      <circle cx="133" cy="119" r="4.1"/>
+    </g>
+  </g>
+</svg>

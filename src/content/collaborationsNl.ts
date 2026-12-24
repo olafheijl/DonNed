@@ -63,6 +63,14 @@ export const collaborationsNl = {
         "wordmark": "VIPLive",
         "website": "https://viplive.nl/",
         "logo": "viplive.png"
+      },
+      {
+        "title": "Beter Zien",
+        "category": "Oogzorg",
+        "paragraphs": [
+          "Beter Zien is een samenwerkingspartner van Digitaal Oognetwerk Nederland."
+        ],
+        "logo": "beter-zien.svg"
       }
     ]
   },

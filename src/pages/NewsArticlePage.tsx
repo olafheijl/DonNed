@@ -12,7 +12,7 @@ export default function NewsArticlePage({ article }: { article: NewsArticle }) {
   return (
     <>
       <article className="section shell story news-story">
-        <a className="text-link" href={overview}>← Naar Nieuws & inzichten</a>
+        <a className="text-link" href={overview}>← Naar Nieuws</a>
         <p className="meta">{article.category}</p>
         <h1>{article.title}</h1>
         <p className="news-byline">
@@ -20,9 +20,10 @@ export default function NewsArticlePage({ article }: { article: NewsArticle }) {
         </p>
         <p className="lead">{article.summary}</p>
         <figure className="news-story-image">
-          <img src={siteUrl(article.image.src)} alt={article.image.alt} />
+          <img data-logo={article.image.logo} src={siteUrl(article.image.src)} alt={article.image.alt} />
           {article.image.caption && <figcaption>{article.image.caption}</figcaption>}
         </figure>
+        {article.introduction && <SectionParagraphs paragraphs={article.introduction} />}
         {article.sections.map(({ title, paragraphs, link }) => (
           <section className="news-story-section" key={title}>
             <h2>{title}</h2>
@@ -37,7 +38,7 @@ export default function NewsArticlePage({ article }: { article: NewsArticle }) {
       {related.length > 0 && <PageSection title="Gerelateerde artikelen" tone="mist">
         <ArticlePreviewGrid items={related} />
       </PageSection>}
-      <div className="shell news-story-back"><Button href={overview}>Terug naar Nieuws & inzichten</Button></div>
+      <div className="shell news-story-back"><Button href={overview}>Terug naar Nieuws</Button></div>
     </>
   );
 }

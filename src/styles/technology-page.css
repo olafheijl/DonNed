@@ -243,3 +243,18 @@
     to { opacity: 1; }
   }
 }
+
+.technology-index { padding-block: clamp(2rem, 5vw, 4rem); }
+.technology-index h1 { font-size: clamp(2.4rem, 5vw, 4.5rem); }
+.technology-index p { max-width: 62ch; font-size: 1.15rem; }
+.technology-index a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem;
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.technology-index h2 { font-size: clamp(1.5rem, 3vw, 2.4rem); }
+.technology-index a:hover { color: var(--teal); }

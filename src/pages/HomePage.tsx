@@ -1,110 +1,85 @@
-import { fundusImages } from '../content/fundusImages';
 import ArticlePreviewGrid from '../components/ArticlePreviewGrid';
 import { newsDisplay, publishedArticles } from '../content/newsNl';
-import SectionParagraphs from '../components/SectionParagraphs';
 import { siteUrl } from '../sitePaths';
 import Button from '../components/Button';
-import SectionStack from '../components/SectionStack';
-import PartnerCarousel from '../components/PartnerCarousel';
-import HomePageHero from '../components/HomePageHero';
 import PageSection from '../components/PageSection';
-import ModelPipeline from '../components/ModelPipeline';
 import ContactCallout from '../components/ContactCallout';
-import BrandLogo from '../components/BrandLogo';
 import { ui, sections } from '../content';
 import { homepageNl } from '../content/homepageNl';
-import ImageComparison from '../components/ImageComparison';
 
-const approachIcons = {
-  network: 'M12 8v4M5 16v-4h14v4M9 2h6v6H9zM2 16h6v6H2zM16 16h6v6h-6z',
-  steps: 'M2 21h6v-6h6V9h6V3M15 3h5v5',
-  detection: 'M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12zm13 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',
-};
+import RetinaArt from '../components/RetinaArt';
+import { fundusImages } from '../content/fundusImages';
 
 export default function HomePage() {
   return (
-    <SectionStack>
-      <HomePageHero />
-      <section className="partner-strip">
+    <div className="vision">
+      <section className="vision-intro">
         <div className="shell">
-          <header className="strip-heading">
-            <h2>{homepageNl.partners.title}</h2>
-            <a className="text-link" href={siteUrl('/samenwerkingen/')}>
-              Bekijk samenwerkingen <span aria-hidden="true">→</span>
-            </a>
-          </header>
-          <SectionParagraphs paragraphs={homepageNl.partners.paragraphs} />
-          <PartnerCarousel partners={homepageNl.partners.items} />
+          <div className="vision-copy">
+            <h1>Medische AI voor <em>oogzorg.</em></h1>
+            <p>DonNed ontwikkelt en onderzoekt AI die zorgverleners helpt om oogziekten vroeg te herkennen op netvliesfoto’s.</p>
+            <div className="actions">
+              <a className="vision-primary" href="#analyse">Bekijk de analyse <span aria-hidden="true">↓</span></a>
+              <a className="vision-link" href={siteUrl('/ai-in-uw-praktijk/')}>Voor zorgverleners</a>
+            </div>
+          </div>
+          <RetinaArt />
         </div>
       </section>
-      <PageSection id="aanpak" title={homepageNl.approach.title} tone="mist">
-        <div className="split care-challenge">
-          <SectionParagraphs paragraphs={homepageNl.approach.paragraphs} />
-          <dl className="care-challenge-points">
-            {homepageNl.approach.items.map(({ icon, title, description }) => (
-              <div key={icon}>
-                <dt>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <path d={approachIcons[icon]} />
-                  </svg>
-                  {title}
-                </dt>
-                <dd>{description}</dd>
-              </div>
+      <div className="vision-sheet">
+        <section className="shell vision-partners">
+          <a href={siteUrl('/samenwerkingen/')}>Onze partners <span aria-hidden="true">→</span></a>
+          <ul className="vision-logos">
+            {homepageNl.partners.items.map(({ name, logo }) => (
+              <li key={logo}>
+                <img src={siteUrl(`/merken/${encodeURIComponent(logo)}`)} alt={name} />
+              </li>
             ))}
-          </dl>
-        </div>
-      </PageSection>
-      <PageSection title={homepageNl.implementation.title}>
-        <SectionParagraphs paragraphs={homepageNl.implementation.paragraphs} />
-        <div className="actions">
-          <Button href={siteUrl('/ai-in-uw-praktijk/')}>Bekijk het stappenplan</Button>
-          <a className="text-link" href={siteUrl('/contact/?onderwerp=praktijk')}>Bespreek uw werkwijze</a>
-        </div>
-        <ModelPipeline steps={homepageNl.implementation.steps} />
-      </PageSection>
-      <PageSection title="RetScan" tone="mist" hideTitle>
-        <div className="split">
-          <div className="retscan-intro">
-            <BrandLogo product />
-            <h3>{homepageNl.retscan.title}</h3>
-            <SectionParagraphs paragraphs={homepageNl.retscan.paragraphs} />
-            <Button href={siteUrl('/retscan/')}>
-              {ui.discover}
+          </ul>
+        </section>
+        <section className="shell vision-story">
+          <h2>Oogziekten kunnen al ontstaan voordat iemand iets merkt.</h2>
+          <div>
+            <p>Bij diabetes kunnen kleine bloedvaten in het netvlies beschadigd raken. Op een fundusfoto zijn die veranderingen soms al zichtbaar terwijl iemand nog scherp ziet.</p>
+            <p>Steeds meer mensen hebben oogzorg nodig. Samen met oogartsen onderzoeken we hoe AI kan helpen om op tijd te bepalen wie verder onderzoek nodig heeft.</p>
+            <a className="vision-link" href={siteUrl('/onderzoek-validatie/')}>Ons onderzoek</a>
+          </div>
+        </section>
+        <section id="analyse" className="vision-analysis">
+          <div className="shell split">
+            <div>
+              <h2>Waar kijkt de AI naar?</h2>
+              <p>RetScan analyseert netvliesfoto’s op tekenen van diabetische retinopathie. Vergelijk de originele foto met de heatmap.</p>
+              <p>De kleuren laten zien welke gebieden meewegen in de analyse. Ze geven op zichzelf geen diagnose.</p>
+              <div className="actions">
+                <a className="vision-link" href={siteUrl('/retscan/')}>Ontdek RetScan</a>
+                <a className="vision-link" href={siteUrl('/ai-technologie/')}>Hoe de AI werkt</a>
+              </div>
+            </div>
+            <div className="scan-track">
+              <figure className="scan-view">
+                <div className="scan-images">
+                  <img {...fundusImages.original} src={siteUrl(fundusImages.original.src)} alt="Originele fundusfoto" />
+                  <img {...fundusImages.heatmap} src={siteUrl(fundusImages.heatmap.src)} alt="Dezelfde fundusfoto met de AI-heatmap" />
+                </div>
+                <figcaption>Scroll omlaag om de heatmap te zien</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+        <PageSection title={sections.news} tone="mist">
+          <ArticlePreviewGrid items={publishedArticles.slice(0, newsDisplay.homepageLimit)} />
+          <div className="actions">
+            <Button href={siteUrl('/nieuws-inzichten/')}>
+              Bekijk al het nieuws
+            </Button>
+            <Button variant="petrol" href={siteUrl('/onderzoek-validatie/#publicaties')}>
+              {ui.publications}
             </Button>
           </div>
-          <ImageComparison images={fundusImages} />
-        </div>
-      </PageSection>
-      <PageSection title={homepageNl.science.title} tone="dark">
-        <SectionParagraphs paragraphs={homepageNl.science.paragraphs} />
-        <div className="actions">
-          <Button variant="secondary" href={siteUrl('/onderzoek-validatie/#retscan-validatie')}>
-            Bekijk het onderzoek
-          </Button>
-          <Button variant="secondary" href={siteUrl('/ai-technologie/')}>
-            {ui.technology}
-          </Button>
-        </div>
-      </PageSection>
-      <PageSection title={homepageNl.impact.title} tone="mist" label="Maatschappelijke impact">
-        <SectionParagraphs paragraphs={homepageNl.impact.paragraphs} />
-        <a className="text-link" href={siteUrl('/over-donned/#maatschappelijke-impact')}>
-          Hoe meet u het effect op wachttijden, werkdruk en kosten?
-        </a>
-      </PageSection>
-      <PageSection title={sections.news}>
-        <ArticlePreviewGrid items={publishedArticles.slice(0, newsDisplay.homepageLimit)} />
-        <div className="actions">
-          <Button href={siteUrl('/nieuws-inzichten/')}>
-            Bekijk nieuws & inzichten
-          </Button>
-          <Button variant="petrol" href={siteUrl('/samenwerkingen/#nog')}>
-            DonNed en het NOG
-          </Button>
-        </div>
-      </PageSection>
-      <ContactCallout {...homepageNl.contact} />
-    </SectionStack>
+        </PageSection>
+        <ContactCallout {...homepageNl.contact} />
+      </div>
+    </div>
   );
 }

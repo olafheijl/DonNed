@@ -1,0 +1,62 @@
+.care .vision-intro .shell {
+  min-height: max(42rem, 83svh);
+  justify-content: space-between;
+}
+.care .vision-copy h1 {
+  margin-top: .25em;
+  max-width: none;
+  font-size: clamp(2.4rem, 5.2vw, 5rem);
+}
+.care-choice { width: 40%; }
+.care-choice a {
+  display: block;
+  border-top: 1px solid #76efda66;
+  padding: 2rem 0;
+  color: #c3d9e3;
+}
+.care-choice a:last-child { border-bottom: 1px solid #76efda66; }
+.care-choice strong {
+  text-wrap: balance;
+  display: block;
+  font: 600 clamp(1.6rem, 2.7vw, 2.6rem)/1.14 'Manrope Variable', sans-serif;
+  letter-spacing: -.035em;
+  color: white;
+  margin-bottom: .65rem;
+}
+.care-choice strong::after { content: '\00a0→'; color: var(--sea); }
+.care-choice a:hover strong { color: var(--sea); }
+.care-columns {
+  display: grid;
+  grid-template-columns: 41% 52%;
+  gap: 7%;
+}
+.care h2 { font-weight: 600; text-wrap: balance; }
+.care-columns p { margin: 1rem 0 1.5rem; }
+.care .section p { color: var(--muted); }
+.care ol { margin: 0; padding: 0; list-style: none; }
+.care li, .care details { border-top: 1px solid var(--rule); padding-top: 1.3rem; }
+.care li { counter-increment: step; padding-left: 3rem; position: relative; }
+.care li::before {
+  content: counter(step, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  color: var(--teal);
+  font-weight: 600;
+}
+.care summary { font-size: 1.15rem; font-weight: 600; padding-bottom: 1.3rem; }
+.care summary::marker { color: var(--teal); }
+.care-metric { align-self: center; font-size: 1.2rem; }
+.care-metric strong {
+  display: block;
+  color: var(--sea);
+  font: 600 clamp(4rem, 8vw, 7rem)/1.25 'Manrope Variable', sans-serif;
+  margin-bottom: .5rem;
+}
+@media (max-width: 48rem) {
+  .care .vision-intro .shell { gap: 1.5rem; }
+  .care-choice { width: 100%; }
+  .care-columns { grid-template-columns: 100%; gap: 2rem; }
+  .care .vision-copy h1 { font-size: clamp(2rem, 9.5vw, 4rem); }
+  .care .retina-art { margin-top: 2rem; }
+  .care h2, .care h3 { overflow-wrap: anywhere; }
+}

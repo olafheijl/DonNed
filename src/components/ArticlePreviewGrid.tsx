@@ -10,12 +10,10 @@ export default function ArticlePreviewGrid({ items }: { items: readonly NewsArti
         const meta = [article.category, articleDate(article)].filter(Boolean).join(' · ');
         return (
           <article key={article.id} data-category={article.category}>
-            <a className="article-image" href={href} aria-label={article.title}>
-              <img src={siteUrl(article.image.src)} alt="" loading="lazy" />
-            </a>
+            <img className="article-image" data-logo={article.image.logo} src={siteUrl(article.image.src)} alt="" loading="lazy" />
             <p className="meta">{meta}</p>
-            <h3><a href={href}>{article.title}</a></h3>
-            <p>{article.summary}</p>
+            <h3>{article.title}</h3>
+            <p className="article-summary">{article.summary}</p>
             <a className="text-link" href={href} aria-label={`${ui.more}: ${article.title}`}>
               {ui.more} <span aria-hidden="true">→</span>
             </a>
